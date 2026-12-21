@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>VALEORIN | Engine Test</title>
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+        }
+    }
+    </script>
+
+    <style>
+        body {
+            margin: 0;
+            background: #001B14;
+            color: #D4AF6A;
+            font-family: Georgia, serif;
+            text-align: center;
+        }
+
+        h1 {
+            letter-spacing: 10px;
+            margin-top: 50px;
+        }
+
+        #status {
+            color: #F5E9D3;
+        }
+
+        canvas {
+            display: block;
+            margin: auto;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>VALEORIN</h1>
+<p>The Art of Precision</p>
+<p id="status">Loading 3D Engine...</p>
+
+<script type="module">
+
+    const status = document.getElementById("status");
+
+    try {
+        const THREE = await import("three");
+
+        const { OrbitControls } = await import(
+            "three/addons/controls/OrbitControls.js"
+        );
+
+        const scene = new THREE.Scene();
+
+        const camera = new THREE.PerspectiveCamera(
+            45, 1, 0.1, 100
+        );
+
+        camera.position.set(0, 1, 5);
+
+        const renderer = new THREE.WebGLRenderer({
+            antialias: true,
+            alpha: true
+        });
+
+        renderer.setSize(400, 400);
+        document.body.appendChild(renderer.domElement);
+
+        const geometry = new THREE.TorusGeometry(
+            1, 0.18, 32, 128
+        );
+
+        const material = new THREE.MeshStandardMaterial({
+            color: 0xD4AF6A,
+            metalness: 0.7,
+            roughness: 0.25
+        });
+
+        const ring = new THREE.Mesh(geometry, material);
+        scene.add(ring);
+
+        const light = new THREE.DirectionalLight(
+            0xffffff, 4
+        );
+
+        light.position.set(3, 5, 5);
+        scene.add(light);
+
+        scene.add(new THREE.AmbientLight(0xffffff, 1.5));
+
+        const controls = new OrbitControls(
+            camera, renderer.domElement
+        );
+
+        controls.enableDamping = true;
+
+        function animate() {
+            ring.rotation.y += 0.008;
+            controls.update();
+            renderer.render(scene, camera);
+        }
+
+        renderer.setAnimationLoop(animate);
+
+        status.textContent =
+            `Three.js r${THREE.REVISION} | WebGL Engine Active`;
+
+    } catch (error) {
+        status.textContent = "Engine Error: " + error.message;
+        console.error(error);
+    }
+
+</script>
+
+</body>
+</html>
