@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Collections | VALÉORIN</title>
+    <meta name="description" content="Browse individual rings and bridal stacks by gemstone, metal and style.">
+    <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Manrope:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/collections.css">
+    <link rel="stylesheet" href="../css/design-preview.css">
+    <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <script defer src="../js/ui/collections.js"></script>
+</head>
+<body class="collections-page">
+    <header class="site-header">
+        <a href="../index.html" class="brand-logo">
+            <span class="brand-name gold-text">VALÉORIN</span>
+            <span class="brand-tagline">The Art of Precision</span>
+        </a>
+        <nav class="navigation" aria-label="Main navigation">
+            <a href="../index.html" class="nav-link"><i data-lucide="house"></i><span>Home</span></a>
+            <a href="explore.html" class="nav-link"><i data-lucide="compass"></i><span>Explore</span></a>
+            <a href="collections.html" class="nav-link active" aria-current="page"><i data-lucide="layout-grid"></i><span>Collections</span></a>
+            <a href="studio.html" class="nav-link"><i data-lucide="gem"></i><span>Studio</span></a>
+            <a href="atelier.html" class="nav-link"><i data-lucide="bookmark"></i><span>My Atelier</span></a>
+        </nav>
+    </header>
+
+    <main class="collections-main">
+        <h1 class="collections-title">
+            <i data-lucide="sparkle" aria-hidden="true"></i>
+            <span class="gold-text">The</span> <em>Collections</em>
+            <i data-lucide="sparkle" aria-hidden="true"></i>
+        </h1>
+        <div class="collection-tools" role="group" aria-label="Collection tools">
+            <button type="button" data-view="browse" aria-pressed="true" aria-controls="browsePanel"><i data-lucide="gallery-horizontal"></i> Browse Designs</button>
+            <button type="button" data-view="stack" aria-pressed="false" aria-controls="stackPanel" disabled><i data-lucide="layers"></i> Build Your Stack</button>
+            <button type="button" data-view="inspiration" aria-pressed="false" aria-controls="inspirationPanel" disabled><i data-lucide="image-up"></i> Design from Inspiration</button>
+            <button type="button" data-view="cost" aria-pressed="false" aria-controls="costPanel" disabled><i data-lucide="calculator"></i> Cost Estimator</button>
+        </div>
+
+        <section id="browsePanel" aria-label="Browse designs">
+            <div class="collection-toolbar">
+                <select id="categoryFilter" aria-label="Jewellery category">
+                    <option value="rings">Rings</option>
+                    <option disabled>Earrings</option>
+                    <option disabled>Necklaces</option>
+                    <option disabled>Bracelets</option>
+                    <option disabled>Bangles</option>
+                    <option disabled>Pendants</option>
+                    <option disabled>Brooches</option>
+                </select>
+                <div class="ring-switch" role="group" aria-label="Ring type">
+                    <button type="button" data-type="single" data-source="../data/collections/rings.json" aria-pressed="true">Single Rings</button>
+                    <button type="button" data-type="stacks" data-source="../data/collections/stacks.json" aria-pressed="false">Ring Stacks</button>
+                </div>
+                <select id="gemstoneFilter" aria-label="Gemstone"><option value="">Gemstone</option></select>
+                <select id="metalFilter" aria-label="Metal"><option value="">Metal</option></select>
+                <button type="button" id="filterToggle" aria-expanded="false" aria-controls="extraFilters"><i data-lucide="sliders-horizontal"></i> Filters</button>
+            </div>
+            <div id="extraFilters" hidden>
+                <select id="styleFilter" aria-label="Design style"><option value="">All styles</option></select>
+                <select id="cutFilter" aria-label="Stone cut"><option value="">All cuts</option></select>
+                <button type="button" id="clearFilters">Clear filters</button>
+            </div>
+            <p id="catalogueStatus" role="status"></p>
+            <noscript>Enable JavaScript to browse the collection.</noscript>
+            <div id="designGrid" class="design-grid"></div>
+        </section>
+
+        <!-- Enable each tool only when its controls are implemented. -->
+        <section id="stackPanel" hidden aria-label="Build your stack"></section>
+        <section id="inspirationPanel" hidden aria-label="Design from inspiration"></section>
+        <section id="costPanel" hidden aria-label="Cost estimator"></section>
+    </main>
+
+    <!-- The catalogue script will populate one copy per design. -->
+    <template id="designCard">
+        <article class="design-card">
+            <a class="design-link">
+                <img class="design-image" alt="" width="768" height="512" loading="lazy">
+                <h2 class="design-name"></h2>
+                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+            </a>
+            <button type="button" class="save-design" aria-label="Save design" aria-pressed="false">
+                <i data-lucide="bookmark" aria-hidden="true"></i>
+            </button>
+        </article>
+    </template>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => window.lucide?.createIcons());
+    </script>
+</body>
+</html>

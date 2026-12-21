@@ -1,0 +1,850 @@
+[
+  {
+    "id": "classic-duo",
+    "name": "Classic Duo",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "image": "../assets/images/collections/rings/stacks/classic-duo.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Solitaire",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Pavé",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm",
+      "spacingMm",
+      "bandOrder"
+    ]
+  },
+  {
+    "id": "royal-halo",
+    "name": "Royal Halo",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "image": "../assets/images/collections/rings/stacks/royal-halo.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Halo",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Blue Sapphire",
+            "cut": "Oval"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Curved pavé",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm",
+      "spacingMm",
+      "bandOrder"
+    ]
+  },
+  {
+    "id": "pear-crown",
+    "name": "Pear Crown",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Crown",
+    "image": "../assets/images/collections/rings/stacks/pear-crown.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Leaf crown",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Pear solitaire",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Pear"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm",
+      "spacingMm",
+      "bandOrder"
+    ]
+  },
+  {
+    "id": "vintage-trio",
+    "name": "Vintage Trio",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Vintage",
+    "image": "../assets/images/collections/rings/stacks/vintage-trio.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Arch",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      },
+      {
+        "position": "centre",
+        "design": "Halo",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Ruby",
+            "cut": "Oval"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Scalloped",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm",
+      "spacingMm",
+      "bandOrder"
+    ]
+  },
+  {
+    "id": "emerald-crown",
+    "name": "Emerald Crown",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Crown",
+    "image": "../assets/images/collections/rings/stacks/emerald-crown.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Crown",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Sapphire",
+            "cut": "Marquise"
+          }
+        ]
+      },
+      {
+        "position": "centre",
+        "design": "Solitaire",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Emerald",
+            "cut": "Oval"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Chevron",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Blue Sapphire",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm",
+      "spacingMm",
+      "bandOrder"
+    ]
+  },
+  {
+    "id": "blush-duo",
+    "name": "Blush Duo",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "image": "../assets/images/collections/rings/stacks/blush-duo.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Solitaire",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Sapphire",
+            "cut": "Pear"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Chevron",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm",
+      "spacingMm",
+      "bandOrder"
+    ]
+  },
+  {
+    "id": "jade-trio",
+    "name": "Jade Trio",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Beaded",
+    "image": "../assets/images/collections/rings/stacks/jade-trio.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Beaded",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      },
+      {
+        "position": "centre",
+        "design": "Bezel",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Jade",
+            "cut": "Oval Cabochon"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Beaded",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm",
+      "spacingMm",
+      "bandOrder"
+    ]
+  },
+  {
+    "id": "mixed-metal",
+    "name": "Mixed Metal",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Minimal",
+    "image": "../assets/images/collections/rings/stacks/mixed-metal.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Polished",
+        "metal": "Rose Gold",
+        "stones": []
+      },
+      {
+        "position": "centre",
+        "design": "Eternity",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Polished",
+        "metal": "Yellow Gold",
+        "stones": []
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm",
+      "spacingMm",
+      "bandOrder"
+    ]
+  },
+  {
+    "id": "oval-crown",
+    "name": "Oval Crown",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Crown",
+    "image": "../assets/images/collections/rings/stacks/oval-crown.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Arch",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      },
+      {
+        "position": "centre",
+        "design": "Solitaire",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Oval"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Curved pavé",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm",
+      "spacingMm",
+      "bandOrder"
+    ]
+  },
+  {
+    "id": "blush-tiara",
+    "name": "Blush Tiara",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Crown",
+    "image": "../assets/images/collections/rings/stacks/blush-tiara.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Tiara",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      },
+      {
+        "position": "centre",
+        "design": "Solitaire",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Sapphire",
+            "cut": "Oval"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Leaf curve",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm",
+      "spacingMm",
+      "bandOrder"
+    ]
+  },
+  {
+    "id": "emerald-peak",
+    "name": "Emerald Peak",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Chevron",
+    "image": "../assets/images/collections/rings/stacks/emerald-peak.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Peak",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      },
+      {
+        "position": "centre",
+        "design": "Solitaire",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Emerald",
+            "cut": "Pear"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Curved",
+        "metal": "Yellow Gold",
+        "stones": []
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm",
+      "spacingMm",
+      "bandOrder"
+    ]
+  },
+  {
+    "id": "radiant-blue",
+    "name": "Radiant Blue",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "image": "../assets/images/collections/rings/stacks/radiant-blue.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Channel",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Baguette"
+          }
+        ]
+      },
+      {
+        "position": "centre",
+        "design": "Solitaire",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Radiant"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Alternating",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Blue Sapphire",
+            "cut": "Round"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm",
+      "spacingMm",
+      "bandOrder"
+    ]
+  },
+  {
+    "id": "sapphire-sunburst",
+    "name": "Sapphire Sunburst",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Art Deco",
+    "image": "../assets/images/collections/rings/stacks/sapphire-sunburst.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Fan",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Baguette"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      },
+      {
+        "position": "centre",
+        "design": "Pavé solitaire",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Blue Sapphire",
+            "cut": "Round"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Fan",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Baguette"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm",
+      "spacingMm",
+      "bandOrder"
+    ]
+  },
+  {
+    "id": "pink-marquise",
+    "name": "Pink Marquise",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Chevron",
+    "image": "../assets/images/collections/rings/stacks/pink-marquise.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Chevron",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Sapphire",
+            "cut": "Round"
+          }
+        ]
+      },
+      {
+        "position": "centre",
+        "design": "Solitaire",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Chevron",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Sapphire",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm",
+      "spacingMm",
+      "bandOrder"
+    ]
+  },
+  {
+    "id": "champagne-arch",
+    "name": "Champagne Arch",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "image": "../assets/images/collections/rings/stacks/champagne-arch.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Polished",
+        "metal": "Yellow Gold",
+        "stones": []
+      },
+      {
+        "position": "centre",
+        "design": "Leaf shoulders",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Champagne Diamond",
+            "cut": "Oval"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Scalloped",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm",
+      "spacingMm",
+      "bandOrder"
+    ]
+  },
+  {
+    "id": "ruby-wreath",
+    "name": "Ruby Wreath",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Floral",
+    "image": "../assets/images/collections/rings/stacks/ruby-wreath.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Wreath",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      },
+      {
+        "position": "centre",
+        "design": "Leaf shoulders",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Ruby",
+            "cut": "Cushion"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Wreath",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm",
+      "spacingMm",
+      "bandOrder"
+    ]
+  }
+]

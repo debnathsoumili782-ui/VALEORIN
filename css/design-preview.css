@@ -1,0 +1,527 @@
+/* =========================================
+   VALÉORIN — LUXURY DESIGN PREVIEW
+   ========================================= */
+
+.design-preview {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    padding: 0;
+
+    width: min(88vw, 1120px);
+    max-width: 94vw;
+    max-height: 90dvh;
+
+    background: #001b14;
+    color: var(--ivory);
+
+    border: 1px solid rgba(224, 194, 125, 0.85);
+    border-radius: 22px;
+
+    overflow: auto;
+
+    box-shadow:
+        0 35px 100px rgba(0, 0, 0, 0.65),
+        0 0 45px rgba(212, 175, 106, 0.08);
+}
+
+.design-preview[open] {
+    animation: previewEntrance 0.5s
+        cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Background Blur */
+
+.design-preview::backdrop {
+    background: rgba(0, 10, 7, 0.72);
+
+    backdrop-filter: blur(9px);
+    -webkit-backdrop-filter: blur(9px);
+
+    animation: previewBackdrop 0.4s ease both;
+}
+
+body:has(.design-preview[open]) {
+    overflow: hidden;
+}
+
+/* Main Layout */
+
+.preview-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 520px;
+}
+
+/* Jewellery Image */
+
+.preview-visual {
+    position: relative;
+    overflow: hidden;
+    background: #00130d;
+}
+
+.preview-visual img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 1.2s
+        cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.preview-visual:hover img {
+    transform: scale(1.06);
+}
+
+/* Information Panel */
+
+.preview-info {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 65px 44px 40px;
+
+    background:
+        radial-gradient(
+            ellipse at 100% 0%,
+            rgba(0, 76, 51, 0.35),
+            transparent 65%
+        ),
+        linear-gradient(
+            135deg,
+            #002219,
+            #00140e
+        );
+}
+
+/* Top Controls */
+
+.preview-controls {
+    position: absolute;
+    top: 20px;
+    right: 24px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.preview-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 38px;
+    height: 38px;
+
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+
+    background: transparent;
+    color: #e5c786;
+
+    font-size: 24px;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.preview-icon svg {
+    width: 23px;
+    height: 23px;
+    stroke-width: 1.4;
+}
+
+.preview-icon:hover {
+    background: rgba(212, 175, 106, 0.12);
+    color: #fff0c2;
+    transform: scale(1.1);
+}
+
+.preview-icon[aria-pressed="true"] svg {
+    fill: #e5c786;
+}
+
+.preview-close:hover {
+    transform: rotate(90deg);
+}
+
+/* Category Label */
+
+.preview-category {
+    margin: 0 0 12px;
+
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 500;
+
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+
+    color: #e4c680;
+}
+
+/* Design Title */
+
+.preview-title {
+    margin: 0 0 18px;
+
+    font-family: var(--font-brand);
+    font-size: clamp(42px, 4vw, 70px);
+    font-weight: 500;
+
+    line-height: 1.05;
+
+    color: #fff1d6;
+}
+
+.preview-title em {
+    font-weight: 400;
+}
+
+/* Description */
+
+.preview-description {
+    margin: 0 0 24px;
+
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 400;
+
+    line-height: 1.75;
+
+    color: #e5e9e3;
+}
+
+/* Gold Divider */
+
+.preview-divider {
+    width: 100%;
+    height: 1px;
+
+    margin-bottom: 22px;
+
+    background: linear-gradient(
+        90deg,
+        #aa8749,
+        #f4dd9f,
+        #aa8749
+    );
+
+    opacity: 0.75;
+}
+
+/* Specifications */
+
+.preview-specs {
+    display: grid;
+    gap: 15px;
+
+    margin: 0 0 28px;
+}
+
+.preview-spec {
+    display: grid;
+    grid-template-columns: 42% 1fr;
+
+    gap: 12px;
+
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.preview-spec dt {
+    color: #cdb78e;
+}
+
+.preview-spec dd {
+    margin: 0;
+
+    color: #fff7e7;
+    font-weight: 500;
+
+    overflow-wrap: anywhere;
+}
+
+/* Expanded Design Details */
+
+.preview-details {
+    padding: 18px;
+    margin-bottom: 24px;
+
+    border: 1px solid rgba(212, 175, 106, 0.25);
+    border-radius: 12px;
+
+    background: rgba(0, 0, 0, 0.17);
+}
+
+.preview-details[hidden] {
+    display: none;
+}
+
+.preview-band {
+    padding: 12px 0;
+}
+
+.preview-band + .preview-band {
+    border-top: 1px solid rgba(212, 175, 106, 0.2);
+}
+
+.preview-band h3 {
+    margin: 0 0 6px;
+
+    font-family: var(--font-brand);
+    font-size: 24px;
+    font-weight: 600;
+
+    color: #f1d392;
+}
+
+.preview-band p {
+    margin: 0;
+
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 1.8;
+
+    color: #d6e1da;
+}
+
+/* Action Buttons */
+
+.preview-actions {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+
+    gap: 14px;
+
+    margin-top: auto;
+}
+
+.preview-btn {
+    position: relative;
+
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 9px;
+
+    min-height: 52px;
+    padding: 12px 14px;
+
+    border: 1px solid #d4af6a;
+    border-radius: 11px;
+
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 600;
+
+    text-decoration: none;
+    text-align: center;
+
+    cursor: pointer;
+    overflow: hidden;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        background 0.35s ease;
+}
+
+.preview-btn svg {
+    width: 19px;
+    height: 19px;
+    stroke-width: 1.6;
+
+    transition: transform 0.35s ease;
+}
+
+/* View Details */
+
+.preview-outline {
+    background: rgba(0, 39, 27, 0.45);
+    color: #fff1d6;
+}
+
+.preview-outline:hover {
+    background: rgba(212, 175, 106, 0.12);
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 20px
+        rgba(212, 175, 106, 0.1);
+}
+
+/* Explore in Studio */
+
+.preview-gold {
+    background: linear-gradient(
+        115deg,
+        #b88a44,
+        #f3d590,
+        #fff0bb,
+        #d7ac63,
+        #b8863c
+    );
+
+    color: #171207;
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, 0.65),
+        0 5px 20px rgba(212, 175, 106, 0.13);
+}
+
+.preview-gold::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        110deg,
+        transparent 25%,
+        rgba(255, 255, 255, 0.5),
+        transparent 75%
+    );
+
+    transform: translateX(-110%);
+    transition: transform 0.8s ease;
+
+    pointer-events: none;
+}
+
+.preview-gold:hover::before {
+    transform: translateX(110%);
+}
+
+.preview-gold:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 8px 25px
+        rgba(212, 175, 106, 0.3);
+}
+
+.preview-gold:hover svg {
+    transform: translateX(4px);
+}
+
+/* Keyboard Accessibility */
+
+.design-preview :focus-visible {
+    outline: 2px solid #ffe7a6;
+    outline-offset: 4px;
+}
+
+/* Animations */
+
+@keyframes previewEntrance {
+
+    from {
+        opacity: 0;
+        transform: translateY(24px) scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes previewBackdrop {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Tablet and Mobile */
+
+@media (max-width: 900px) {
+
+    .design-preview {
+        width: min(92vw, 600px);
+    }
+
+    .preview-layout {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    .preview-visual {
+        aspect-ratio: 3 / 2;
+    }
+
+    .preview-info {
+        padding: 52px 28px 30px;
+    }
+
+    .preview-controls {
+        top: 10px;
+        right: 15px;
+    }
+
+    .preview-title {
+        font-size: 44px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .design-preview {
+        border-radius: 16px;
+    }
+
+    .preview-info {
+        padding: 55px 20px 24px;
+    }
+
+    .preview-title {
+        font-size: 38px;
+    }
+
+    .preview-description {
+        font-size: 14px;
+    }
+
+    .preview-spec {
+        font-size: 14px;
+    }
+
+    .preview-actions {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .preview-btn {
+        min-height: 48px;
+        font-size: 14px;
+    }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .design-preview,
+    .design-preview::backdrop,
+    .design-preview *,
+    .design-preview *::before {
+        animation: none !important;
+        transition: none !important;
+    }
+}

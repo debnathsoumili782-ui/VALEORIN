@@ -1,0 +1,530 @@
+[
+  {
+    "id": "solitaire",
+    "name": "Solitaire",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/solitaire.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Classic",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm"
+    ]
+  },
+  {
+    "id": "halo",
+    "name": "Halo",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/halo.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Halo",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Blue Sapphire",
+            "cut": "Oval"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm"
+    ]
+  },
+  {
+    "id": "three-stone",
+    "name": "Three Stone",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/three-stone.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Trilogy",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Emerald",
+            "cut": "Emerald"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm"
+    ]
+  },
+  {
+    "id": "toi-et-moi",
+    "name": "Toi et Moi",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/toi-et-moi.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Bypass",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Sapphire",
+            "cut": "Pear"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Radiant"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm"
+    ]
+  },
+  {
+    "id": "eternity",
+    "name": "Eternity",
+    "category": "rings",
+    "type": "single",
+    "style": "Wedding",
+    "image": "../assets/images/collections/rings/single/eternity.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Eternity",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm"
+    ]
+  },
+  {
+    "id": "bezel",
+    "name": "Bezel",
+    "category": "rings",
+    "type": "single",
+    "style": "Statement",
+    "image": "../assets/images/collections/rings/single/bezel.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Bezel",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Jade",
+            "cut": "Oval Cabochon"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm"
+    ]
+  },
+  {
+    "id": "vintage",
+    "name": "Vintage",
+    "category": "rings",
+    "type": "single",
+    "style": "Vintage",
+    "image": "../assets/images/collections/rings/single/vintage.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Filigree",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Ruby",
+            "cut": "Oval"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm"
+    ]
+  },
+  {
+    "id": "chevron",
+    "name": "Chevron",
+    "category": "rings",
+    "type": "single",
+    "style": "Wedding",
+    "image": "../assets/images/collections/rings/single/chevron.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Chevron",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm"
+    ]
+  },
+  {
+    "id": "pink-leaf",
+    "name": "Pink Leaf",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/pink-leaf.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Leaf shoulders",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Sapphire",
+            "cut": "Oval"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm"
+    ]
+  },
+  {
+    "id": "radiant-split",
+    "name": "Radiant Split",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/radiant-split.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Split shank",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Radiant"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm"
+    ]
+  },
+  {
+    "id": "sapphire-spray",
+    "name": "Sapphire Spray",
+    "category": "rings",
+    "type": "single",
+    "style": "Floral",
+    "image": "../assets/images/collections/rings/single/sapphire-spray.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Asymmetric cluster",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Blue Sapphire",
+            "cut": "Pear"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm"
+    ]
+  },
+  {
+    "id": "emerald-five",
+    "name": "Emerald Five",
+    "category": "rings",
+    "type": "single",
+    "style": "Wedding",
+    "image": "../assets/images/collections/rings/single/emerald-five.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Five stone",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Emerald",
+            "cut": "Emerald"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm"
+    ]
+  },
+  {
+    "id": "marquise-vine",
+    "name": "Marquise Vine",
+    "category": "rings",
+    "type": "single",
+    "style": "Floral",
+    "image": "../assets/images/collections/rings/single/marquise-vine.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Vine",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm"
+    ]
+  },
+  {
+    "id": "ruby-lace",
+    "name": "Ruby Lace",
+    "category": "rings",
+    "type": "single",
+    "style": "Vintage",
+    "image": "../assets/images/collections/rings/single/ruby-lace.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Lace halo",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Ruby",
+            "cut": "Cushion"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm"
+    ]
+  },
+  {
+    "id": "aqua-oval",
+    "name": "Aqua Oval",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/aqua-oval.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Three stone",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Aquamarine",
+            "cut": "Oval"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Trapezoid"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm"
+    ]
+  },
+  {
+    "id": "pink-bypass",
+    "name": "Pink Bypass",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/pink-bypass.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Bypass",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Sapphire",
+            "cut": "Round"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Pear"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "bandWidthMm",
+      "bandThicknessMm",
+      "metal",
+      "gemstone",
+      "cut",
+      "stoneSizeMm"
+    ]
+  }
+]
