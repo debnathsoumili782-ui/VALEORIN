@@ -1,0 +1,81 @@
+/* =========================================
+   VALEORIN — GLOBAL DESIGN SYSTEM
+   ========================================= */
+
+:root {
+
+    /* Emerald Palette */
+    --emerald-950: #020d0a;
+    --emerald-900: #001b14;
+    --emerald-800: #002b20;
+    --emerald-700: #004332;
+    --emerald-600: #006048;
+
+    /* Gold Palette */
+    --gold-light: #fff0c2;
+    --gold-primary: #d4af6a;
+    --gold-deep: #b88a44;
+    --gold-dark: #86602b;
+
+    /* Typography Colours */
+    --ivory: #f5e9d3;
+    --white: #f8f8f5;
+    --text-muted: #b8c7c0;
+
+    /* Backgrounds */
+    --bg-primary: #020f0b;
+    --bg-secondary: #031b14;
+    --bg-panel: rgba(0, 27, 20, 0.85);
+
+    /* Premium Gradients */
+    --gradient-gold: linear-gradient(
+        115deg,
+        #b88636 0%,
+        #f5d58b 25%,
+        #ffe8ae 45%,
+        #d4a64f 70%,
+        #ad7930 100%
+    );
+
+    --gradient-emerald: radial-gradient(
+        ellipse at 65% 35%,
+        #004332 0%,
+        #002b20 35%,
+        #001b14 65%,
+        #020d0a 100%
+    );
+
+    --gradient-gold-text: linear-gradient(
+        110deg,
+        #b88a44,
+        #fff0c2,
+        #d4af6a,
+        #f8deb0
+    );
+
+    /* Font Families */
+    --font-brand: "Cormorant Garamond", Georgia, serif;
+    --font-heading: "Playfair Display", Georgia, serif;
+    --font-body: "Manrope", Arial, sans-serif;
+
+    /* Borders */
+    --border-gold: 1px solid rgba(212, 175, 106, 0.35);
+    --border-subtle: 1px solid rgba(255, 255, 255, 0.08);
+
+    /* Shadows */
+    --shadow-gold: 0 8px 30px rgba(212, 175, 106, 0.20);
+    --shadow-deep: 0 20px 60px rgba(0, 0, 0, 0.45);
+
+    /* Transitions */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.4s ease;
+    --transition-luxury: 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+
+    /* Layout */
+    --container-width: 1600px;
+    --header-height: 88px;
+    --radius-small: 6px;
+    --radius-medium: 12px;
+    --radius-large: 20px;
+
+}

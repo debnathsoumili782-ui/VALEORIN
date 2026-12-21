@@ -1,0 +1,290 @@
+/* =========================================
+   VALÉORIN — LANDING PAGE
+   ========================================= */
+
+.landing {
+    min-height: calc(100svh - 58px);
+    display: flex;
+    flex-direction: column;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 12, 8, 0.25),
+            transparent 60%
+        ),
+        url("../assets/images/hero-emerald.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* NAVIGATION */
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 22px 5%;
+    min-height: var(--header-height);
+
+    background: linear-gradient(
+        180deg,
+        rgba(0, 12, 8, 0.85),
+        transparent
+    );
+}
+
+/* BRAND IDENTITY */
+
+.brand-logo {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.brand-name {
+    font-family: var(--font-brand);
+    font-size: clamp(30px, 3vw, 46px);
+    font-weight: 600;
+    letter-spacing: 0.24em;
+    padding-left: 0.24em;
+    line-height: 1.1;
+}
+
+.brand-tagline {
+    font-family: var(--font-brand);
+    font-size: 16px;
+    font-style: italic;
+    letter-spacing: 0.24em;
+    color: var(--gold-light);
+    margin-top: 5px;
+}
+
+/* NAVIGATION LINKS */
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: clamp(24px, 4vw, 75px);
+}
+
+.nav-link {
+    position: relative;
+    padding: 10px 0;
+
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--white);
+
+    transition: color var(--transition-normal);
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 1px;
+
+    background: var(--gradient-gold);
+
+    transform: scaleX(0);
+    transition: transform var(--transition-normal);
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--gold-primary);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    transform: scaleX(1);
+}
+
+/* HERO SECTION */
+
+.hero {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 60px 5% 100px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-label {
+    font-size: clamp(11px, 1.15vw, 17px);
+    font-weight: 500;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--gold-primary);
+
+    margin-bottom: 26px;
+}
+
+.hero-title {
+    font-family: var(--font-brand);
+    font-size: clamp(70px, 8vw, 145px);
+    font-style: italic;
+    font-weight: 500;
+
+    line-height: 0.93;
+    letter-spacing: -0.035em;
+
+    color: var(--ivory);
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 38px;
+
+    margin-top: 60px;
+}
+
+.explore-link {
+    font-size: 17px;
+    color: var(--ivory);
+
+    padding-bottom: 5px;
+    border-bottom: 1px solid var(--gold-primary);
+
+    transition: color var(--transition-normal);
+}
+
+.explore-link:hover {
+    color: var(--gold-primary);
+}
+
+/* FOOTER */
+
+.site-footer {
+    min-height: 58px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #010e09;
+    border-top: 1px solid var(--gold-deep);
+
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    color: var(--text-muted);
+}
+
+.site-footer span {
+    color: var(--ivory);
+}
+
+/* MOBILE PREVIEW */
+
+@media (max-width: 900px) {
+
+    .site-header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navigation {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .nav-link {
+        font-size: 13px;
+    }
+
+    .landing {
+        background-position: 62% center;
+    }
+
+    .hero {
+        background: linear-gradient(
+            90deg,
+            rgba(0, 15, 10, 0.88),
+            rgba(0, 15, 10, 0.25)
+        );
+    }
+
+    .hero-title {
+        font-size: clamp(58px, 12vw, 90px);
+    }
+
+    .hero-actions {
+        gap: 22px;
+        margin-top: 40px;
+    }
+
+    .site-footer {
+        font-size: 11px;
+        text-align: center;
+        padding: 12px;
+    }
+}
+/* Full-screen landing */
+
+.landing {
+    min-height: 100svh;
+    background-color: #010e09;
+}
+
+/* Jewellery composition refinement */
+
+@media (min-width: 1101px) {
+
+    .landing {
+        background-image:
+            linear-gradient(
+                90deg,
+                #010e09 0%,
+                #010e09 12%,
+                rgba(1, 14, 9, 0.75) 20%,
+                transparent 43%
+            ),
+            linear-gradient(
+                0deg,
+                #010e09 0%,
+                transparent 13%
+            ),
+            url("../assets/images/hero-emerald.png");
+
+        background-size:
+            100% 100%,
+            100% 100%,
+            88% auto;
+
+        background-position:
+            center,
+            center,
+            right top;
+
+        background-repeat: no-repeat;
+    }
+
+    .hero {
+        padding-bottom: 100px;
+    }
+}
+@media (min-width: 1101px) {
+
+    .landing {
+        background-size:
+            100% 100%,
+            100% 100%,
+            min(88%, 175svh) auto;
+    }
+
+}
