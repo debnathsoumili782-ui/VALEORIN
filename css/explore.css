@@ -1,0 +1,647 @@
+/* =========================================
+   VALÉORIN — EXPLORE JEWELLERY
+   ========================================= */
+
+body.explore-page {
+    min-height: 100svh;
+    height: auto;
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 35%,
+            #003023 0%,
+            #001b13 42%,
+            #001109 75%,
+            #020d09 100%
+        );
+
+    color: var(--ivory);
+}
+
+/* =========================================
+   MAIN CONTAINER
+   ========================================= */
+
+.explore-main {
+    width: 94.5%;
+    margin: 0 auto;
+    padding: 0 0 34px;
+}
+
+/* =========================================
+   LUXURY HEADING
+   ========================================= */
+
+.explore-intro {
+    text-align: center;
+
+    margin: clamp(22px, 3.5vh, 42px) 0
+            clamp(24px, 3.5vh, 42px);
+
+    animation: exploreReveal 1s
+        cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.explore-heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(18px, 2.5vw, 42px);
+}
+
+.explore-title {
+    margin: 0;
+
+    font-family: var(--font-brand);
+    font-size: clamp(52px, 5vw, 84px);
+    font-weight: 500;
+    line-height: 1.05;
+    letter-spacing: -0.025em;
+}
+
+.explore-title em {
+    font-family: var(--font-brand);
+    font-style: italic;
+    font-weight: 400;
+
+    color: #f8efdd;
+}
+
+.explore-subtitle {
+    margin: 12px 0 0;
+
+    font-family: var(--font-body);
+    font-size: clamp(15px, 1.25vw, 21px);
+    font-weight: 400;
+
+    letter-spacing: 0.02em;
+    color: #e8e9df;
+}
+
+/* =========================================
+   GOLDEN ORNAMENTS
+   ========================================= */
+
+.ornament {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.ornament-line {
+    display: block;
+
+    width: clamp(55px, 6vw, 105px);
+    height: 1px;
+}
+
+.ornament-left .ornament-line {
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #d4af6a,
+        #fff0bc
+    );
+}
+
+.ornament-right .ornament-line {
+    background: linear-gradient(
+        90deg,
+        #fff0bc,
+        #d4af6a,
+        transparent
+    );
+}
+
+.ornament svg {
+    width: 22px;
+    height: 22px;
+
+    color: var(--gold-primary);
+    stroke-width: 1.3;
+
+    animation: ornamentGlow 4s ease-in-out infinite;
+}
+
+/* =========================================
+   JEWELLERY GRID
+   ========================================= */
+
+.jewellery-grid {
+    display: grid;
+
+    grid-template-columns:
+        1.2fr
+        repeat(3, minmax(0, 1fr));
+
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+
+    gap: clamp(12px, 1vw, 20px);
+
+    height: clamp(470px, 65svh, 780px);
+}
+
+/* =========================================
+   JEWELLERY CARDS
+   ========================================= */
+
+.jewellery-card {
+    position: relative;
+    isolation: isolate;
+
+    display: block;
+
+    min-width: 0;
+    min-height: 0;
+
+    overflow: hidden;
+
+    border-radius: 13px;
+    border: 1px solid rgba(224, 190, 119, 0.75);
+
+    background: #00160f;
+
+    text-decoration: none;
+
+    box-shadow:
+        0 10px 28px rgba(0, 0, 0, 0.26),
+        inset 0 1px 1px rgba(255, 237, 185, 0.08);
+
+    transition:
+        border-color 0.5s ease,
+        box-shadow 0.6s ease;
+
+    animation: cardEntrance 0.9s
+        cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+/* Featured Ring */
+
+.featured-card {
+    grid-column: 1;
+    grid-row: 1 / 3;
+}
+
+/* Jewellery Images */
+
+.card-image {
+    position: absolute;
+    inset: 0;
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition:
+        transform 1.2s cubic-bezier(0.22, 1, 0.36, 1),
+        filter 0.8s ease;
+}
+
+/* =========================================
+   CINEMATIC IMAGE OVERLAY
+   ========================================= */
+
+.card-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            to top,
+            rgba(0, 12, 8, 0.88) 0%,
+            rgba(0, 17, 11, 0.38) 18%,
+            transparent 45%
+        );
+}
+
+/* =========================================
+   CARD TYPOGRAPHY
+   ========================================= */
+
+.card-content {
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    z-index: 3;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: clamp(15px, 1.35vw, 26px);
+
+    pointer-events: none;
+}
+
+.card-content h2 {
+    margin: 0;
+
+    font-family: var(--font-brand);
+    font-size: clamp(26px, 2.1vw, 38px);
+    font-weight: 500;
+
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+
+    color: #fff4df;
+
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
+
+    transition:
+        color 0.5s ease,
+        transform 0.6s ease;
+}
+
+.card-content svg {
+    width: 25px;
+    height: 25px;
+
+    color: #f1cf87;
+    stroke-width: 1.5;
+
+    transition:
+        transform 0.55s ease,
+        filter 0.55s ease;
+}
+
+/* =========================================
+   GOLDEN LIGHT REFLECTION
+   ========================================= */
+
+.jewellery-card::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    z-index: 2;
+
+    pointer-events: none;
+
+    background: linear-gradient(
+        115deg,
+        transparent 30%,
+        rgba(255, 244, 208, 0.03) 42%,
+        rgba(255, 235, 173, 0.15) 50%,
+        rgba(255, 244, 208, 0.03) 58%,
+        transparent 70%
+    );
+
+    transform: translateX(-120%);
+}
+
+/* =========================================
+   LUXURY HOVER INTERACTIONS
+   ========================================= */
+
+@media (hover: hover) {
+
+    .jewellery-card:hover {
+        border-color: #ffe5a3;
+
+        box-shadow:
+            0 12px 38px rgba(0, 0, 0, 0.42),
+            0 0 22px rgba(212, 175, 106, 0.18);
+    }
+
+    .jewellery-card:hover .card-image {
+        transform: scale(1.075);
+
+        filter:
+            brightness(1.08)
+            saturate(1.08);
+    }
+
+    .jewellery-card:hover .card-content h2 {
+        color: #ffe5a7;
+        transform: translateY(-3px);
+    }
+
+    .jewellery-card:hover .card-content svg {
+        transform: translate(4px, -4px);
+
+        filter:
+            drop-shadow(0 0 6px rgba(255, 218, 135, 0.65));
+    }
+
+    .jewellery-card:hover::after {
+        animation: luxuryReflection 1.15s ease;
+    }
+}
+
+.jewellery-card:focus-visible {
+    outline: 2px solid var(--gold-light);
+    outline-offset: 4px;
+}
+
+/* =========================================
+   STAGGERED ENTRANCE ANIMATION
+   ========================================= */
+
+.jewellery-card:nth-child(1) {
+    animation-delay: 0.15s;
+}
+
+.jewellery-card:nth-child(2) {
+    animation-delay: 0.25s;
+}
+
+.jewellery-card:nth-child(3) {
+    animation-delay: 0.35s;
+}
+
+.jewellery-card:nth-child(4) {
+    animation-delay: 0.45s;
+}
+
+.jewellery-card:nth-child(5) {
+    animation-delay: 0.55s;
+}
+
+.jewellery-card:nth-child(6) {
+    animation-delay: 0.65s;
+}
+
+.jewellery-card:nth-child(7) {
+    animation-delay: 0.75s;
+}
+
+/* =========================================
+   KEYFRAMES
+   ========================================= */
+
+@keyframes exploreReveal {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes cardEntrance {
+
+    from {
+        opacity: 0;
+        transform: translateY(32px) scale(0.975);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes luxuryReflection {
+
+    from {
+        transform: translateX(-120%);
+    }
+
+    to {
+        transform: translateX(120%);
+    }
+}
+
+@keyframes ornamentGlow {
+
+    0%, 100% {
+        opacity: 0.65;
+        filter: drop-shadow(0 0 2px #b88a44);
+    }
+
+    50% {
+        opacity: 1;
+        filter: drop-shadow(0 0 8px #eac47a);
+    }
+}
+
+/* =========================================
+   TABLET RESPONSIVENESS
+   ========================================= */
+
+@media (max-width: 1100px) {
+
+    .jewellery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: none;
+        grid-auto-rows: 300px;
+
+        height: auto;
+    }
+
+    .featured-card {
+        grid-column: 1 / -1;
+        grid-row: auto;
+    }
+
+    .featured-card .card-image {
+        object-fit: contain;
+    }
+
+    .explore-title {
+        font-size: 56px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+   ========================================= */
+
+@media (max-width: 600px) {
+
+    .explore-main {
+        width: 92%;
+        padding-bottom: 25px;
+    }
+
+    .explore-intro {
+        margin: 30px 0 24px;
+    }
+
+    .explore-title {
+        font-size: clamp(34px, 9vw, 46px);
+    }
+
+    .explore-subtitle {
+        font-size: 14px;
+        margin-top: 10px;
+    }
+
+    .ornament {
+        display: none;
+    }
+
+    .jewellery-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: auto;
+        gap: 15px;
+    }
+
+    .jewellery-card {
+        aspect-ratio: 5 / 4;
+        border-radius: 12px;
+    }
+
+    .featured-card {
+        aspect-ratio: 5 / 6;
+    }
+
+    .featured-card .card-image {
+        object-fit: cover;
+    }
+
+    .card-content {
+        padding: 18px;
+    }
+
+    .card-content h2 {
+        font-size: 30px;
+    }
+
+    .card-content svg {
+        width: 22px;
+        height: 22px;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .explore-page *,
+    .explore-page *::before,
+    .explore-page *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+/* =========================================
+   DESKTOP VISUAL REFINEMENT
+   ========================================= */
+
+@media (min-width: 1101px) {
+
+    body.explore-page {
+        display: flex;
+        flex-direction: column;
+
+        min-height: 100svh;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    .explore-page .site-header {
+        flex-shrink: 0;
+        margin-top: 15px;
+    }
+
+    .explore-main {
+        display: flex;
+        flex-direction: column;
+
+        flex: 1;
+
+        width: 94.5%;
+        padding-bottom: 24px;
+
+        box-sizing: border-box;
+    }
+
+    .explore-intro {
+        margin: clamp(14px, 2.3svh, 26px) 0;
+        flex-shrink: 0;
+    }
+
+    .explore-title {
+        font-size: clamp(48px, 4.3vw, 72px);
+        line-height: 1;
+    }
+
+    .explore-subtitle {
+        margin-top: 9px;
+        font-size: clamp(14px, 1.1vw, 18px);
+    }
+
+    .jewellery-grid {
+        flex: 1 0 380px;
+
+        height: auto;
+        min-height: 380px;
+
+        grid-template-columns:
+            1.2fr
+            repeat(3, minmax(0, 1fr));
+
+        grid-template-rows:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 14px;
+    }
+
+    .jewellery-card {
+        border-radius: 12px;
+    }
+
+    .card-content {
+        padding: 16px 20px;
+    }
+
+    .card-content h2 {
+        font-size: clamp(25px, 1.9vw, 34px);
+    }
+
+    .card-content svg {
+        width: 22px;
+        height: 22px;
+    }
+
+    /* Individual Jewellery Positioning */
+
+    .featured-card .card-image {
+        object-position: center 25%;
+    }
+
+    [data-category="earrings"] .card-image {
+        object-position: center 15%;
+    }
+
+    [data-category="necklaces"] .card-image {
+        object-position: center 30%;
+    }
+
+    [data-category="bracelets"] .card-image {
+        object-position: center 40%;
+    }
+
+    [data-category="bangles"] .card-image {
+        object-position: center 40%;
+    }
+
+    [data-category="pendants"] .card-image {
+        object-position: center 25%;
+    }
+
+    [data-category="brooches"] .card-image {
+        object-position: center 10%;
+    }
+
+}
