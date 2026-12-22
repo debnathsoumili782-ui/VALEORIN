@@ -1,65 +1,19 @@
 [
   {
-    "id": "classic-duo",
-    "name": "Classic Duo",
+    "id": "bridal-01",
+    "name": "Ivory Promise",
     "category": "rings",
     "type": "stacks",
     "style": "Bridal",
-    "image": "../assets/images/collections/rings/stacks/classic-duo.webp",
+    "description": "Round solitaire in platinum with a diamond and a pavé band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-01.webp",
     "bands": [
       {
         "position": "upper",
-        "design": "Solitaire",
-        "metal": "Yellow Gold",
-        "stones": [
-          {
-            "gemstone": "Diamond",
-            "cut": "Round"
-          }
-        ]
-      },
-      {
-        "position": "lower",
-        "design": "Pavé",
-        "metal": "Yellow Gold",
-        "stones": [
-          {
-            "gemstone": "Diamond",
-            "cut": "Round"
-          }
-        ]
-      }
-    ],
-    "customization": [
-      "innerDiameterMm",
-      "bandWidthMm",
-      "bandThicknessMm",
-      "metal",
-      "gemstone",
-      "cut",
-      "stoneSizeMm",
-      "spacingMm",
-      "bandOrder"
-    ]
-  },
-  {
-    "id": "royal-halo",
-    "name": "Royal Halo",
-    "category": "rings",
-    "type": "stacks",
-    "style": "Bridal",
-    "image": "../assets/images/collections/rings/stacks/royal-halo.webp",
-    "bands": [
-      {
-        "position": "upper",
-        "design": "Halo",
+        "design": "Round solitaire engagement ring",
         "metal": "Platinum",
         "stones": [
           {
-            "gemstone": "Blue Sapphire",
-            "cut": "Oval"
-          },
-          {
             "gemstone": "Diamond",
             "cut": "Round"
           }
@@ -67,7 +21,7 @@
       },
       {
         "position": "lower",
-        "design": "Curved pavé",
+        "design": "Pavé band",
         "metal": "Platinum",
         "stones": [
           {
@@ -77,340 +31,20 @@
         ]
       }
     ],
-    "customization": [
-      "innerDiameterMm",
-      "bandWidthMm",
-      "bandThicknessMm",
-      "metal",
-      "gemstone",
-      "cut",
-      "stoneSizeMm",
-      "spacingMm",
-      "bandOrder"
-    ]
+    "customization": []
   },
   {
-    "id": "pear-crown",
-    "name": "Pear Crown",
-    "category": "rings",
-    "type": "stacks",
-    "style": "Crown",
-    "image": "../assets/images/collections/rings/stacks/pear-crown.webp",
-    "bands": [
-      {
-        "position": "upper",
-        "design": "Leaf crown",
-        "metal": "Yellow Gold",
-        "stones": [
-          {
-            "gemstone": "Diamond",
-            "cut": "Marquise"
-          }
-        ]
-      },
-      {
-        "position": "lower",
-        "design": "Pear solitaire",
-        "metal": "Yellow Gold",
-        "stones": [
-          {
-            "gemstone": "Diamond",
-            "cut": "Pear"
-          },
-          {
-            "gemstone": "Diamond",
-            "cut": "Round"
-          }
-        ]
-      }
-    ],
-    "customization": [
-      "innerDiameterMm",
-      "bandWidthMm",
-      "bandThicknessMm",
-      "metal",
-      "gemstone",
-      "cut",
-      "stoneSizeMm",
-      "spacingMm",
-      "bandOrder"
-    ]
-  },
-  {
-    "id": "vintage-trio",
-    "name": "Vintage Trio",
-    "category": "rings",
-    "type": "stacks",
-    "style": "Vintage",
-    "image": "../assets/images/collections/rings/stacks/vintage-trio.webp",
-    "bands": [
-      {
-        "position": "upper",
-        "design": "Arch",
-        "metal": "Yellow Gold",
-        "stones": [
-          {
-            "gemstone": "Diamond",
-            "cut": "Round"
-          }
-        ]
-      },
-      {
-        "position": "centre",
-        "design": "Halo",
-        "metal": "Yellow Gold",
-        "stones": [
-          {
-            "gemstone": "Ruby",
-            "cut": "Oval"
-          },
-          {
-            "gemstone": "Diamond",
-            "cut": "Round"
-          }
-        ]
-      },
-      {
-        "position": "lower",
-        "design": "Scalloped",
-        "metal": "Yellow Gold",
-        "stones": [
-          {
-            "gemstone": "Diamond",
-            "cut": "Round"
-          }
-        ]
-      }
-    ],
-    "customization": [
-      "innerDiameterMm",
-      "bandWidthMm",
-      "bandThicknessMm",
-      "metal",
-      "gemstone",
-      "cut",
-      "stoneSizeMm",
-      "spacingMm",
-      "bandOrder"
-    ]
-  },
-  {
-    "id": "emerald-crown",
-    "name": "Emerald Crown",
-    "category": "rings",
-    "type": "stacks",
-    "style": "Crown",
-    "image": "../assets/images/collections/rings/stacks/emerald-crown.webp",
-    "bands": [
-      {
-        "position": "upper",
-        "design": "Crown",
-        "metal": "Rose Gold",
-        "stones": [
-          {
-            "gemstone": "Pink Sapphire",
-            "cut": "Marquise"
-          }
-        ]
-      },
-      {
-        "position": "centre",
-        "design": "Solitaire",
-        "metal": "Yellow Gold",
-        "stones": [
-          {
-            "gemstone": "Emerald",
-            "cut": "Oval"
-          }
-        ]
-      },
-      {
-        "position": "lower",
-        "design": "Chevron",
-        "metal": "White Gold",
-        "stones": [
-          {
-            "gemstone": "Blue Sapphire",
-            "cut": "Round"
-          }
-        ]
-      }
-    ],
-    "customization": [
-      "innerDiameterMm",
-      "bandWidthMm",
-      "bandThicknessMm",
-      "metal",
-      "gemstone",
-      "cut",
-      "stoneSizeMm",
-      "spacingMm",
-      "bandOrder"
-    ]
-  },
-  {
-    "id": "blush-duo",
-    "name": "Blush Duo",
+    "id": "bridal-02",
+    "name": "Golden Vow",
     "category": "rings",
     "type": "stacks",
     "style": "Bridal",
-    "image": "../assets/images/collections/rings/stacks/blush-duo.webp",
+    "description": "Oval solitaire in yellow gold with a diamond and a polished band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-02.webp",
     "bands": [
       {
         "position": "upper",
-        "design": "Solitaire",
-        "metal": "Rose Gold",
-        "stones": [
-          {
-            "gemstone": "Pink Sapphire",
-            "cut": "Pear"
-          }
-        ]
-      },
-      {
-        "position": "lower",
-        "design": "Chevron",
-        "metal": "Rose Gold",
-        "stones": [
-          {
-            "gemstone": "Diamond",
-            "cut": "Round"
-          }
-        ]
-      }
-    ],
-    "customization": [
-      "innerDiameterMm",
-      "bandWidthMm",
-      "bandThicknessMm",
-      "metal",
-      "gemstone",
-      "cut",
-      "stoneSizeMm",
-      "spacingMm",
-      "bandOrder"
-    ]
-  },
-  {
-    "id": "jade-trio",
-    "name": "Jade Trio",
-    "category": "rings",
-    "type": "stacks",
-    "style": "Beaded",
-    "image": "../assets/images/collections/rings/stacks/jade-trio.webp",
-    "bands": [
-      {
-        "position": "upper",
-        "design": "Beaded",
-        "metal": "Yellow Gold",
-        "stones": [
-          {
-            "gemstone": "Diamond",
-            "cut": "Round"
-          }
-        ]
-      },
-      {
-        "position": "centre",
-        "design": "Bezel",
-        "metal": "Yellow Gold",
-        "stones": [
-          {
-            "gemstone": "Jade",
-            "cut": "Oval Cabochon"
-          }
-        ]
-      },
-      {
-        "position": "lower",
-        "design": "Beaded",
-        "metal": "Yellow Gold",
-        "stones": [
-          {
-            "gemstone": "Diamond",
-            "cut": "Round"
-          }
-        ]
-      }
-    ],
-    "customization": [
-      "innerDiameterMm",
-      "bandWidthMm",
-      "bandThicknessMm",
-      "metal",
-      "gemstone",
-      "cut",
-      "stoneSizeMm",
-      "spacingMm",
-      "bandOrder"
-    ]
-  },
-  {
-    "id": "mixed-metal",
-    "name": "Mixed Metal",
-    "category": "rings",
-    "type": "stacks",
-    "style": "Minimal",
-    "image": "../assets/images/collections/rings/stacks/mixed-metal.webp",
-    "bands": [
-      {
-        "position": "upper",
-        "design": "Polished",
-        "metal": "Rose Gold",
-        "stones": []
-      },
-      {
-        "position": "centre",
-        "design": "Eternity",
-        "metal": "White Gold",
-        "stones": [
-          {
-            "gemstone": "Diamond",
-            "cut": "Round"
-          }
-        ]
-      },
-      {
-        "position": "lower",
-        "design": "Polished",
-        "metal": "Yellow Gold",
-        "stones": []
-      }
-    ],
-    "customization": [
-      "innerDiameterMm",
-      "bandWidthMm",
-      "bandThicknessMm",
-      "metal",
-      "gemstone",
-      "cut",
-      "stoneSizeMm",
-      "spacingMm",
-      "bandOrder"
-    ]
-  },
-  {
-    "id": "oval-crown",
-    "name": "Oval Crown",
-    "category": "rings",
-    "type": "stacks",
-    "style": "Crown",
-    "image": "../assets/images/collections/rings/stacks/oval-crown.webp",
-    "bands": [
-      {
-        "position": "upper",
-        "design": "Arch",
-        "metal": "Yellow Gold",
-        "stones": [
-          {
-            "gemstone": "Diamond",
-            "cut": "Round"
-          }
-        ]
-      },
-      {
-        "position": "centre",
-        "design": "Solitaire",
+        "design": "Oval solitaire engagement ring",
         "metal": "Yellow Gold",
         "stones": [
           {
@@ -421,142 +55,858 @@
       },
       {
         "position": "lower",
-        "design": "Curved pavé",
-        "metal": "Yellow Gold",
-        "stones": [
-          {
-            "gemstone": "Diamond",
-            "cut": "Round"
-          }
-        ]
-      }
-    ],
-    "customization": [
-      "innerDiameterMm",
-      "bandWidthMm",
-      "bandThicknessMm",
-      "metal",
-      "gemstone",
-      "cut",
-      "stoneSizeMm",
-      "spacingMm",
-      "bandOrder"
-    ]
-  },
-  {
-    "id": "blush-tiara",
-    "name": "Blush Tiara",
-    "category": "rings",
-    "type": "stacks",
-    "style": "Crown",
-    "image": "../assets/images/collections/rings/stacks/blush-tiara.webp",
-    "bands": [
-      {
-        "position": "upper",
-        "design": "Tiara",
-        "metal": "Rose Gold",
-        "stones": [
-          {
-            "gemstone": "Diamond",
-            "cut": "Marquise"
-          }
-        ]
-      },
-      {
-        "position": "centre",
-        "design": "Solitaire",
-        "metal": "Rose Gold",
-        "stones": [
-          {
-            "gemstone": "Pink Sapphire",
-            "cut": "Oval"
-          }
-        ]
-      },
-      {
-        "position": "lower",
-        "design": "Leaf curve",
-        "metal": "Rose Gold",
-        "stones": [
-          {
-            "gemstone": "Diamond",
-            "cut": "Marquise"
-          }
-        ]
-      }
-    ],
-    "customization": [
-      "innerDiameterMm",
-      "bandWidthMm",
-      "bandThicknessMm",
-      "metal",
-      "gemstone",
-      "cut",
-      "stoneSizeMm",
-      "spacingMm",
-      "bandOrder"
-    ]
-  },
-  {
-    "id": "emerald-peak",
-    "name": "Emerald Peak",
-    "category": "rings",
-    "type": "stacks",
-    "style": "Chevron",
-    "image": "../assets/images/collections/rings/stacks/emerald-peak.webp",
-    "bands": [
-      {
-        "position": "upper",
-        "design": "Peak",
-        "metal": "Yellow Gold",
-        "stones": [
-          {
-            "gemstone": "Diamond",
-            "cut": "Round"
-          }
-        ]
-      },
-      {
-        "position": "centre",
-        "design": "Solitaire",
-        "metal": "Yellow Gold",
-        "stones": [
-          {
-            "gemstone": "Emerald",
-            "cut": "Pear"
-          }
-        ]
-      },
-      {
-        "position": "lower",
-        "design": "Curved",
+        "design": "Polished band",
         "metal": "Yellow Gold",
         "stones": []
       }
     ],
-    "customization": [
-      "innerDiameterMm",
-      "bandWidthMm",
-      "bandThicknessMm",
-      "metal",
-      "gemstone",
-      "cut",
-      "stoneSizeMm",
-      "spacingMm",
-      "bandOrder"
-    ]
+    "customization": []
   },
   {
-    "id": "radiant-blue",
-    "name": "Radiant Blue",
+    "id": "bridal-03",
+    "name": "Rose Veil",
     "category": "rings",
     "type": "stacks",
     "style": "Bridal",
-    "image": "../assets/images/collections/rings/stacks/radiant-blue.webp",
+    "description": "Marquise solitaire in rose gold with a diamond and a pavé chevron band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-03.webp",
     "bands": [
       {
         "position": "upper",
-        "design": "Channel",
+        "design": "Marquise solitaire engagement ring",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Pavé chevron band",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-04",
+    "name": "Quiet Light",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Emerald solitaire in platinum with a diamond and a baguette channel band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-04.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Emerald solitaire engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Emerald"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Baguette channel band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Baguette"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-05",
+    "name": "Silk Knot",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Marquise solitaire in yellow gold with a diamond and a twisted rope band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-05.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Marquise solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Twisted rope band",
+        "metal": "Yellow Gold",
+        "stones": []
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-06",
+    "name": "Petal Kiss",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Cushion solitaire in rose gold with a diamond and a marquise leaf band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-06.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Cushion solitaire engagement ring",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Cushion"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Marquise leaf band",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-07",
+    "name": "First Blush",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Oval solitaire in rose gold with a pink diamond and a pavé chevron band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-07.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Oval solitaire engagement ring",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Diamond",
+            "cut": "Oval"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Pavé chevron band",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-08",
+    "name": "Rose Sonata",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Oval solitaire in platinum with a pink diamond and a polished chevron band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-08.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Oval solitaire engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Pink Diamond",
+            "cut": "Oval"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Polished chevron band",
+        "metal": "Platinum",
+        "stones": []
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-09",
+    "name": "Peony",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Cushion solitaire in yellow gold with a pink diamond and a baguette channel band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-09.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Cushion solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Diamond",
+            "cut": "Cushion"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Baguette channel band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Baguette"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-10",
+    "name": "Ballet",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Radiant solitaire in rose gold with a pink diamond and a twisted rope band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-10.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Radiant solitaire engagement ring",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Diamond",
+            "cut": "Radiant"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Twisted rope band",
+        "metal": "Rose Gold",
+        "stones": []
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-11",
+    "name": "Dawn Mist",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Marquise solitaire in platinum with a pink diamond and a pavé chevron band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-11.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Marquise solitaire engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Pink Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Pavé chevron band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-12",
+    "name": "Pink Whisper",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Round solitaire in rose gold with a pink diamond and a marquise leaf band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-12.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Round solitaire engagement ring",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Diamond",
+            "cut": "Round"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Marquise leaf band",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-13",
+    "name": "Sunlit",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Radiant solitaire in yellow gold with a yellow diamond and a pavé band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-13.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Radiant solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Yellow Diamond",
+            "cut": "Radiant"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Pavé band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-14",
+    "name": "Lemon Drop",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Marquise solitaire in platinum with a yellow diamond and a polished chevron band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-14.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Marquise solitaire engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Yellow Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Polished chevron band",
+        "metal": "Platinum",
+        "stones": []
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-15",
+    "name": "Honey Silk",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Oval solitaire in yellow gold with a yellow diamond and a twisted rope band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-15.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Oval solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Yellow Diamond",
+            "cut": "Oval"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Twisted rope band",
+        "metal": "Yellow Gold",
+        "stones": []
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-16",
+    "name": "Primrose",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Cushion solitaire in platinum with a yellow diamond and a baguette channel band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-16.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Cushion solitaire engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Yellow Diamond",
+            "cut": "Cushion"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Baguette channel band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Baguette"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-17",
+    "name": "Butterlight",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Emerald solitaire in yellow gold with a yellow diamond and a polished band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-17.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Emerald solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Yellow Diamond",
+            "cut": "Emerald"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Polished band",
+        "metal": "Yellow Gold",
+        "stones": []
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-18",
+    "name": "Solstice",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Round solitaire in yellow gold with a yellow diamond and a marquise leaf band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-18.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Round solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Yellow Diamond",
+            "cut": "Round"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Marquise leaf band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-19",
+    "name": "Glacial",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Oval solitaire in platinum with a blue diamond and a pavé band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-19.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Oval solitaire engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Blue Diamond",
+            "cut": "Oval"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Pavé band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-20",
+    "name": "Blue Hour",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Emerald solitaire in platinum with a blue diamond and a baguette channel band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-20.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Emerald solitaire engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Blue Diamond",
+            "cut": "Emerald"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Baguette channel band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Baguette"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-21",
+    "name": "Skyfall",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Pear solitaire in yellow gold with a blue diamond and a polished chevron band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-21.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Pear solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Blue Diamond",
+            "cut": "Pear"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Polished chevron band",
+        "metal": "Yellow Gold",
+        "stones": []
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-22",
+    "name": "Winter Rose",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Cushion solitaire in rose gold with a blue diamond and a twisted rope band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-22.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Cushion solitaire engagement ring",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Blue Diamond",
+            "cut": "Cushion"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Twisted rope band",
+        "metal": "Rose Gold",
+        "stones": []
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-23",
+    "name": "Polar Star",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Marquise solitaire in platinum with a blue diamond and a pavé chevron band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-23.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Marquise solitaire engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Blue Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Pavé chevron band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-24",
+    "name": "Bluebell",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Round solitaire in platinum with a blue diamond and a marquise leaf band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-24.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Round solitaire engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Blue Diamond",
+            "cut": "Round"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Marquise leaf band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-25",
+    "name": "Celestial",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Round solitaire in platinum with a diamond and a pavé arch band and a pavé band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-25.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Pavé arch band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      },
+      {
+        "position": "centre",
+        "design": "Round solitaire engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Pavé band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-26",
+    "name": "Lily Crown",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Oval solitaire in yellow gold with a diamond and a marquise leaf band and a polished band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-26.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Marquise leaf band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      },
+      {
+        "position": "centre",
+        "design": "Oval solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Oval"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Polished band",
+        "metal": "Yellow Gold",
+        "stones": []
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-27",
+    "name": "Sweet Briar",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Pear solitaire in rose gold with a pink diamond and a pavé chevron band and a polished curve band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-27.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Pavé chevron band",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      },
+      {
+        "position": "centre",
+        "design": "Pear solitaire engagement ring",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Diamond",
+            "cut": "Pear"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Polished curve band",
+        "metal": "Rose Gold",
+        "stones": []
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-28",
+    "name": "Aurora",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Radiant solitaire in platinum with a blue diamond and a baguette channel band and a pavé band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-28.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Baguette channel band",
         "metal": "Platinum",
         "stones": [
           {
@@ -567,8 +917,287 @@
       },
       {
         "position": "centre",
-        "design": "Solitaire",
+        "design": "Radiant solitaire engagement ring",
         "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Blue Diamond",
+            "cut": "Radiant"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Pavé band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-29",
+    "name": "Sunbeam",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Cushion solitaire in yellow gold with a yellow diamond and a polished band and a pavé band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-29.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Polished band",
+        "metal": "Yellow Gold",
+        "stones": []
+      },
+      {
+        "position": "centre",
+        "design": "Cushion solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Yellow Diamond",
+            "cut": "Cushion"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Pavé band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-30",
+    "name": "Snow Queen",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Marquise solitaire in platinum with a diamond and a marquise leaf band and a pavé chevron band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-30.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Marquise leaf band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      },
+      {
+        "position": "centre",
+        "design": "Marquise solitaire engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Pavé chevron band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-31",
+    "name": "Art Deco",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Asscher solitaire in platinum with a diamond and a milgrain band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-31.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Asscher solitaire engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Asscher"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Milgrain band",
+        "metal": "Platinum",
+        "stones": []
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-32",
+    "name": "Eternal Love",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Heart solitaire in rose gold with a pink diamond and a pavé chevron band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-32.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Heart solitaire engagement ring",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Diamond",
+            "cut": "Heart"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Pavé chevron band",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-33",
+    "name": "Kite Flight",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Kite solitaire in yellow gold with a diamond and a polished chevron band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-33.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Kite solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Kite"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Polished chevron band",
+        "metal": "Yellow Gold",
+        "stones": []
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-34",
+    "name": "North Light",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Trillion solitaire in platinum with a blue diamond and a pavé chevron band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-34.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Trillion solitaire engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Blue Diamond",
+            "cut": "Trillion"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Pavé chevron band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-35",
+    "name": "Champagne Toast",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Princess solitaire in yellow gold with a yellow diamond and a baguette channel band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-35.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Princess solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Yellow Diamond",
+            "cut": "Princess"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Baguette channel band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Baguette"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-36",
+    "name": "Velvet Bow",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Radiant solitaire in rose gold with a diamond and a polished band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-36.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Radiant solitaire engagement ring",
+        "metal": "Rose Gold",
         "stones": [
           {
             "gemstone": "Diamond",
@@ -578,79 +1207,38 @@
       },
       {
         "position": "lower",
-        "design": "Alternating",
-        "metal": "Platinum",
-        "stones": [
-          {
-            "gemstone": "Blue Sapphire",
-            "cut": "Round"
-          },
-          {
-            "gemstone": "Diamond",
-            "cut": "Round"
-          }
-        ]
+        "design": "Polished band",
+        "metal": "Rose Gold",
+        "stones": []
       }
     ],
-    "customization": [
-      "innerDiameterMm",
-      "bandWidthMm",
-      "bandThicknessMm",
-      "metal",
-      "gemstone",
-      "cut",
-      "stoneSizeMm",
-      "spacingMm",
-      "bandOrder"
-    ]
+    "customization": []
   },
   {
-    "id": "sapphire-sunburst",
-    "name": "Sapphire Sunburst",
+    "id": "bridal-37",
+    "name": "Meridian",
     "category": "rings",
     "type": "stacks",
-    "style": "Art Deco",
-    "image": "../assets/images/collections/rings/stacks/sapphire-sunburst.webp",
+    "style": "Bridal",
+    "description": "East-west oval solitaire in yellow gold with a diamond and a pavé band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-37.webp",
     "bands": [
       {
         "position": "upper",
-        "design": "Fan",
-        "metal": "White Gold",
+        "design": "East-west oval solitaire engagement ring",
+        "metal": "Yellow Gold",
         "stones": [
           {
             "gemstone": "Diamond",
-            "cut": "Baguette"
-          },
-          {
-            "gemstone": "Diamond",
-            "cut": "Round"
-          }
-        ]
-      },
-      {
-        "position": "centre",
-        "design": "Pavé solitaire",
-        "metal": "White Gold",
-        "stones": [
-          {
-            "gemstone": "Blue Sapphire",
-            "cut": "Round"
-          },
-          {
-            "gemstone": "Diamond",
-            "cut": "Round"
+            "cut": "Oval"
           }
         ]
       },
       {
         "position": "lower",
-        "design": "Fan",
-        "metal": "White Gold",
+        "design": "Pavé band",
+        "metal": "Yellow Gold",
         "stones": [
-          {
-            "gemstone": "Diamond",
-            "cut": "Baguette"
-          },
           {
             "gemstone": "Diamond",
             "cut": "Round"
@@ -658,40 +1246,220 @@
         ]
       }
     ],
-    "customization": [
-      "innerDiameterMm",
-      "bandWidthMm",
-      "bandThicknessMm",
-      "metal",
-      "gemstone",
-      "cut",
-      "stoneSizeMm",
-      "spacingMm",
-      "bandOrder"
-    ]
+    "customization": []
   },
   {
-    "id": "pink-marquise",
-    "name": "Pink Marquise",
+    "id": "bridal-38",
+    "name": "Horizon",
     "category": "rings",
     "type": "stacks",
-    "style": "Chevron",
-    "image": "../assets/images/collections/rings/stacks/pink-marquise.webp",
+    "style": "Bridal",
+    "description": "East-west emerald solitaire in platinum with a blue diamond and a polished band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-38.webp",
     "bands": [
       {
         "position": "upper",
-        "design": "Chevron",
+        "design": "East-west emerald solitaire engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Blue Diamond",
+            "cut": "Emerald"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Polished band",
+        "metal": "Platinum",
+        "stones": []
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-39",
+    "name": "Silk Road",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "East-west marquise solitaire in rose gold with a pink diamond and a twisted rope band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-39.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "East-west marquise solitaire engagement ring",
         "metal": "Rose Gold",
         "stones": [
           {
-            "gemstone": "Pink Sapphire",
+            "gemstone": "Pink Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Twisted rope band",
+        "metal": "Rose Gold",
+        "stones": []
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-40",
+    "name": "Clair de Lune",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Pear solitaire in platinum with a diamond and a marquise leaf band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-40.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Pear solitaire engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Pear"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Marquise leaf band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-41",
+    "name": "Golden Hour",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "East-west radiant solitaire in yellow gold with a yellow diamond and a milgrain band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-41.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "East-west radiant solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Yellow Diamond",
+            "cut": "Radiant"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Milgrain band",
+        "metal": "Yellow Gold",
+        "stones": []
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-42",
+    "name": "White Iris",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Princess solitaire in yellow gold with a diamond and a pavé band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-42.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Princess solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Princess"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Pavé band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
             "cut": "Round"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-43",
+    "name": "Grand Palais",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Emerald solitaire in platinum with a diamond and a baguette channel band and a baguette channel band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-43.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Baguette channel band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Baguette"
           }
         ]
       },
       {
         "position": "centre",
-        "design": "Solitaire",
+        "design": "Emerald solitaire engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Emerald"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Baguette channel band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Baguette"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-44",
+    "name": "Fleur Rose",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Oval solitaire in rose gold with a pink diamond and a marquise leaf band and a marquise leaf band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-44.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Marquise leaf band",
         "metal": "Rose Gold",
         "stones": [
           {
@@ -701,65 +1469,104 @@
         ]
       },
       {
-        "position": "lower",
-        "design": "Chevron",
+        "position": "centre",
+        "design": "Oval solitaire engagement ring",
         "metal": "Rose Gold",
         "stones": [
           {
-            "gemstone": "Pink Sapphire",
+            "gemstone": "Pink Diamond",
+            "cut": "Oval"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Marquise leaf band",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ]
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-45",
+    "name": "Northern Sky",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Pear solitaire in platinum with a blue diamond and a pavé chevron band and a pavé curve band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-45.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Pavé chevron band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ]
+      },
+      {
+        "position": "centre",
+        "design": "Pear solitaire engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Blue Diamond",
+            "cut": "Pear"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Pavé curve band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
             "cut": "Round"
           }
         ]
       }
     ],
-    "customization": [
-      "innerDiameterMm",
-      "bandWidthMm",
-      "bandThicknessMm",
-      "metal",
-      "gemstone",
-      "cut",
-      "stoneSizeMm",
-      "spacingMm",
-      "bandOrder"
-    ]
+    "customization": []
   },
   {
-    "id": "champagne-arch",
-    "name": "Champagne Arch",
+    "id": "bridal-46",
+    "name": "Amber Dawn",
     "category": "rings",
     "type": "stacks",
     "style": "Bridal",
-    "image": "../assets/images/collections/rings/stacks/champagne-arch.webp",
+    "description": "Marquise solitaire in yellow gold with a yellow diamond and a polished chevron band and a pavé chevron band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-46.webp",
     "bands": [
       {
         "position": "upper",
-        "design": "Polished",
+        "design": "Polished chevron band",
         "metal": "Yellow Gold",
         "stones": []
       },
       {
         "position": "centre",
-        "design": "Leaf shoulders",
+        "design": "Marquise solitaire engagement ring",
         "metal": "Yellow Gold",
         "stones": [
           {
-            "gemstone": "Champagne Diamond",
-            "cut": "Oval"
-          },
-          {
-            "gemstone": "Diamond",
+            "gemstone": "Yellow Diamond",
             "cut": "Marquise"
-          },
-          {
-            "gemstone": "Diamond",
-            "cut": "Round"
           }
         ]
       },
       {
         "position": "lower",
-        "design": "Scalloped",
+        "design": "Pavé chevron band",
         "metal": "Yellow Gold",
         "stones": [
           {
@@ -769,35 +1576,62 @@
         ]
       }
     ],
-    "customization": [
-      "innerDiameterMm",
-      "bandWidthMm",
-      "bandThicknessMm",
-      "metal",
-      "gemstone",
-      "cut",
-      "stoneSizeMm",
-      "spacingMm",
-      "bandOrder"
-    ]
+    "customization": []
   },
   {
-    "id": "ruby-wreath",
-    "name": "Ruby Wreath",
+    "id": "bridal-47",
+    "name": "Belle Étoile",
     "category": "rings",
     "type": "stacks",
-    "style": "Floral",
-    "image": "../assets/images/collections/rings/stacks/ruby-wreath.webp",
+    "style": "Bridal",
+    "description": "Cushion solitaire in yellow gold with a diamond and a baguette fan band and a polished band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-47.webp",
     "bands": [
       {
         "position": "upper",
-        "design": "Wreath",
+        "design": "Baguette fan band",
         "metal": "Yellow Gold",
         "stones": [
           {
             "gemstone": "Diamond",
-            "cut": "Marquise"
-          },
+            "cut": "Baguette"
+          }
+        ]
+      },
+      {
+        "position": "centre",
+        "design": "Cushion solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Cushion"
+          }
+        ]
+      },
+      {
+        "position": "lower",
+        "design": "Polished band",
+        "metal": "Yellow Gold",
+        "stones": []
+      }
+    ],
+    "customization": []
+  },
+  {
+    "id": "bridal-48",
+    "name": "Moon Garden",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Cushion solitaire in platinum with a diamond and a pavé arch band and a marquise leaf band.",
+    "image": "../assets/images/collections/rings/stacks/bridal48/bridal-48.webp",
+    "bands": [
+      {
+        "position": "upper",
+        "design": "Pavé arch band",
+        "metal": "Platinum",
+        "stones": [
           {
             "gemstone": "Diamond",
             "cut": "Round"
@@ -806,45 +1640,27 @@
       },
       {
         "position": "centre",
-        "design": "Leaf shoulders",
-        "metal": "Yellow Gold",
+        "design": "Cushion solitaire engagement ring",
+        "metal": "Platinum",
         "stones": [
           {
-            "gemstone": "Ruby",
-            "cut": "Cushion"
-          },
-          {
             "gemstone": "Diamond",
-            "cut": "Marquise"
+            "cut": "Cushion"
           }
         ]
       },
       {
         "position": "lower",
-        "design": "Wreath",
-        "metal": "Yellow Gold",
+        "design": "Marquise leaf band",
+        "metal": "Platinum",
         "stones": [
           {
             "gemstone": "Diamond",
             "cut": "Marquise"
-          },
-          {
-            "gemstone": "Diamond",
-            "cut": "Round"
           }
         ]
       }
     ],
-    "customization": [
-      "innerDiameterMm",
-      "bandWidthMm",
-      "bandThicknessMm",
-      "metal",
-      "gemstone",
-      "cut",
-      "stoneSizeMm",
-      "spacingMm",
-      "bandOrder"
-    ]
+    "customization": []
   }
 ]

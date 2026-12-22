@@ -526,5 +526,1001 @@
       "cut",
       "stoneSizeMm"
     ]
+  },
+  {
+    "id": "atelier-compass",
+    "name": "Riviera",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-compass.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Riviera",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Blue Sapphire",
+            "cut": "oval"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-flower",
+    "name": "Roseraie",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-flower.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Roseraie",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Morganite",
+            "cut": "oval"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-steps",
+    "name": "Jardin Vert",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-steps.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Jardin Vert",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Emerald",
+            "cut": "octagon"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "octagon"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-wings",
+    "name": "Ciel de Nuit",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-wings.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Ciel de Nuit",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "kite"
+          },
+          {
+            "gemstone": "Blue Sapphire",
+            "cut": "marquise"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "marquise"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-lace",
+    "name": "Belle Époque",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-lace.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Belle Époque",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Ruby",
+            "cut": "cushion"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-bezel",
+    "name": "Dune",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-bezel.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Dune",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Citrine",
+            "cut": "hexagon"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-crescent",
+    "name": "Lune Blanche",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-crescent.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Lune Blanche",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pearl",
+            "cut": "round"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-leaves",
+    "name": "Orchidée",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-leaves.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Orchidée",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Amethyst",
+            "cut": "marquise"
+          },
+          {
+            "gemstone": "Pink Sapphire",
+            "cut": "marquise"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "marquise"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-sun",
+    "name": "Aurore",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-sun.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Aurore",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Yellow Diamond",
+            "cut": "oval"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "marquise"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-orbit",
+    "name": "Minuit",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-orbit.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Minuit",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Black Diamond",
+            "cut": "round"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-twins",
+    "name": "Deux Rives",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-twins.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Deux Rives",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Aquamarine",
+            "cut": "pear"
+          },
+          {
+            "gemstone": "Pink Sapphire",
+            "cut": "octagon"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-fan",
+    "name": "Palais",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-fan.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Palais",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "octagon"
+          },
+          {
+            "gemstone": "Emerald",
+            "cut": "octagon"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-crown",
+    "name": "Cerise",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-crown.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Cerise",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Ruby",
+            "cut": "pear"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "marquise"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-petals",
+    "name": "Églantine",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-petals.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Églantine",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Sapphire",
+            "cut": "round"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "pear"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-snow",
+    "name": "Glacier",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-snow.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Glacier",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Aquamarine",
+            "cut": "hexagon"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-vintage",
+    "name": "Velours",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-vintage.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Velours",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Garnet",
+            "cut": "oval"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-wind",
+    "name": "Mistral",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-wind.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Mistral",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "marquise"
+          },
+          {
+            "gemstone": "Blue Sapphire",
+            "cut": "round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-pearls",
+    "name": "Versailles",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-pearls.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Versailles",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Emerald",
+            "cut": "pear"
+          },
+          {
+            "gemstone": "Pearl",
+            "cut": "round"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-duo",
+    "name": "Équinoxe",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-duo.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Équinoxe",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Black Diamond",
+            "cut": "hexagon"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "hexagon"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-baguettes",
+    "name": "Azur",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-baguettes.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Azur",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Blue Sapphire",
+            "cut": "octagon"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "octagon"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-rays",
+    "name": "Soleil Rose",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-rays.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Soleil Rose",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Diamond",
+            "cut": "kite"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "octagon"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-bow",
+    "name": "Perle Royale",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-bow.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Perle Royale",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Pearl",
+            "cut": "round"
+          },
+          {
+            "gemstone": "Emerald",
+            "cut": "pear"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-quatrefoil",
+    "name": "Violette",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-quatrefoil.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Violette",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Amethyst",
+            "cut": "cushion"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-moons",
+    "name": "Clair de Lune",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-moons.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Clair de Lune",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "oval"
+          },
+          {
+            "gemstone": "Blue Sapphire",
+            "cut": "round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-butterfly",
+    "name": "Papillon",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-butterfly.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Papillon",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Morganite",
+            "cut": "marquise"
+          },
+          {
+            "gemstone": "Pink Sapphire",
+            "cut": "pear"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "oval"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-hive",
+    "name": "Ruche",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-hive.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Ruche",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "hexagon"
+          },
+          {
+            "gemstone": "Citrine",
+            "cut": "hexagon"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-ribbon",
+    "name": "Sérénade",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-ribbon.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Sérénade",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Blue Sapphire",
+            "cut": "round"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-bouquet",
+    "name": "Floraison",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-bouquet.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Floraison",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Ruby",
+            "cut": "round"
+          },
+          {
+            "gemstone": "Pink Sapphire",
+            "cut": "round"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-trio",
+    "name": "Nacre",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-trio.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Nacre",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Pearl",
+            "cut": "round"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "round"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-diadem",
+    "name": "Impératrice",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-diadem.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Impératrice",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "octagon"
+          },
+          {
+            "gemstone": "Ruby",
+            "cut": "oval"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "marquise"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-soleil",
+    "name": "Soleil Doux",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-soleil.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Soleil Doux",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Yellow Diamond",
+            "cut": "Cushion"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Tapered Baguette"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-cielrose",
+    "name": "Ciel Rosé",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-cielrose.webp",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Ciel Rosé",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Pink Diamond",
+            "cut": "Pear"
+          },
+          {
+            "gemstone": "Blue Diamond",
+            "cut": "Radiant"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
   }
 ]

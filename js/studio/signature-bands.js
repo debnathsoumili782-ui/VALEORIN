@@ -1049,17 +1049,7 @@ export function makeSignatureBand(
 
 
             stone(
-
-                group,
-
-                w,
-
-                w,
-
-                "round",
-
-                "Pearl"
-
+                group, w, w, "round", "Pearl"
             );
 
 

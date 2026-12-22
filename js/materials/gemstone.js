@@ -131,6 +131,17 @@ export const GEMSTONE_PRESETS = {
 
     },
 
+    "Blue Diamond": {
+
+        color: 0xbce6ff,
+        absorption: 0x7dbce8,
+        ior: 2.417,
+        transmission: 0.94,
+        roughness: 0.02,
+        dispersion: 0.11,
+        attenuationDistance: 8
+
+    },
     "Pink Diamond": {
 
         color: 0xffd5e5,

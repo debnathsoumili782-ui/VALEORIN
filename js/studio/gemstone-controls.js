@@ -5,7 +5,7 @@
 import {
     createGemstoneMaterial,
     GEMSTONE_PRESETS
-} from "../materials/gemstone.js";
+} from "../materials/gemstone.js?v=stones2";
 
 import {
     createDiamondMaterial
@@ -29,7 +29,7 @@ async function loadCatalogue() {
 
         loading = fetch(
             new URL(
-                "../../data/studio/gemstones.json",
+                "../../data/studio/gemstones.json?v=stones2",
                 import.meta.url
             )
         )
@@ -72,7 +72,7 @@ async function loadCatalogue() {
 
 /* Find Gemstones */
 
-function getStones(part) {
+export function getStones(part) {
 
     const stones = [];
 
@@ -134,7 +134,7 @@ function makeMaterial(stone, name) {
 
         softStones.includes(name) ||
 
-        cut === "cabochon" ||
+        cut === "heart" || cut === "cabochon" ||
 
         stone.geometry.index
 
@@ -198,7 +198,11 @@ function makeMaterial(stone, name) {
             dispersion: 0.38
         },
 
-        "Pink Diamond": {
+        "Blue Diamond": {
+            density: 0.022,
+            dispersion: 0.95
+        },
+    "Pink Diamond": {
             density: 0.022,
             dispersion: 0.95
         },
@@ -310,9 +314,9 @@ function makeMaterial(stone, name) {
 
 /* Live Gemstone Replacement */
 
-function applyGemstone(part, gemstone) {
-
-    const stones = getStones(part);
+export function applyGemstone(part, gemstone, index) {
+    const all = getStones(part);
+    const stones = index === "all" ? all : [all[index ?? 0]].filter(Boolean);
 
     if (!stones.length) return;
 
@@ -368,36 +372,25 @@ function applyGemstone(part, gemstone) {
 
     }
 
-    oldMaterials.forEach(material => {
-
-        material.dispose();
-
+    const live = new Set();
+    part.mesh.traverse(o=>{
+        if(o.material) for(const m of [o.material].flat())live.add(m);
     });
-
-
-    part.gemstone = gemstone.name;
-
-    part.gemstoneId = gemstone.id;
-
-    part.mesh.userData.gemstone =
-        gemstone.name;
-
-    part.mesh.userData.gemstoneId =
-        gemstone.id;
-
-
-    console.log(
-        "VALÉORIN | Gemstone updated:",
-        part.name,
-        gemstone.name
-    );
-
+    oldMaterials.forEach(m=>{if(!live.has(m))m.dispose()});
+    const uniform=all.every(s=>s.userData.gemstone===gemstone.name);
+    part.mesh.userData.gemstone=part.gemstone=uniform?gemstone.name:null;
+    part.mesh.userData.gemstoneId=part.gemstoneId=uniform?gemstone.id:null;
 }
 
-
-/* =========================================
-   RENDER GEMSTONE CONTROLS
-   ========================================= */
+export function restoreStones(before,after){
+    const old=getStones(before);
+    const now=getStones(after);
+    old.forEach((o,i)=>{
+        if(o.userData.gemstoneId && now[i]){
+            applyGemstone(after,{name:o.userData.gemstone,id:o.userData.gemstoneId},i);
+        }
+    });
+}
 
 export async function renderGemstoneControls(part) {
 
@@ -446,13 +439,34 @@ export async function renderGemstoneControls(part) {
         panel.replaceChildren();
 
 
+        if(part.stoneIndex!=="all"&&!stones[part.stoneIndex])part.stoneIndex=0;
+        if(stones.length===1)part.stoneIndex=0;
+        if(stones.length>1){
+            const picker=document.createElement("select");
+            picker.setAttribute("aria-label","Choose a stone");
+            picker.id="stonePicker";
+            picker.style.cssText="display:block;width:100%;min-width:0;padding:10px 7px;background:#05251d;color:#f9e8c0;border:1px solid #9e8248;border-radius:9px;margin-bottom:8px;font-size:13px";
+            stones.forEach((stone,i)=>{
+                const d=stone.userData;
+                const role=d.role==="centre"||d.role==="center"?"Centre · ":"";
+                picker.add(new Option((i+1)+" · "+role+(d.cut||"Stone")+" · "+d.gemstone,i));
+            });
+            picker.add(new Option("All stones on this ring","all"));
+            picker.value=String(part.stoneIndex);
+            picker.onchange=()=>{
+                part.stoneIndex=picker.value==="all"?"all":Number(picker.value);
+                renderGemstoneControls(part).then(()=>panel.querySelector("select")?.focus({preventScroll:true}));
+            };
+            panel.append(picker);
+        }
+        const chosen=part.stoneIndex==="all"?stones:[stones[part.stoneIndex]];
         /* Current Selection */
 
         const names = [
 
             ...new Set(
 
-                stones.map(stone =>
+                chosen.map(stone =>
                     stone.userData.gemstone
                 )
 
@@ -580,7 +594,7 @@ export async function renderGemstoneControls(part) {
 
                 try {
 
-                    applyGemstone(part, gem);
+                    applyGemstone(part, gem, part.stoneIndex);
 
                     renderGemstoneControls(part);
 
@@ -611,7 +625,7 @@ export async function renderGemstoneControls(part) {
         status.setAttribute("role", "status");
 
         status.textContent =
-            "Applies to all stones on this ring.";
+            part.stoneIndex==="all"?"All stones will change together.":stones.length>1?"Only stone "+(part.stoneIndex+1)+" will change. Tap a stone in the 3D view to select it.":"Only this stone will change.";
 
         panel.append(status);
 

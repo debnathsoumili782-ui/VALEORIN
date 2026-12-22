@@ -454,7 +454,7 @@
 
         heading.textContent = isStack
 
-            ? `Band ${index + 1} — ${band.design}`
+            ? `Ring ${index + 1} — ${band.design}`
 
             : band.design;
 
@@ -598,6 +598,26 @@
     };
 
 
+    if(isStack && item.id.startsWith("bridal-")){
+        details.hidden=false;
+        // Keep the action visible before the long list of individual rings.
+        const actions=find(".preview-actions");
+        details.before(actions);
+        actions.style.margin="0 0 18px";
+        actions.querySelector(".preview-gold").title="Open this complete stack in a rotating 360° view";
+        detailsButton.setAttribute("aria-expanded","true");
+        detailsButton.textContent="Hide Details";
+        find(".preview-gold span").textContent="Explore in Studio";
+        find(".preview-category").textContent="Bridal Stack · "+bands.length+" rings";
+        details.querySelectorAll(".preview-band").forEach((section,index)=>{
+            const link=document.createElement("a");
+            link.href="studio.html?"+new URLSearchParams({category:"rings",type:"stacks",design:item.id,ring:index});
+            link.textContent="Customize ring "+(index+1)+" in this set →";
+            link.style.cssText="display:inline-block;margin:9px 0;color:#f2d190;font-size:14px;text-decoration:underline";
+            section.append(link);
+        });
+    }
+
     /* Studio Navigation */
 
     const studioLink = find(".preview-gold");
@@ -612,6 +632,7 @@
 
     });
 
+    if(isStack)params.set("view","360");
     studioLink.href =
         `studio.html?${params.toString()}`;
 
@@ -943,7 +964,7 @@
 
                 try {
 
-                    const response = await fetch(source);
+                    const response = await fetch(source,{cache:"no-cache"});
 
                     if (!response.ok) {
 

@@ -27,7 +27,7 @@
         "cut": "Round"
       }
     ],
-    "implemented": false
+    "implemented": true
   },
   {
     "id": "three-stone",
@@ -44,7 +44,7 @@
         "cut": "Round"
       }
     ],
-    "implemented": false
+    "implemented": true
   },
   {
     "id": "toi-et-moi",
@@ -61,7 +61,7 @@
         "cut": "Radiant"
       }
     ],
-    "implemented": false
+    "implemented": true
   },
   {
     "id": "eternity",
@@ -74,7 +74,7 @@
         "cut": "Round"
       }
     ],
-    "implemented": false
+    "implemented": true
   },
   {
     "id": "bezel",
@@ -87,7 +87,7 @@
         "cut": "Oval Cabochon"
       }
     ],
-    "implemented": false
+    "implemented": true
   },
   {
     "id": "vintage",
@@ -104,7 +104,7 @@
         "cut": "Round"
       }
     ],
-    "implemented": false
+    "implemented": true
   },
   {
     "id": "chevron",
@@ -117,7 +117,7 @@
         "cut": "Round"
       }
     ],
-    "implemented": false
+    "implemented": true
   },
   {
     "id": "pink-leaf",
@@ -134,7 +134,7 @@
         "cut": "Marquise"
       }
     ],
-    "implemented": false
+    "implemented": true
   },
   {
     "id": "radiant-split",
@@ -151,7 +151,7 @@
         "cut": "Round"
       }
     ],
-    "implemented": false
+    "implemented": true
   },
   {
     "id": "sapphire-spray",
@@ -172,7 +172,7 @@
         "cut": "Round"
       }
     ],
-    "implemented": false
+    "implemented": true
   },
   {
     "id": "emerald-five",
@@ -189,7 +189,7 @@
         "cut": "Round"
       }
     ],
-    "implemented": false
+    "implemented": true
   },
   {
     "id": "marquise-vine",
@@ -202,7 +202,7 @@
         "cut": "Marquise"
       }
     ],
-    "implemented": false
+    "implemented": true
   },
   {
     "id": "ruby-lace",
@@ -219,7 +219,7 @@
         "cut": "Round"
       }
     ],
-    "implemented": false
+    "implemented": true
   },
   {
     "id": "aqua-oval",
@@ -236,7 +236,7 @@
         "cut": "Trapezoid"
       }
     ],
-    "implemented": false
+    "implemented": true
   },
   {
     "id": "pink-bypass",
@@ -253,6 +253,586 @@
         "cut": "Pear"
       }
     ],
-    "implemented": false
+    "implemented": true
+  },
+  {
+    "id": "atelier-compass",
+    "reference": "atelier-compass.webp",
+    "setting": "compass",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "gemstone": "Blue Sapphire",
+        "cut": "oval"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "round"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-flower",
+    "reference": "atelier-flower.webp",
+    "setting": "flower",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "gemstone": "Morganite",
+        "cut": "oval"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "round"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-steps",
+    "reference": "atelier-steps.webp",
+    "setting": "steps",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "gemstone": "Emerald",
+        "cut": "octagon"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "octagon"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-wings",
+    "reference": "atelier-wings.webp",
+    "setting": "wings",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "kite"
+      },
+      {
+        "gemstone": "Blue Sapphire",
+        "cut": "marquise"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "marquise"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-lace",
+    "reference": "atelier-lace.webp",
+    "setting": "lace",
+    "metal": "White Gold",
+    "stones": [
+      {
+        "gemstone": "Ruby",
+        "cut": "cushion"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "round"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-bezel",
+    "reference": "atelier-bezel.webp",
+    "setting": "bezel",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "gemstone": "Citrine",
+        "cut": "hexagon"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "round"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-crescent",
+    "reference": "atelier-crescent.webp",
+    "setting": "crescent",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "gemstone": "Pearl",
+        "cut": "round"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "round"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-leaves",
+    "reference": "atelier-leaves.webp",
+    "setting": "leaves",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "gemstone": "Amethyst",
+        "cut": "marquise"
+      },
+      {
+        "gemstone": "Pink Sapphire",
+        "cut": "marquise"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "marquise"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-sun",
+    "reference": "atelier-sun.webp",
+    "setting": "sun",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "gemstone": "Yellow Diamond",
+        "cut": "oval"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "marquise"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-orbit",
+    "reference": "atelier-orbit.webp",
+    "setting": "orbit",
+    "metal": "White Gold",
+    "stones": [
+      {
+        "gemstone": "Black Diamond",
+        "cut": "round"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "round"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-twins",
+    "reference": "atelier-twins.webp",
+    "setting": "twins",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "gemstone": "Aquamarine",
+        "cut": "pear"
+      },
+      {
+        "gemstone": "Pink Sapphire",
+        "cut": "octagon"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-fan",
+    "reference": "atelier-fan.webp",
+    "setting": "fan",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "octagon"
+      },
+      {
+        "gemstone": "Emerald",
+        "cut": "octagon"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "round"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-crown",
+    "reference": "atelier-crown.webp",
+    "setting": "crown",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "gemstone": "Ruby",
+        "cut": "pear"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "marquise"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-petals",
+    "reference": "atelier-petals.webp",
+    "setting": "petals",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "gemstone": "Pink Sapphire",
+        "cut": "round"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "pear"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-snow",
+    "reference": "atelier-snow.webp",
+    "setting": "snow",
+    "metal": "White Gold",
+    "stones": [
+      {
+        "gemstone": "Aquamarine",
+        "cut": "hexagon"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "round"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-vintage",
+    "reference": "atelier-vintage.webp",
+    "setting": "vintage",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "gemstone": "Garnet",
+        "cut": "oval"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "round"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-wind",
+    "reference": "atelier-wind.webp",
+    "setting": "wind",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "marquise"
+      },
+      {
+        "gemstone": "Blue Sapphire",
+        "cut": "round"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-pearls",
+    "reference": "atelier-pearls.webp",
+    "setting": "pearls",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "gemstone": "Emerald",
+        "cut": "pear"
+      },
+      {
+        "gemstone": "Pearl",
+        "cut": "round"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "round"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-duo",
+    "reference": "atelier-duo.webp",
+    "setting": "duo",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "gemstone": "Black Diamond",
+        "cut": "hexagon"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "hexagon"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-baguettes",
+    "reference": "atelier-baguettes.webp",
+    "setting": "baguettes",
+    "metal": "White Gold",
+    "stones": [
+      {
+        "gemstone": "Blue Sapphire",
+        "cut": "octagon"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "octagon"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-rays",
+    "reference": "atelier-rays.webp",
+    "setting": "rays",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "gemstone": "Pink Diamond",
+        "cut": "kite"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "octagon"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "round"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-bow",
+    "reference": "atelier-bow.webp",
+    "setting": "bow",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "gemstone": "Pearl",
+        "cut": "round"
+      },
+      {
+        "gemstone": "Emerald",
+        "cut": "pear"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "round"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-quatrefoil",
+    "reference": "atelier-quatrefoil.webp",
+    "setting": "quatrefoil",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "gemstone": "Amethyst",
+        "cut": "cushion"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "round"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-moons",
+    "reference": "atelier-moons.webp",
+    "setting": "moons",
+    "metal": "White Gold",
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "oval"
+      },
+      {
+        "gemstone": "Blue Sapphire",
+        "cut": "round"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-butterfly",
+    "reference": "atelier-butterfly.webp",
+    "setting": "butterfly",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "gemstone": "Morganite",
+        "cut": "marquise"
+      },
+      {
+        "gemstone": "Pink Sapphire",
+        "cut": "pear"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "oval"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-hive",
+    "reference": "atelier-hive.webp",
+    "setting": "hive",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "hexagon"
+      },
+      {
+        "gemstone": "Citrine",
+        "cut": "hexagon"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-ribbon",
+    "reference": "atelier-ribbon.webp",
+    "setting": "ribbon",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "gemstone": "Blue Sapphire",
+        "cut": "round"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "round"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-bouquet",
+    "reference": "atelier-bouquet.webp",
+    "setting": "bouquet",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "gemstone": "Ruby",
+        "cut": "round"
+      },
+      {
+        "gemstone": "Pink Sapphire",
+        "cut": "round"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "round"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-trio",
+    "reference": "atelier-trio.webp",
+    "setting": "trio",
+    "metal": "White Gold",
+    "stones": [
+      {
+        "gemstone": "Pearl",
+        "cut": "round"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "round"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-diadem",
+    "reference": "atelier-diadem.webp",
+    "setting": "diadem",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "octagon"
+      },
+      {
+        "gemstone": "Ruby",
+        "cut": "oval"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "marquise"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-soleil",
+    "reference": "atelier-soleil.webp",
+    "setting": "soleil",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "gemstone": "Yellow Diamond",
+        "cut": "Cushion"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "Tapered Baguette"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-cielrose",
+    "reference": "atelier-cielrose.webp",
+    "setting": "cielrose",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "gemstone": "Pink Diamond",
+        "cut": "Pear"
+      },
+      {
+        "gemstone": "Blue Diamond",
+        "cut": "Radiant"
+      }
+    ],
+    "implemented": true
   }
 ]

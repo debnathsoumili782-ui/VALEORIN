@@ -50,7 +50,7 @@ async function loadCatalogue(type) {
 
     try {
 
-        const response = await fetch(sources[type]);
+        const response = await fetch(sources[type],{cache:"no-cache"});
 
         if (!response.ok) {
 

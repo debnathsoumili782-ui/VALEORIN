@@ -2,8 +2,8 @@
    VALÉORIN — 3D STUDIO APPLICATION
    ========================================= */
 
-import { initLibrary } from "./library.js";
-import { connectStack } from "./stack-manager.js";
+import { initLibrary } from "./library.js?v=stones2";
+import { connectStack } from "./stack-manager.js?v=stack360";
 import { createDiamondGlow } from
     "../lighting/diamond-glow.js";
 

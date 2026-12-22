@@ -1,3 +1,6 @@
+import {bridalPart,build} from "./bridal.js";
+import {personalPanel,clearText} from "./inscription.js";
+import {restoreStones,getStones} from "./gemstone-controls.js?v=stones2";
 import { createDiamondMaterial } from "../materials/diamond.js";
 import * as T from "three";
 import { createRoundBrilliant } from "../geometry/stone-cuts.js";
@@ -7,7 +10,7 @@ import {
 } from "./metal-controls.js";
 import {
     renderGemstoneControls
-} from "./gemstone-controls.js";
+} from "./gemstone-controls.js?v=stones2";
 function solitaire() {
     const ring = createRing({
         metal: "Yellow Gold", innerDiameterMm: 17.3,
@@ -61,13 +64,38 @@ function solitaire() {
     return ring;
 }
 
-import {makeBand,bandIds} from "./band-pack.js";
+/* VALEORIN ATELIER30 */
+import {makeMainFive,mainFiveIds} from "./main-five.js";
+import {makeAtelierRing, atelierIds} from "./atelier30.js?v=stones2";
+import {makeBand as buildStackBand, bandIds as stackBandIds} from "./band-pack.js";
+const bandIds = [...stackBandIds, ...mainFiveIds, ...atelierIds];
+function makeBand(id, ...args) {
+    if(mainFiveIds.includes(id)) return makeMainFive(id,...args);
+    if (atelierIds.includes(id)) {
+        const d = Number.isFinite(args[0]) ? args[0] : 17.3;
+        return makeAtelierRing(id,d);
+    }
+    return buildStackBand(id,...args);
+}
+const atelierMain = id => id === "solitaire" || mainFiveIds.includes(id) || atelierIds.includes(id);
+
 
 export function connectStack(studio) {
     const el=id=>document.getElementById(id);
     const root=studio.jewelleryGroup, list=el("stackList");
     const add=el("addRingBtn"), replace=el("replaceRingBtn");
     const parts=[];
+    const personal=personalPanel(studio,parts);
+    let setName="",disposed=false;
+    const release=p=>{clearText(p);disposeRing(p.mesh)};
+    function resize(mm,scale){
+        const p=selected;
+        const next={...p,mm,scale,mesh:new T.Group(),ink:null};
+        build(next);
+        restoreStones(p,next);
+        next.mesh.userData.purity=p.purity;
+        release(p);Object.assign(p,next);root.add(p.mesh);refresh();
+    }
     let selected=null, mode="", dragged=null;
     const note=document.createElement("p");
     note.className="library-status";
@@ -104,11 +132,12 @@ export function connectStack(studio) {
 
     ].includes(p.id);
     function positionStack(){
-        const main=parts.findIndex(p=>p.id==="solitaire");
+        const main=parts.findIndex(p=>p.main||atelierMain(p.id));
         const signs=parts.map((part,i)=>(main>=0 ? i<main : crown(part)) ? -1 : 1);
         let y=0;
         parts.forEach((part,i)=>{
             part.mesh.rotation.z=signs[i]<0?Math.PI:0;
+            if(part.ink)part.ink.rotation.z=part.mesh.rotation.z;
             if(i){
                 const prev=parts[i-1];
                 let gap=0;
@@ -134,7 +163,13 @@ export function connectStack(studio) {
                 };
                 if(signs[i-1]>0)gap+=overhang(prev);
                 if(signs[i]<0)gap+=overhang(part);
-                y-=(prev.width+part.width)/2+.25+gap;
+                let distance=(prev.width+part.width)/2+.25+gap;
+                if(prev.main||part.main){
+                    const centre=prev.main?prev:part,comp=prev.main?part:prev;
+                    const relief=Math.abs(comp.bend(0));
+                    distance=Math.max(distance,centre.faceHeight/2+comp.width/2+.15-relief);
+                }
+                y-=distance;
             }
             part.mesh.position.y=y;
         });
@@ -153,6 +188,7 @@ export function connectStack(studio) {
         b.onclick=action;return b;
     }
     function refresh(){
+        personal.close();
         positionStack();
         list.replaceChildren();
         parts.forEach((p,i)=>{
@@ -175,7 +211,7 @@ export function connectStack(studio) {
             const down=control("↓","Move "+p.name+" down",()=>move(i,i+1));
             up.disabled=i===0;down.disabled=i===parts.length-1;
             const remove=control("×","Remove "+p.name,()=>{
-                parts.splice(i,1);disposeRing(p.mesh);
+                parts.splice(i,1);release(p);
                 if(selected===p)selected=parts[i]||parts[i-1]||null;
                 mode="";refresh();
             });
@@ -196,14 +232,15 @@ export function connectStack(studio) {
         });
         const n=parts.length;
         el("stackCount").textContent=n+(n===1?" Ring":" Rings");
-        el("designTitle").textContent=n>1?"My Stack":parts[0]?.name||"My Studio";
+        el("designTitle").textContent=n>1?(parts.some(p=>p.source)?setName:"My Stack"):parts[0]?.name||"My Studio";
         el("selectedRingName").textContent=selected?.name||"Customise";
         renderMetalControls(selected);
         renderGemstoneControls(selected);
+        personal.render(selected,resize);
         const empty=el("viewportEmpty");
         empty.hidden=n>0;
         empty.querySelector("h2").textContent="Begin your design";
-        empty.querySelector("p").textContent="Choose Solitaire or a supported stack band.";
+        empty.querySelector("p").textContent="Choose a main ring or stack band.";
         add.disabled=n>=5;replace.disabled=!selected;
         add.textContent=mode==="add"?"Cancel":"+ Add Ring";
         replace.textContent=mode==="replace"?"Cancel":"⇄ Replace";
@@ -214,7 +251,7 @@ export function connectStack(studio) {
     function begin(next){
         mode=mode===next?"":next;
         if(mode){
-            const target=mode==="replace" && selected?.id==="solitaire"?"single":"bands";
+            const target=mode==="replace" && (selected?.main||atelierMain(selected?.id))?"single":"bands";
             document.querySelector('[data-library="'+target+'"]')?.click();
         }
         refresh();
@@ -241,21 +278,63 @@ export function connectStack(studio) {
         }:makeBand(id);
         if(mode==="replace"){
             parts[parts.indexOf(selected)]=part;
-            disposeRing(selected.mesh);
+            release(selected);
         }else if(crown(part)){
             parts.unshift(part);
-        }else if(id==="solitaire"){
+        }else if(atelierMain(id)){
             const at=parts.findIndex(p=>!crown(p));
             parts.splice(at<0?parts.length:at,0,part);
         }else parts.push(part);
         root.add(part.mesh);selected=part;mode="";refresh();
     }
+    const canvas=studio.renderer.domElement;
+    let point=null;
+    const startPick=e=>{
+        if(setName && studio.controls.autoRotate) el("rotateBtn").click();
+        point=e.isPrimary&&e.button===0?[e.clientX,e.clientY,e.pointerId]:null};
+    const endPick=e=>{
+        const from=point;point=null;
+        if(!from||e.pointerId!==from[2]||Math.hypot(from[0]-e.clientX,from[1]-e.clientY)>5)return;
+        const rect=canvas.getBoundingClientRect(),ray=new T.Raycaster();
+        root.updateWorldMatrix(true,true);
+        ray.setFromCamera(new T.Vector2(2*(e.clientX-rect.left)/rect.width-1,1-2*(e.clientY-rect.top)/rect.height),studio.camera);
+        const hit=ray.intersectObjects(parts.filter(p=>p.mesh.visible).map(p=>p.mesh),true)[0]?.object;
+        if(!hit?.userData.isGemstone)return;
+        const ring=parts.find(p=>getStones(p).includes(hit));
+        if(!ring)return;
+        selected=ring;mode="";ring.stoneIndex=getStones(ring).indexOf(hit);
+        refresh();
+        const panel=el("gemstoneControls");
+        panel.closest("details").open=true;
+        panel.scrollIntoView({block:"nearest"});
+    };
+    canvas.addEventListener("pointerdown",startPick);
+    canvas.addEventListener("pointerup",endPick);
     refresh();
     const id=new URLSearchParams(location.search).get("design");
-    if(studio.selectedDesign)select(studio.selectedDesign);
-    else if(id)select({id,name:id});
+    if(id?.startsWith("bridal-")){
+        message("Opening bridal stack…");
+        fetch(new URL("../../data/collections/stacks.json",import.meta.url),{cache:"no-cache"})
+        .then(r=>r.json()).then(items=>{
+            if(disposed||parts.length)return;
+            const item=items.find(x=>x.id===id);
+            if(!item)throw Error("Unknown bridal set");
+            const rings=item.bands.map((_,i)=>bridalPart(item,i));
+            setName=item.name;
+            parts.push(...rings);rings.forEach(p=>root.add(p.mesh));
+            const ring=new URLSearchParams(location.search).get("ring");
+            selected=(ring!==null&&rings[Number(ring)])||rings.find(p=>p.main)||rings[0];
+            mode="";refresh();
+            // Only start once, after the full collection stack is in the scene.
+            const view=new URLSearchParams(location.search).get("view");
+            if((view==="360" || (!view && ring===null)) && !studio.controls.autoRotate){
+                el("rotateBtn").click();
+            }
+        }).catch(e=>{console.error(e);message("Unable to open this set. Check the Bridal 48 catalogue.")});
+    }else if(id)select({id,name:id});
+    else if(studio.selectedDesign)select(studio.selectedDesign);
     return {select,dispose(){
-        parts.forEach(p=>disposeRing(p.mesh));parts.length=0;
+        canvas.removeEventListener("pointerdown",startPick);canvas.removeEventListener("pointerup",endPick);disposed=true;personal.close();parts.forEach(release);parts.length=0;
         add.onclick=replace.onclick=null;css.remove();note.remove();
     }};
 }
