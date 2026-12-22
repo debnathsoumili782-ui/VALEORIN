@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Design Studio | VALÉORIN</title>
+
+    <meta name="description"
+          content="Create personalised jewellery with VALÉORIN's interactive 3D design studio.">
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="../assets/icons/favicon.svg">
+
+    <!-- Typography -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Global Styles -->
+
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+
+    <!-- Studio Styles -->
+
+    <link rel="stylesheet" href="../css/studio.css">
+    <link rel="stylesheet" href="../css/studio-library.css">
+    <link rel="stylesheet" href="../css/studio-viewport.css">
+    <link rel="stylesheet" href="../css/studio-controls.css">
+    <link rel="stylesheet" href="../css/studio-responsive.css">
+    <link rel="stylesheet" href="../css/studio-gemstones.css">
+
+    <!-- Icons -->
+
+    <script defer
+            src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js">
+    </script>
+        <!-- Three.js Rendering Engine -->
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+
+<body class="studio-page">
+
+    <!-- Navigation -->
+
+    <header class="site-header">
+
+        <a href="../index.html" class="brand-logo">
+
+            <span class="brand-name gold-text">
+                VALÉORIN
+            </span>
+
+            <span class="brand-tagline">
+                The Art of Precision
+            </span>
+
+        </a>
+
+        <nav class="navigation" aria-label="Main navigation">
+
+            <a href="../index.html" class="nav-link">
+                <i data-lucide="house"></i>
+                <span>Home</span>
+            </a>
+
+            <a href="explore.html" class="nav-link">
+                <i data-lucide="compass"></i>
+                <span>Explore</span>
+            </a>
+
+            <a href="collections.html" class="nav-link">
+                <i data-lucide="layout-grid"></i>
+                <span>Collections</span>
+            </a>
+
+            <a href="studio.html"
+               class="nav-link active"
+               aria-current="page">
+
+                <i data-lucide="gem"></i>
+                <span>Studio</span>
+
+            </a>
+
+            <a href="atelier.html" class="nav-link">
+                <i data-lucide="bookmark"></i>
+                <span>My Atelier</span>
+            </a>
+
+        </nav>
+
+    </header>
+
+    <!-- Studio Workspace -->
+
+    <main class="studio-workspace">
+
+        <!-- LEFT PANEL -->
+
+        <aside class="studio-panel library-panel"
+               aria-label="Jewellery design library">
+
+            <div class="panel-heading">
+
+                <h2 id="libraryTitle">Design Library</h2>
+
+                <button type="button"
+                        class="studio-icon-btn"
+                        id="libraryToggle"
+                        aria-label="Toggle library"
+                        disabled>
+
+                    <i data-lucide="panel-left-close"></i>
+
+                </button>
+
+            </div>
+
+            <!-- Jewellery Category Selector -->
+
+            <div class="studio-category">
+
+                <label for="studioCategory">
+                    Jewellery Category
+                </label>
+
+                <div class="category-select-wrapper">
+
+                    <i data-lucide="gem"
+                       class="category-icon"></i>
+
+                    <select id="studioCategory">
+
+                        <option value="rings">
+                            Rings
+                        </option>
+
+                        <option value="earrings" disabled>
+                            Earrings — Coming Soon
+                        </option>
+
+                        <option value="necklaces" disabled>
+                            Necklaces — Coming Soon
+                        </option>
+
+                        <option value="bracelets" disabled>
+                            Bracelets — Coming Soon
+                        </option>
+
+                        <option value="bangles" disabled>
+                            Bangles — Coming Soon
+                        </option>
+
+                        <option value="pendants" disabled>
+                            Pendants — Coming Soon
+                        </option>
+
+                        <option value="brooches" disabled>
+                            Brooches — Coming Soon
+                        </option>
+
+                    </select>
+
+                    <i data-lucide="chevron-down"
+                       class="category-arrow"></i>
+
+                </div>
+
+            </div>
+
+            <!-- Library Tabs -->
+
+            <div class="library-tabs">
+
+                <button type="button"
+                        class="library-tab active"
+                        data-library="single"
+                        aria-pressed="true">
+
+                    Main Rings
+
+                </button>
+
+                <button type="button"
+                        class="library-tab"
+                        data-library="bands"
+                        aria-pressed="false">
+
+                    Stack Bands
+
+                </button>
+
+            </div>
+
+            <!-- Search -->
+
+            <div class="library-search">
+
+                <i data-lucide="search"></i>
+
+                <input type="search"
+                       id="librarySearch"
+                       placeholder="Search designs..."
+                       aria-label="Search ring designs">
+
+            </div>
+
+            <!-- Design Count -->
+
+            <p id="libraryStatus"
+               class="library-status"
+               role="status">
+
+                Loading designs…
+
+            </p>
+
+            <!-- Dynamic Ring Cards -->
+
+            <div class="library-grid"
+                 id="libraryGrid">
+            </div>
+
+        </aside>
+
+        <!-- CENTRE PANEL -->
+
+        <section class="studio-panel viewport-panel"
+                 aria-label="3D jewellery preview">
+
+            <div class="viewport-header">
+
+                <div class="viewport-title">
+
+                    <a href="collections.html?category=rings"
+                       class="back-link">
+
+                        <i data-lucide="arrow-left"></i>
+
+                        Collections
+
+                    </a>
+
+                    <h1 id="designTitle">
+                        My <em>Stack</em>
+                    </h1>
+
+                </div>
+
+                <div class="viewport-actions">
+
+                    <button type="button"
+                            class="studio-icon-btn"
+                            id="undoBtn"
+                            aria-label="Undo"
+                            disabled>
+
+                        <i data-lucide="undo-2"></i>
+
+                    </button>
+
+                    <button type="button"
+                            class="studio-icon-btn"
+                            id="redoBtn"
+                            aria-label="Redo"
+                            disabled>
+
+                        <i data-lucide="redo-2"></i>
+
+                    </button>
+
+                    <button type="button"
+                            class="studio-icon-btn"
+                            id="fullscreenBtn"
+                            aria-label="Fullscreen"
+                            disabled>
+
+                        <i data-lucide="maximize"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Three.js Canvas Container -->
+
+            <div class="studio-canvas"
+                 id="studioCanvas">
+
+                <div class="viewport-empty"
+                     id="viewportEmpty">
+
+                    <i data-lucide="gem"></i>
+
+                    <h2>Begin your design</h2>
+
+                    <p>
+                        Choose a ring from the library.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Camera Controls -->
+
+            <div class="viewport-bottom">
+
+                <div class="camera-toolbar">
+
+                    <button type="button"
+                            id="rotateBtn"
+                            aria-label="Auto rotate"
+                            disabled>
+
+                        <i data-lucide="rotate-cw"></i>
+
+                    </button>
+
+                    <span class="toolbar-divider"></span>
+
+                    <button type="button"
+                            id="zoomOutBtn"
+                            aria-label="Zoom out"
+                            disabled>
+
+                        <i data-lucide="minus"></i>
+
+                    </button>
+
+                    <button type="button"
+                            id="zoomInBtn"
+                            aria-label="Zoom in"
+                            disabled>
+
+                        <i data-lucide="plus"></i>
+
+                    </button>
+
+                    <span class="toolbar-divider"></span>
+
+                    <button type="button"
+                            id="resetViewBtn"
+                            disabled>
+
+                        <i data-lucide="crosshair"></i>
+
+                        <span>Reset View</span>
+
+                    </button>
+
+                    <span class="toolbar-divider"></span>
+
+                    <button type="button"
+                            id="screenshotBtn"
+                            aria-label="Capture design"
+                            disabled>
+
+                        <i data-lucide="camera"></i>
+
+                    </button>
+
+                </div>
+
+                <p class="viewport-hint">
+
+                    Drag to rotate · Scroll to zoom
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- RIGHT PANEL -->
+
+        <aside class="studio-panel controls-panel"
+               aria-label="Design customization">
+
+            <div class="panel-heading">
+
+                <h2>Stack Order</h2>
+
+                <span class="stack-count"
+                      id="stackCount">
+
+                    0 Rings
+
+                </span>
+
+            </div>
+
+            <!-- Dynamic Stack -->
+
+            <div class="stack-list"
+                 id="stackList">
+            </div>
+
+            <button type="button"
+                    class="add-ring-btn"
+                    id="addRingBtn"
+                    disabled>
+
+                <i data-lucide="plus"></i>
+
+                Add Ring
+
+            </button>
+
+            <div class="studio-divider"></div>
+
+            <!-- Selected Ring -->
+
+            <div class="selected-ring-header">
+
+                <h3 id="selectedRingName">
+
+                    Customise
+
+                </h3>
+
+                <button type="button"
+                        id="replaceRingBtn"
+                        disabled>
+
+                    <i data-lucide="replace"></i>
+
+                    Replace
+
+                </button>
+
+            </div>
+
+            <!-- Customization Controls -->
+
+            <div class="customization-controls"
+                 id="customizationControls">
+
+                <details class="control-section" open>
+
+                    <summary>Metal & Purity</summary>
+
+                    <div id="metalControls"></div>
+
+                </details>
+
+                <details class="control-section">
+
+                    <summary>Gemstones & Cuts</summary>
+
+                    <div id="gemstoneControls"></div>
+
+                </details>
+
+                <details class="control-section" open>
+
+                    <summary>Dimensions</summary>
+
+                    <div id="dimensionControls"></div>
+
+                </details>
+
+                <details class="control-section">
+
+                    <summary>Stack Settings</summary>
+
+                    <div id="stackControls"></div>
+
+                </details>
+
+                <details class="control-section">
+
+                    <summary>Budget Advisor</summary>
+
+                    <div id="budgetControls"></div>
+
+                </details>
+
+            </div>
+
+            <!-- Cost Estimation -->
+
+            <div class="studio-price">
+
+                <span>Estimated Cost</span>
+
+                <strong id="estimatedCost">
+                    —
+                </strong>
+
+            </div>
+
+            <!-- Save Design -->
+
+            <button type="button"
+                    class="save-atelier-btn"
+                    id="saveAtelierBtn"
+                    disabled>
+
+                <i data-lucide="bookmark"></i>
+
+                Save to Atelier
+
+            </button>
+
+        </aside>
+
+    </main>
+
+    <!-- Studio Engine -->
+
+    <script type="module"
+            src="../js/studio/studio.js">
+    </script>
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", () => {
+
+            window.lucide?.createIcons();
+
+        });
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,1051 @@
+/* =========================================
+   VALÉORIN — CUSTOMIZATION PANEL
+   ========================================= */
+
+.controls-panel {
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    min-height: 0;
+
+    overflow-y: auto;
+
+    scrollbar-gutter: stable;
+}
+
+.controls-panel > * {
+
+    flex-shrink: 0;
+}
+
+/* =========================================
+   STACK COUNT
+   ========================================= */
+
+.stack-count {
+
+    padding: 5px 11px;
+
+    border: 1px solid rgba(212, 175, 106, 0.38);
+
+    border-radius: 30px;
+
+    background: rgba(212, 175, 106, 0.07);
+
+    color: #e6c98b;
+
+    font-size: 12px;
+
+    white-space: nowrap;
+}
+
+/* =========================================
+   STACK ORDER
+   ========================================= */
+
+.stack-list {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 9px;
+
+    max-height: 245px;
+
+    overflow-y: auto;
+
+    padding: 3px;
+}
+
+.stack-list:empty {
+
+    display: none;
+}
+
+.stack-item {
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    min-height: 60px;
+
+    padding: 7px 12px;
+
+    background:
+        linear-gradient(
+            115deg,
+            rgba(0, 48, 32, 0.55),
+            rgba(0, 18, 12, 0.75)
+        );
+
+    border: 1px solid rgba(212, 175, 106, 0.42);
+
+    border-radius: 11px;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.35s ease,
+        background 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.stack-item:hover {
+
+    border-color: #d4af6a;
+
+    background: rgba(0, 58, 39, 0.65);
+}
+
+.stack-item.selected {
+
+    border-color: #ffe19a;
+
+    box-shadow:
+        inset 0 0 0 1px rgba(212, 175, 106, 0.6),
+        0 0 12px rgba(212, 175, 106, 0.17);
+}
+
+.stack-item.dragging {
+
+    opacity: 0.45;
+}
+
+.stack-item.drag-over {
+
+    border-color: #ffe6a1;
+
+    background: rgba(212, 175, 106, 0.12);
+}
+
+/* Drag Handle */
+
+.stack-drag {
+
+    display: flex;
+    align-items: center;
+
+    color: #d8bf85;
+
+    cursor: grab;
+}
+
+.stack-drag:active {
+
+    cursor: grabbing;
+}
+
+.stack-drag svg {
+
+    width: 18px;
+    height: 18px;
+}
+
+/* Miniature Ring */
+
+.stack-thumbnail {
+
+    width: 68px;
+    height: 44px;
+
+    object-fit: contain;
+
+    border-radius: 7px;
+
+    flex-shrink: 0;
+}
+
+.stack-item-name {
+
+    flex: 1;
+
+    min-width: 0;
+
+    color: #f9ecd4;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    overflow-wrap: anywhere;
+}
+
+/* Remove Ring */
+
+.stack-remove {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 30px;
+    height: 30px;
+
+    background: transparent;
+
+    border: none;
+    border-radius: 50%;
+
+    flex-shrink: 0;
+}
+
+.stack-remove svg {
+
+    width: 18px;
+    height: 18px;
+
+    stroke-width: 1.4;
+}
+
+.stack-remove:hover {
+
+    color: #ffb8a8;
+
+    background: rgba(255, 110, 90, 0.12);
+}
+
+/* =========================================
+   ADD RING BUTTON
+   ========================================= */
+
+.add-ring-btn {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+
+    width: 100%;
+
+    min-height: 44px;
+
+    margin-top: 12px;
+
+    padding: 10px 15px;
+
+    border: 1px solid #d4af6a;
+
+    border-radius: 10px;
+
+    background: rgba(0, 28, 19, 0.42);
+
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.add-ring-btn svg {
+
+    width: 20px;
+    height: 20px;
+
+    stroke: #eacf90;
+    stroke-width: 1.5;
+}
+
+.add-ring-btn:not(:disabled):hover {
+
+    background: rgba(212, 175, 106, 0.11);
+
+    box-shadow: 0 0 15px
+        rgba(212, 175, 106, 0.15);
+
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   SELECTED DESIGN
+   ========================================= */
+
+.selected-ring-header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 12px;
+}
+
+.selected-ring-header h3 {
+
+    margin: 0;
+
+    min-width: 0;
+
+    font-family: var(--font-brand);
+
+    font-size: clamp(26px, 2vw, 36px);
+
+    font-weight: 500;
+
+    line-height: 1.1;
+
+    color: #f9e9cd;
+
+    overflow-wrap: anywhere;
+}
+
+#replaceRingBtn {
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 6px;
+
+    padding: 7px 0;
+
+    background: transparent;
+
+    border: none;
+
+    font-size: 13px;
+
+    color: #e0c58b;
+
+    white-space: nowrap;
+}
+
+#replaceRingBtn svg {
+
+    width: 17px;
+    height: 17px;
+
+    stroke-width: 1.5;
+}
+
+#replaceRingBtn:not(:disabled):hover {
+
+    color: #ffedb7;
+}
+
+/* =========================================
+   EXPANDABLE CONTROLS
+   ========================================= */
+
+.customization-controls {
+
+    display: flex;
+    flex-direction: column;
+}
+
+.control-section {
+
+    border-bottom: 1px solid
+        rgba(212, 175, 106, 0.22);
+}
+
+.control-section summary {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 10px;
+
+    min-height: 46px;
+
+    padding: 10px 0;
+
+    list-style: none;
+
+    font-family: var(--font-body);
+
+    font-size: 14px;
+    font-weight: 500;
+
+    color: #f3e5ca;
+
+    cursor: pointer;
+
+    user-select: none;
+
+    transition: color 0.3s ease;
+}
+
+.control-section summary::-webkit-details-marker {
+
+    display: none;
+}
+
+.control-section summary::after {
+
+    content: "";
+
+    width: 7px;
+    height: 7px;
+
+    margin-right: 4px;
+
+    border-right: 1px solid #d4af6a;
+    border-bottom: 1px solid #d4af6a;
+
+    transform: rotate(45deg);
+
+    transition: transform 0.35s ease;
+}
+
+.control-section[open] summary::after {
+
+    transform: rotate(225deg);
+}
+
+.control-section[open] summary,
+.control-section summary:hover {
+
+    color: #f4d38d;
+}
+
+.control-section > div:not(:empty) {
+
+    padding: 5px 0 18px;
+
+    animation: controlReveal 0.35s ease both;
+}
+
+/* =========================================
+   METAL AND GEMSTONE SWATCHES
+   ========================================= */
+
+.swatch-group {
+
+    display: flex;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    padding: 5px;
+}
+
+.material-swatch {
+
+    position: relative;
+
+    width: 38px;
+    height: 38px;
+
+    padding: 0;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    border-radius: 50%;
+
+    flex-shrink: 0;
+
+    background-size: cover;
+    background-position: center;
+
+    box-shadow:
+        inset 0 2px 4px rgba(255, 255, 255, 0.4),
+        0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.material-swatch:hover {
+
+    transform: scale(1.1);
+}
+
+.material-swatch.selected,
+.material-swatch[aria-pressed="true"] {
+
+    outline: 2px solid #f7d688;
+
+    outline-offset: 4px;
+}
+
+/* Yellow Gold */
+
+.metal-yellow-gold {
+
+    background:
+        conic-gradient(
+            #af7d2d,
+            #fff1b7,
+            #d9a84e,
+            #ffe5a1,
+            #a97527,
+            #f6d583,
+            #af7d2d
+        );
+}
+
+/* Rose Gold */
+
+.metal-rose-gold {
+
+    background:
+        conic-gradient(
+            #a95d4d,
+            #ffe4d7,
+            #d78f79,
+            #ffd2be,
+            #a66050,
+            #ebb29e,
+            #a95d4d
+        );
+}
+
+/* White Gold */
+
+.metal-white-gold {
+
+    background:
+        conic-gradient(
+            #a1a4a7,
+            #ffffff,
+            #c7cbd0,
+            #f8fafb,
+            #92979c,
+            #e5e7eb,
+            #a1a4a7
+        );
+}
+
+/* Platinum */
+
+.metal-platinum {
+
+    background:
+        conic-gradient(
+            #747e8c,
+            #f4f8ff,
+            #aab5c1,
+            #edf3fa,
+            #697582,
+            #dce5ed,
+            #747e8c
+        );
+}
+
+.material-swatch img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+}
+
+/* =========================================
+   INPUT AND SELECT FIELDS
+   ========================================= */
+
+.controls-panel select,
+.controls-panel input[type="number"] {
+
+    min-width: 0;
+
+    padding: 8px 10px;
+
+    border: 1px solid rgba(212, 175, 106, 0.48);
+
+    border-radius: 8px;
+
+    background: #001b13;
+
+    color: #fff1d9;
+
+    font-family: var(--font-body);
+
+    font-size: 13px;
+
+    box-sizing: border-box;
+
+    transition: border-color 0.3s ease;
+}
+
+.controls-panel select {
+
+    width: 100%;
+
+    cursor: pointer;
+}
+
+.controls-panel select:focus,
+.controls-panel input[type="number"]:focus {
+
+    border-color: #f3d597;
+}
+
+/* =========================================
+   DIMENSION SLIDERS
+   ========================================= */
+
+.dimension-row {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(90px, 1fr)
+        minmax(65px, 1.3fr)
+        76px;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 16px;
+}
+
+.dimension-row:last-child {
+
+    margin-bottom: 0;
+}
+
+.dimension-row label {
+
+    font-size: 13px;
+
+    color: #e9dfc9;
+}
+
+.dimension-row input[type="number"] {
+
+    width: 100%;
+
+    text-align: center;
+}
+
+.controls-panel input[type="range"] {
+
+    width: 100%;
+
+    min-width: 0;
+
+    height: 5px;
+
+    margin: 0;
+
+    appearance: none;
+    -webkit-appearance: none;
+
+    background:
+        linear-gradient(
+            90deg,
+            #d4af6a 0%,
+            #ffe3a3 var(--progress, 50%),
+            #465e53 var(--progress, 50%),
+            #465e53 100%
+        );
+
+    border-radius: 20px;
+
+    cursor: pointer;
+}
+
+/* Chrome Slider Thumb */
+
+.controls-panel input[type="range"]::-webkit-slider-thumb {
+
+    -webkit-appearance: none;
+
+    width: 15px;
+    height: 15px;
+
+    border: 1px solid #ffecbb;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffe9ad,
+            #b88a44
+        );
+
+    box-shadow: 0 0 10px
+        rgba(212, 175, 106, 0.36);
+}
+
+/* Firefox Slider Thumb */
+
+.controls-panel input[type="range"]::-moz-range-thumb {
+
+    width: 15px;
+    height: 15px;
+
+    border: 1px solid #ffecbb;
+
+    border-radius: 50%;
+
+    background: #d4af6a;
+}
+
+/* =========================================
+   ESTIMATED PRICE
+   ========================================= */
+
+.studio-price {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 20px 0;
+}
+
+.studio-price span {
+
+    font-family: var(--font-brand);
+
+    font-size: 23px;
+    font-style: italic;
+
+    color: #f5dfb1;
+}
+
+.studio-price strong {
+
+    font-family: var(--font-body);
+
+    font-size: 21px;
+    font-weight: 600;
+
+    color: #ffe4a3;
+}
+
+/* =========================================
+   SAVE TO ATELIER
+   ========================================= */
+
+.save-atelier-btn {
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    width: 100%;
+
+    min-height: 52px;
+
+    margin-top: auto;
+
+    padding: 12px 18px;
+
+    overflow: hidden;
+
+    border: 1px solid #f6d693;
+
+    border-radius: 11px;
+
+    background:
+        linear-gradient(
+            115deg,
+            #bd914b,
+            #f3d28e,
+            #ffedb7,
+            #dbb56c,
+            #b98a43
+        );
+
+    font-size: 16px;
+    font-weight: 600;
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, 0.6),
+        0 7px 24px rgba(212, 175, 106, 0.16);
+}
+
+.controls-panel .save-atelier-btn {
+
+    color: #161306;
+}
+
+.save-atelier-btn svg {
+
+    width: 21px;
+    height: 21px;
+
+    stroke-width: 1.6;
+}
+
+.save-atelier-btn::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            110deg,
+            transparent 30%,
+            rgba(255, 255, 255, 0.48),
+            transparent 70%
+        );
+
+    transform: translateX(-115%);
+
+    transition: transform 0.85s ease;
+
+    pointer-events: none;
+}
+
+.save-atelier-btn:not(:disabled):hover::before {
+
+    transform: translateX(115%);
+}
+
+.save-atelier-btn:not(:disabled):hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 28px rgba(212, 175, 106, 0.31);
+}
+
+/* =========================================
+   CONTROL ANIMATION
+   ========================================= */
+
+@keyframes controlReveal {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(-6px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+/* =========================================
+   VALÉORIN — METAL & PURITY
+   ========================================= */
+
+#metalControls {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    padding: 16px 2px 22px;
+
+    color: var(--ivory);
+    font-family: var(--font-body);
+}
+
+
+/* Section Labels */
+
+#metalControls .metal-label {
+    margin: 0;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+
+    color: #d8bd83;
+}
+
+
+/* Metal Grid */
+
+#metalControls .metal-options {
+    display: grid;
+
+    grid-template-columns: repeat(
+        2,
+        minmax(0, 1fr)
+    );
+
+    gap: 10px;
+}
+
+
+/* Metal Buttons */
+
+#metalControls .metal-option {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 10px;
+
+    min-width: 0;
+    min-height: 48px;
+
+    padding: 10px 12px;
+
+    border: 1px solid
+        rgba(212, 175, 106, 0.28);
+
+    border-radius: 10px;
+
+    background: rgba(0, 15, 11, 0.55);
+
+    color: #f5ead3;
+
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 500;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* Hover */
+
+#metalControls .metal-option:hover {
+    transform: translateY(-2px);
+
+    border-color: #d4af6a;
+
+    background: rgba(212, 175, 106, 0.08);
+}
+
+
+/* Selected Metal */
+
+#metalControls .metal-option[aria-pressed="true"] {
+    border-color: #e4c27c;
+
+    background:
+        linear-gradient(
+            115deg,
+            rgba(212, 175, 106, 0.18),
+            rgba(0, 65, 44, 0.35)
+        );
+
+    color: #ffe9ae;
+
+    box-shadow:
+        inset 0 0 12px rgba(212, 175, 106, 0.05),
+        0 0 12px rgba(212, 175, 106, 0.08);
+}
+
+
+/* Metallic Colour Swatches */
+
+#metalControls .metal-swatch {
+    display: block;
+
+    width: 25px;
+    height: 25px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    border: 1px solid
+        rgba(255, 255, 255, 0.35);
+
+    box-shadow:
+        inset 2px 2px 5px rgba(255,255,255,0.4),
+        inset -3px -3px 6px rgba(0,0,0,0.25),
+        0 3px 8px rgba(0,0,0,0.25);
+
+    transition:
+        transform 0.4s ease,
+        filter 0.4s ease;
+}
+
+#metalControls .metal-option:hover .metal-swatch {
+    transform: scale(1.12);
+    filter: brightness(1.12);
+}
+
+
+/* Purity Selector */
+
+#metalControls .purity-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#metalControls .purity-option {
+    flex: 1;
+
+    min-width: 60px;
+    min-height: 39px;
+
+    padding: 9px 14px;
+
+    border-radius: 9px;
+
+    border: 1px solid
+        rgba(212, 175, 106, 0.35);
+
+    background: rgba(0, 15, 11, 0.55);
+
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+
+    color: var(--ivory);
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+#metalControls .purity-option:hover {
+    border-color: #e4c27c;
+    color: #ffe8af;
+}
+
+#metalControls .purity-option[aria-pressed="true"] {
+    background: var(--gradient-gold);
+
+    border-color: #f5d58b;
+
+    color: #151006;
+
+    box-shadow:
+        0 3px 14px rgba(212, 175, 106, 0.15);
+}
+
+
+/* Keyboard Accessibility */
+
+#metalControls button:focus-visible {
+    outline: 2px solid #ffe8ae;
+    outline-offset: 3px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 480px) {
+
+    #metalControls .metal-option {
+        padding: 9px;
+        font-size: 12px;
+        gap: 8px;
+    }
+
+    #metalControls .metal-swatch {
+        width: 21px;
+        height: 21px;
+    }
+
+}

@@ -1,0 +1,233 @@
+/* =========================================
+   VALÉORIN — GEMSTONE SELECTOR
+   ========================================= */
+
+#gemstoneControls {
+    padding: 16px 2px 22px;
+    font-family: var(--font-body);
+    color: var(--ivory);
+    font-size: 13px;
+}
+
+
+/* Selection Heading */
+
+.gemstone-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.gemstone-heading > span {
+    font-family: var(--font-brand);
+    font-size: 25px;
+    font-weight: 600;
+    color: #f5d58b;
+}
+
+.gemstone-heading small {
+    color: #c9b78d;
+    font-size: 12px;
+}
+
+
+/* Gemstone Grid */
+
+.gemstone-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 9px;
+
+    max-height: 340px;
+    overflow-y: auto;
+
+    padding: 3px 6px 5px 2px;
+
+    scrollbar-width: thin;
+    scrollbar-color: #967640 transparent;
+}
+
+
+/* Gemstone Cards */
+
+#gemstoneControls .gemstone-option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    min-height: 91px;
+    min-width: 0;
+
+    padding: 12px 5px;
+
+    border-radius: 12px;
+
+    border: 1px solid
+        rgba(212, 175, 106, 0.25);
+
+    background: rgba(0, 15, 11, 0.5);
+
+    color: #f4ead7;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        background 0.3s ease;
+}
+
+
+/* Faceted Gemstone Swatch */
+
+.gemstone-swatch {
+    position: relative;
+
+    display: block;
+
+    width: 33px;
+    height: 33px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background:
+
+        radial-gradient(
+            circle at 30% 23%,
+            rgba(255,255,255,0.9),
+            transparent 24%
+        ),
+
+        conic-gradient(
+            from 15deg,
+            transparent,
+            rgba(255,255,255,0.5),
+            rgba(0,0,0,0.35),
+            transparent,
+            rgba(255,255,255,0.4),
+            rgba(0,0,0,0.3),
+            transparent
+        ),
+
+        var(--gem-color);
+
+    box-shadow:
+        inset -3px -4px 8px rgba(0,0,0,0.36),
+        inset 2px 2px 5px rgba(255,255,255,0.45),
+        0 3px 9px rgba(0,0,0,0.4);
+
+    border: 1px solid
+        rgba(255,255,255,0.35);
+
+    transition:
+        transform 0.4s ease,
+        filter 0.4s ease;
+}
+
+
+/* Inner Facets */
+
+.gemstone-swatch::after {
+    content: "";
+
+    position: absolute;
+    inset: 6px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,255,255,0.5),
+            transparent 55%,
+            rgba(0,0,0,0.16)
+        );
+
+    clip-path: polygon(
+        30% 0%,
+        70% 0%,
+        100% 30%,
+        100% 70%,
+        70% 100%,
+        30% 100%,
+        0% 70%,
+        0% 30%
+    );
+}
+
+
+/* Name */
+
+.gemstone-name {
+    font-family: var(--font-body);
+
+    font-size: 11px;
+    font-weight: 500;
+
+    line-height: 1.4;
+    text-align: center;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* Hover */
+
+#gemstoneControls .gemstone-option:hover {
+    transform: translateY(-2px);
+
+    border-color: #d4af6a;
+
+    background: rgba(212,175,106,0.08);
+}
+
+.gemstone-option:hover .gemstone-swatch {
+    transform: scale(1.15) rotate(12deg);
+    filter: brightness(1.15);
+}
+
+
+/* Selected Gemstone */
+
+#gemstoneControls
+.gemstone-option[aria-pressed="true"] {
+
+    border-color: #ebce91;
+
+    color: #ffe8ad;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(212,175,106,0.18),
+            rgba(0,72,50,0.32)
+        );
+
+    box-shadow:
+        0 0 12px rgba(212,175,106,0.1);
+}
+
+
+#gemstoneControls .gemstone-option:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+#gemstoneControls .gemstone-option:focus-visible {
+    outline: 2px solid #ffe8ae;
+    outline-offset: 2px;
+}
+
+.gemstone-status {
+    margin-top: 13px;
+    color: #afc5b9;
+    font-size: 11px;
+    line-height: 1.5;
+}

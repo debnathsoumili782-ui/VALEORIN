@@ -1,0 +1,502 @@
+/* =========================================
+   VALÉORIN — DESIGN STUDIO
+   ========================================= */
+
+.studio-page {
+
+    --studio-gold: #e5c786;
+    --studio-ivory: #fff1d9;
+    --studio-muted: #b4c8bf;
+
+    --studio-border:
+        1px solid rgba(218, 186, 116, 0.65);
+
+    --studio-panel-bg:
+        linear-gradient(
+            145deg,
+            rgba(0, 35, 25, 0.95),
+            rgba(0, 17, 12, 0.98)
+        );
+
+    --studio-radius: 18px;
+    --studio-gap: 14px;
+
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    background:
+        radial-gradient(
+            ellipse at 48% 45%,
+            #003326 0%,
+            #001b13 35%,
+            #000e09 75%,
+            #000805 100%
+        );
+
+    color: var(--studio-ivory);
+
+    font-family: var(--font-body);
+
+    overflow-x: hidden;
+
+    color-scheme: dark;
+}
+
+/* =========================================
+   STUDIO NAVIGATION
+   ========================================= */
+
+.studio-page .site-header {
+
+    width: calc(100% - 40px);
+
+    margin: 14px auto 0;
+
+    min-height: 68px;
+
+    padding: 7px 2.8%;
+
+    border-radius: 20px;
+
+    flex-shrink: 0;
+
+    background:
+        linear-gradient(
+            110deg,
+            rgba(0, 19, 13, 0.96),
+            rgba(0, 43, 29, 0.82),
+            rgba(0, 18, 12, 0.96)
+        );
+
+    border: 1px solid rgba(224, 194, 125, 0.72);
+
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.25),
+        inset 0 1px 1px rgba(255, 237, 180, 0.12);
+}
+
+/* =========================================
+   THREE PANEL WORKSPACE
+   ========================================= */
+
+.studio-workspace {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(260px, 23fr)
+        minmax(0, 48fr)
+        minmax(310px, 29fr);
+
+    gap: var(--studio-gap);
+
+    width: calc(100% - 40px);
+
+    margin: 16px auto 20px;
+
+    min-height: 0;
+
+    flex: 1;
+
+    box-sizing: border-box;
+}
+
+/* =========================================
+   GLASS PANELS
+   ========================================= */
+
+.studio-panel {
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    min-height: 0;
+
+    padding: 22px;
+
+    background: var(--studio-panel-bg);
+
+    border: var(--studio-border);
+
+    border-radius: var(--studio-radius);
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+
+    isolation: isolate;
+
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, 0.28),
+        inset 0 1px 2px rgba(255, 236, 183, 0.07);
+
+    animation: studioPanelEntrance 0.75s
+        cubic-bezier(0.22, 1, 0.36, 1) both;
+
+    transition:
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+/* Golden Edge Reflection */
+
+.studio-panel::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 8%;
+
+    width: 42%;
+    height: 1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255, 232, 166, 0.85),
+            transparent
+        );
+
+    pointer-events: none;
+
+    z-index: 2;
+}
+
+/* Panel Hover */
+
+.studio-panel:hover {
+
+    border-color: rgba(230, 200, 135, 0.85);
+
+    box-shadow:
+        0 18px 50px rgba(0, 0, 0, 0.32),
+        inset 0 1px 2px rgba(255, 236, 183, 0.10);
+}
+
+/* Entrance Sequence */
+
+.library-panel {
+    animation-delay: 0.08s;
+}
+
+.viewport-panel {
+    animation-delay: 0.18s;
+}
+
+.controls-panel {
+    animation-delay: 0.28s;
+}
+
+/* =========================================
+   PANEL HEADINGS
+   ========================================= */
+
+.panel-heading {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 12px;
+
+    margin-bottom: 18px;
+
+    flex-shrink: 0;
+}
+
+.panel-heading h2 {
+
+    margin: 0;
+
+    font-family: var(--font-brand);
+
+    font-size: clamp(30px, 2.35vw, 43px);
+
+    font-weight: 500;
+
+    line-height: 1.1;
+
+    letter-spacing: -0.025em;
+
+    color: var(--studio-ivory);
+}
+
+/* =========================================
+   GOLD DIVIDER
+   ========================================= */
+
+.studio-divider {
+
+    width: 100%;
+    height: 1px;
+
+    margin: 20px 0;
+
+    flex-shrink: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(212, 175, 106, 0.12),
+            rgba(236, 208, 145, 0.85),
+            rgba(212, 175, 106, 0.12)
+        );
+}
+
+/* =========================================
+   STUDIO BUTTONS
+   ========================================= */
+
+.studio-workspace button {
+
+    font-family: var(--font-body);
+
+    color: inherit;
+
+    cursor: pointer;
+
+    -webkit-tap-highlight-color: transparent;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+
+.studio-workspace button:disabled {
+
+    cursor: not-allowed;
+
+    opacity: 0.55;
+}
+
+.studio-workspace button:not(:disabled):active {
+
+    transform: scale(0.97);
+}
+
+/* Icon Buttons */
+
+.studio-icon-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 36px;
+    height: 36px;
+
+    padding: 0;
+
+    background: transparent;
+
+    border: 1px solid transparent;
+
+    border-radius: 9px;
+
+    flex-shrink: 0;
+}
+
+.studio-workspace .studio-icon-btn {
+
+    color: var(--studio-gold);
+}
+
+.studio-icon-btn svg {
+
+    width: 21px;
+    height: 21px;
+
+    stroke-width: 1.45;
+}
+
+.studio-icon-btn:not(:disabled):hover {
+
+    background: rgba(212, 175, 106, 0.11);
+
+    border-color: rgba(212, 175, 106, 0.35);
+
+    color: #fff0c2;
+
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   PREMIUM SCROLLBAR
+   ========================================= */
+
+.studio-panel,
+.library-grid,
+.stack-list,
+.customization-controls {
+
+    scrollbar-width: thin;
+
+    scrollbar-color:
+        rgba(212, 175, 106, 0.55)
+        transparent;
+}
+
+.studio-page ::-webkit-scrollbar {
+
+    width: 5px;
+    height: 5px;
+}
+
+.studio-page ::-webkit-scrollbar-track {
+
+    background: transparent;
+}
+
+.studio-page ::-webkit-scrollbar-thumb {
+
+    background: rgba(212, 175, 106, 0.42);
+
+    border-radius: 20px;
+}
+
+.studio-page ::-webkit-scrollbar-thumb:hover {
+
+    background: rgba(242, 215, 150, 0.8);
+}
+
+/* =========================================
+   DESKTOP WORKSPACE HEIGHT
+   ========================================= */
+
+@media (min-width: 1101px) {
+
+    .studio-page {
+
+        height: 100vh;
+        height: 100dvh;
+
+        min-height: 620px;
+
+        overflow-y: auto;
+    }
+
+    .library-panel,
+    .controls-panel {
+
+        overflow-y: auto;
+    }
+}
+
+/* Basic Tablet Layout */
+
+@media (max-width: 1100px) {
+
+    .studio-workspace {
+
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .viewport-panel {
+
+        grid-column: 1 / -1;
+        grid-row: 1;
+
+        min-height: 500px;
+    }
+}
+
+/* Basic Mobile Layout */
+
+@media (max-width: 700px) {
+
+    .studio-page .site-header {
+
+        width: calc(100% - 24px);
+    }
+
+    .studio-workspace {
+
+        width: calc(100% - 24px);
+
+        grid-template-columns: 1fr;
+
+        gap: 12px;
+
+        margin-top: 12px;
+    }
+
+    .studio-panel {
+
+        padding: 16px;
+
+        border-radius: 15px;
+    }
+
+    .viewport-panel {
+
+        min-height: 400px;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+   ========================================= */
+
+.studio-workspace :focus-visible {
+
+    outline: 2px solid #f6d891;
+
+    outline-offset: 3px;
+}
+
+.studio-page ::selection {
+
+    color: #001a12;
+
+    background: #e9cb89;
+}
+
+/* =========================================
+   ANIMATIONS
+   ========================================= */
+
+@keyframes studioPanelEntrance {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(22px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .studio-page *,
+    .studio-page *::before,
+    .studio-page *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+
+        scroll-behavior: auto !important;
+    }
+}

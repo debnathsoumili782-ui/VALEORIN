@@ -1,0 +1,258 @@
+[
+  {
+    "id": "solitaire",
+    "reference": "solitaire.webp",
+    "setting": "six-claw-round",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "Round"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "halo",
+    "reference": "halo.webp",
+    "setting": "oval-halo-pave",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "gemstone": "Blue Sapphire",
+        "cut": "Oval"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "Round"
+      }
+    ],
+    "implemented": false
+  },
+  {
+    "id": "three-stone",
+    "reference": "three-stone.webp",
+    "setting": "emerald-trilogy",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "gemstone": "Emerald",
+        "cut": "Emerald"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "Round"
+      }
+    ],
+    "implemented": false
+  },
+  {
+    "id": "toi-et-moi",
+    "reference": "toi-et-moi.webp",
+    "setting": "pear-radiant-duo",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "gemstone": "Pink Sapphire",
+        "cut": "Pear"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "Radiant"
+      }
+    ],
+    "implemented": false
+  },
+  {
+    "id": "eternity",
+    "reference": "eternity.webp",
+    "setting": "round-eternity",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "Round"
+      }
+    ],
+    "implemented": false
+  },
+  {
+    "id": "bezel",
+    "reference": "bezel.webp",
+    "setting": "oval-cabochon-bezel",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "gemstone": "Jade",
+        "cut": "Oval Cabochon"
+      }
+    ],
+    "implemented": false
+  },
+  {
+    "id": "vintage",
+    "reference": "vintage.webp",
+    "setting": "oval-scrollwork",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "gemstone": "Ruby",
+        "cut": "Oval"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "Round"
+      }
+    ],
+    "implemented": false
+  },
+  {
+    "id": "chevron",
+    "reference": "chevron.webp",
+    "setting": "pave-chevron",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "Round"
+      }
+    ],
+    "implemented": false
+  },
+  {
+    "id": "pink-leaf",
+    "reference": "pink-leaf.webp",
+    "setting": "oval-leaf-shoulders",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "gemstone": "Pink Sapphire",
+        "cut": "Oval"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "Marquise"
+      }
+    ],
+    "implemented": false
+  },
+  {
+    "id": "radiant-split",
+    "reference": "radiant-split.webp",
+    "setting": "radiant-split-pave",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "Radiant"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "Round"
+      }
+    ],
+    "implemented": false
+  },
+  {
+    "id": "sapphire-spray",
+    "reference": "sapphire-spray.webp",
+    "setting": "pear-asymmetric-spray",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "gemstone": "Blue Sapphire",
+        "cut": "Pear"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "Marquise"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "Round"
+      }
+    ],
+    "implemented": false
+  },
+  {
+    "id": "emerald-five",
+    "reference": "emerald-five.webp",
+    "setting": "graduated-five-emerald",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "gemstone": "Emerald",
+        "cut": "Emerald"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "Round"
+      }
+    ],
+    "implemented": false
+  },
+  {
+    "id": "marquise-vine",
+    "reference": "marquise-vine.webp",
+    "setting": "marquise-vine",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "Marquise"
+      }
+    ],
+    "implemented": false
+  },
+  {
+    "id": "ruby-lace",
+    "reference": "ruby-lace.webp",
+    "setting": "cushion-lace-halo",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "gemstone": "Ruby",
+        "cut": "Cushion"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "Round"
+      }
+    ],
+    "implemented": false
+  },
+  {
+    "id": "aqua-oval",
+    "reference": "aqua-oval.webp",
+    "setting": "oval-trapezoid-sides",
+    "metal": "White Gold",
+    "stones": [
+      {
+        "gemstone": "Aquamarine",
+        "cut": "Oval"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "Trapezoid"
+      }
+    ],
+    "implemented": false
+  },
+  {
+    "id": "pink-bypass",
+    "reference": "pink-bypass.webp",
+    "setting": "round-pear-bypass",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "gemstone": "Pink Sapphire",
+        "cut": "Round"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "Pear"
+      }
+    ],
+    "implemented": false
+  }
+]

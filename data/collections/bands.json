@@ -1,0 +1,659 @@
+[
+  {
+    "id": "band-soft-curve",
+    "name": "Soft Curve",
+    "type": "band",
+    "geometry": "curve",
+    "image": "../assets/images/collections/rings/bands/soft-curve.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 1.8,
+    "bandThicknessMm": 1.5,
+    "curveDepthMm": 1.5,
+    "stones": []
+  },
+  {
+    "id": "band-deep-curve",
+    "name": "Deep Curve",
+    "type": "band",
+    "geometry": "curve",
+    "image": "../assets/images/collections/rings/bands/deep-curve.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 1.8,
+    "bandThicknessMm": 1.5,
+    "curveDepthMm": 3.5,
+    "stones": []
+  },
+  {
+    "id": "band-chevron",
+    "name": "Chevron",
+    "type": "band",
+    "geometry": "chevron",
+    "image": "../assets/images/collections/rings/bands/chevron.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 1.8,
+    "bandThicknessMm": 1.5,
+    "curveDepthMm": 3,
+    "stones": []
+  },
+  {
+    "id": "band-tiara",
+    "name": "Tiara",
+    "type": "band",
+    "geometry": "tiara",
+    "image": "../assets/images/collections/rings/bands/tiara.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 1.8,
+    "bandThicknessMm": 1.6,
+    "curveDepthMm": 2.5,
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "Marquise",
+        "count": 5,
+        "stoneSizeMm": 2.5,
+        "placement": "crown"
+      }
+    ]
+  },
+  {
+    "id": "band-curved-pave",
+    "name": "Curved Pavé",
+    "type": "band",
+    "geometry": "curve",
+    "image": "../assets/images/collections/rings/bands/curved-pave.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 2,
+    "bandThicknessMm": 1.6,
+    "curveDepthMm": 3.2,
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "Round",
+        "count": 15,
+        "stoneSizeMm": 1.2,
+        "placement": "front"
+      }
+    ]
+  },
+  {
+    "id": "band-eternity",
+    "name": "Eternity",
+    "type": "band",
+    "geometry": "classic",
+    "image": "../assets/images/collections/rings/bands/eternity.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 2.5,
+    "bandThicknessMm": 1.8,
+    "curveDepthMm": 0,
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "Round",
+        "count": 24,
+        "stoneSizeMm": 1.8,
+        "placement": "full"
+      }
+    ]
+  },
+  {
+    "id": "band-half-eternity",
+    "name": "Half Eternity",
+    "type": "band",
+    "geometry": "classic",
+    "image": "../assets/images/collections/rings/bands/half-eternity.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 2.2,
+    "bandThicknessMm": 1.7,
+    "curveDepthMm": 0,
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "Round",
+        "count": 12,
+        "stoneSizeMm": 1.6,
+        "placement": "half"
+      }
+    ]
+  },
+  {
+    "id": "band-sunburst",
+    "name": "Sunburst",
+    "type": "band",
+    "geometry": "sunburst",
+    "image": "../assets/images/collections/rings/bands/sunburst.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 1.9,
+    "bandThicknessMm": 1.6,
+    "curveDepthMm": 2.8,
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "Marquise",
+        "count": 7,
+        "stoneSizeMm": 2.8,
+        "placement": "radial"
+      }
+    ]
+  },
+  {
+    "id": "band-floral-vine",
+    "name": "Floral Vine",
+    "type": "band",
+    "geometry": "vine",
+    "image": "../assets/images/collections/rings/bands/floral-vine.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 2,
+    "bandThicknessMm": 1.5,
+    "curveDepthMm": 1,
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "Marquise",
+        "count": 8,
+        "stoneSizeMm": 2,
+        "placement": "leaves"
+      }
+    ]
+  },
+  {
+    "id": "band-twisted",
+    "name": "Twisted",
+    "type": "band",
+    "geometry": "twisted",
+    "image": "../assets/images/collections/rings/bands/twisted.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 2.2,
+    "bandThicknessMm": 1.6,
+    "curveDepthMm": 0,
+    "stones": []
+  },
+  {
+    "id": "band-beaded",
+    "name": "Beaded",
+    "type": "band",
+    "geometry": "beaded",
+    "image": "../assets/images/collections/rings/bands/beaded.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 1.8,
+    "bandThicknessMm": 1.6,
+    "curveDepthMm": 0,
+    "stones": []
+  },
+  {
+    "id": "band-classic-spacer",
+    "name": "Classic Spacer",
+    "type": "band",
+    "geometry": "classic",
+    "image": "../assets/images/collections/rings/bands/classic-spacer.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 1.5,
+    "bandThicknessMm": 1.4,
+    "curveDepthMm": 0,
+    "stones": []
+  },
+  {
+    "id": "band-hammered-gold",
+    "name": "Hammered Gold",
+    "type": "band",
+    "geometry": "hammered",
+    "image": "../assets/images/collections/rings/bands/hammered-gold.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 3.5,
+    "bandThicknessMm": 1.6,
+    "curveDepthMm": 0,
+    "stones": []
+  },
+  {
+    "id": "band-braided-ribbon",
+    "name": "Braided Ribbon",
+    "type": "band",
+    "geometry": "braid",
+    "image": "../assets/images/collections/rings/bands/braided-ribbon.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 3,
+    "bandThicknessMm": 1.8,
+    "curveDepthMm": 0,
+    "stones": []
+  },
+  {
+    "id": "band-paperclip-chain",
+    "name": "Paperclip Chain",
+    "type": "band",
+    "geometry": "chain",
+    "image": "../assets/images/collections/rings/bands/paperclip-chain.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 3,
+    "bandThicknessMm": 1.8,
+    "curveDepthMm": 0,
+    "stones": []
+  },
+  {
+    "id": "band-milgrain-edge",
+    "name": "Milgrain Edge",
+    "type": "band",
+    "geometry": "milgrain",
+    "image": "../assets/images/collections/rings/bands/milgrain-edge.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 3.5,
+    "bandThicknessMm": 1.6,
+    "curveDepthMm": 0,
+    "stones": []
+  },
+  {
+    "id": "band-fluted-gold",
+    "name": "Fluted Gold",
+    "type": "band",
+    "geometry": "fluted",
+    "image": "../assets/images/collections/rings/bands/fluted-gold.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 3,
+    "bandThicknessMm": 1.7,
+    "curveDepthMm": 0,
+    "stones": []
+  },
+  {
+    "id": "band-open-orbit",
+    "name": "Open Orbit",
+    "type": "band",
+    "geometry": "open",
+    "image": "../assets/images/collections/rings/bands/open-orbit.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 1.7,
+    "bandThicknessMm": 1.6,
+    "curveDepthMm": 0,
+    "stones": []
+  },
+  {
+    "id": "band-deco-fan",
+    "name": "Deco Fan",
+    "type": "band",
+    "geometry": "fan",
+    "image": "../assets/images/collections/rings/bands/deco-fan.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 2,
+    "bandThicknessMm": 1.7,
+    "curveDepthMm": 2,
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "Baguette",
+        "count": 5,
+        "stoneSizeMm": 3,
+        "placement": "crown"
+      }
+    ]
+  },
+  {
+    "id": "band-square-notch",
+    "name": "Square Notch",
+    "type": "band",
+    "geometry": "notch",
+    "image": "../assets/images/collections/rings/bands/square-notch.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 2,
+    "bandThicknessMm": 1.6,
+    "curveDepthMm": 3,
+    "stones": []
+  },
+  {
+    "id": "band-constellation",
+    "name": "Constellation",
+    "type": "band",
+    "geometry": "curve",
+    "image": "../assets/images/collections/rings/bands/constellation.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 1.7,
+    "bandThicknessMm": 1.6,
+    "curveDepthMm": 2,
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "Round",
+        "count": 7,
+        "stoneSizeMm": 1.6,
+        "placement": "scattered"
+      }
+    ]
+  },
+  {
+    "id": "band-baguette-cuff",
+    "name": "Baguette Cuff",
+    "type": "band",
+    "geometry": "open",
+    "image": "../assets/images/collections/rings/bands/baguette-cuff.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 2,
+    "bandThicknessMm": 1.7,
+    "curveDepthMm": 0,
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "Baguette",
+        "count": 2,
+        "stoneSizeMm": 3,
+        "placement": "ends"
+      }
+    ]
+  },
+  {
+    "id": "band-double-chevron",
+    "name": "Double Chevron",
+    "type": "band",
+    "geometry": "double-chevron",
+    "image": "../assets/images/collections/rings/bands/double-chevron.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 3.8,
+    "bandThicknessMm": 1.6,
+    "curveDepthMm": 2.5,
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "Round",
+        "count": 15,
+        "stoneSizeMm": 1.2,
+        "placement": "front"
+      }
+    ]
+  },
+  {
+    "id": "band-scalloped-lace",
+    "name": "Scalloped Lace",
+    "type": "band",
+    "geometry": "scallop",
+    "image": "../assets/images/collections/rings/bands/scalloped-lace.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 3,
+    "bandThicknessMm": 1.6,
+    "curveDepthMm": 0,
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "Round",
+        "count": 9,
+        "stoneSizeMm": 1.4,
+        "placement": "front"
+      }
+    ]
+  },
+  {
+    "id": "band-sapphire-horizon",
+    "name": "Sapphire Horizon",
+    "type": "band",
+    "geometry": "bezel",
+    "image": "../assets/images/collections/rings/bands/sapphire-horizon.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 3,
+    "bandThicknessMm": 1.9,
+    "curveDepthMm": 0,
+    "stones": [
+      {
+        "gemstone": "Blue Sapphire",
+        "cut": "Oval",
+        "count": 5,
+        "stoneSizeMm": 3,
+        "placement": "horizontal"
+      }
+    ]
+  },
+  {
+    "id": "band-emerald-rhythm",
+    "name": "Emerald Rhythm",
+    "type": "band",
+    "geometry": "alternating",
+    "image": "../assets/images/collections/rings/bands/emerald-rhythm.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 3,
+    "bandThicknessMm": 1.9,
+    "curveDepthMm": 0,
+    "stones": [
+      {
+        "gemstone": "Emerald",
+        "cut": "Emerald",
+        "count": 3,
+        "stoneSizeMm": 2.5,
+        "placement": "front"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "Round",
+        "count": 4,
+        "stoneSizeMm": 1.6,
+        "placement": "alternating"
+      }
+    ]
+  },
+  {
+    "id": "band-blush-peak",
+    "name": "Blush Peak",
+    "type": "band",
+    "geometry": "curve",
+    "image": "../assets/images/collections/rings/bands/blush-peak.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 1.8,
+    "bandThicknessMm": 1.6,
+    "curveDepthMm": 2,
+    "stones": [
+      {
+        "gemstone": "Pink Sapphire",
+        "cut": "Pear",
+        "count": 1,
+        "stoneSizeMm": 4,
+        "placement": "crown"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "Round",
+        "count": 6,
+        "stoneSizeMm": 1.3,
+        "placement": "sides"
+      }
+    ]
+  },
+  {
+    "id": "band-ruby-channel",
+    "name": "Ruby Channel",
+    "type": "band",
+    "geometry": "channel",
+    "image": "../assets/images/collections/rings/bands/ruby-channel.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 3,
+    "bandThicknessMm": 1.8,
+    "curveDepthMm": 0,
+    "stones": [
+      {
+        "gemstone": "Ruby",
+        "cut": "Princess",
+        "count": 9,
+        "stoneSizeMm": 2,
+        "placement": "front"
+      }
+    ]
+  },
+  {
+    "id": "band-jade-trio",
+    "name": "Jade Trio",
+    "type": "band",
+    "geometry": "classic",
+    "image": "../assets/images/collections/rings/bands/jade-trio.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 1.8,
+    "bandThicknessMm": 1.7,
+    "curveDepthMm": 0,
+    "stones": [
+      {
+        "gemstone": "Jade",
+        "cut": "Cabochon",
+        "count": 3,
+        "stoneSizeMm": 3,
+        "placement": "front"
+      }
+    ]
+  },
+  {
+    "id": "band-sapphire-ombre",
+    "name": "Sapphire Ombré",
+    "type": "band",
+    "geometry": "chevron",
+    "image": "../assets/images/collections/rings/bands/sapphire-ombre.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 2.2,
+    "bandThicknessMm": 1.8,
+    "curveDepthMm": 3,
+    "stones": [
+      {
+        "gemstone": "Blue Sapphire",
+        "cut": "Round",
+        "count": 13,
+        "stoneSizeMm": 1.6,
+        "placement": "gradient"
+      }
+    ]
+  },
+  {
+    "id": "band-starlight",
+    "name": "Starlight",
+    "type": "band",
+    "geometry": "engraved",
+    "image": "../assets/images/collections/rings/bands/starlight.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 4,
+    "bandThicknessMm": 1.8,
+    "curveDepthMm": 0,
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "Round",
+        "count": 7,
+        "stoneSizeMm": 1.2,
+        "placement": "flush"
+      }
+    ]
+  },
+  {
+    "id": "band-laurel-wreath",
+    "name": "Laurel Wreath",
+    "type": "band",
+    "geometry": "laurel",
+    "image": "../assets/images/collections/rings/bands/laurel-wreath.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 3,
+    "bandThicknessMm": 1.6,
+    "curveDepthMm": 0,
+    "stones": []
+  },
+  {
+    "id": "band-crossing-light",
+    "name": "Crossing Light",
+    "type": "band",
+    "geometry": "crossover",
+    "image": "../assets/images/collections/rings/bands/crossing-light.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 3.5,
+    "bandThicknessMm": 1.7,
+    "curveDepthMm": 0,
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "Round",
+        "count": 13,
+        "stoneSizeMm": 1.2,
+        "placement": "front"
+      }
+    ]
+  },
+  {
+    "id": "band-pearl-wave",
+    "name": "Pearl Wave",
+    "type": "band",
+    "geometry": "wave",
+    "image": "../assets/images/collections/rings/bands/pearl-wave.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 1.8,
+    "bandThicknessMm": 1.6,
+    "curveDepthMm": 1.5,
+    "stones": [
+      {
+        "gemstone": "Pearl",
+        "cut": "Round",
+        "count": 3,
+        "stoneSizeMm": 2.5,
+        "placement": "front"
+      }
+    ]
+  },
+  {
+    "id": "band-honeycomb",
+    "name": "Honeycomb",
+    "type": "band",
+    "geometry": "honeycomb",
+    "image": "../assets/images/collections/rings/bands/honeycomb.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 4,
+    "bandThicknessMm": 1.6,
+    "curveDepthMm": 0,
+    "stones": []
+  },
+  {
+    "id": "band-vintage-mosaic",
+    "name": "Vintage Mosaic",
+    "type": "band",
+    "geometry": "alternating",
+    "image": "../assets/images/collections/rings/bands/vintage-mosaic.webp",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "bandWidthMm": 2.5,
+    "bandThicknessMm": 1.7,
+    "curveDepthMm": 0,
+    "stones": [
+      {
+        "gemstone": "Diamond",
+        "cut": "Marquise",
+        "count": 5,
+        "stoneSizeMm": 2.5,
+        "placement": "front"
+      },
+      {
+        "gemstone": "Diamond",
+        "cut": "Round",
+        "count": 4,
+        "stoneSizeMm": 1.5,
+        "placement": "alternating"
+      }
+    ]
+  }
+]

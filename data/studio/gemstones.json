@@ -1,0 +1,146 @@
+[
+    {
+        "id": "diamond",
+        "name": "Diamond",
+        "color": "#F4F7FF",
+        "family": "Diamond"
+    },
+    {
+        "id": "pink-diamond",
+        "name": "Pink Diamond",
+        "color": "#F5B4CA",
+        "family": "Diamond"
+    },
+    {
+        "id": "yellow-diamond",
+        "name": "Yellow Diamond",
+        "color": "#FFD844",
+        "family": "Diamond"
+    },
+    {
+        "id": "black-diamond",
+        "name": "Black Diamond",
+        "color": "#242633",
+        "family": "Diamond"
+    },
+    {
+        "id": "champagne-diamond",
+        "name": "Champagne Diamond",
+        "color": "#D7AE7D",
+        "family": "Diamond"
+    },
+    {
+        "id": "emerald",
+        "name": "Emerald",
+        "color": "#00864B",
+        "family": "Beryl"
+    },
+    {
+        "id": "ruby",
+        "name": "Ruby",
+        "color": "#C50936",
+        "family": "Corundum"
+    },
+    {
+        "id": "blue-sapphire",
+        "name": "Blue Sapphire",
+        "color": "#153BA8",
+        "family": "Corundum"
+    },
+    {
+        "id": "pink-sapphire",
+        "name": "Pink Sapphire",
+        "color": "#ED3983",
+        "family": "Corundum"
+    },
+    {
+        "id": "yellow-sapphire",
+        "name": "Yellow Sapphire",
+        "color": "#F7BD24",
+        "family": "Corundum"
+    },
+    {
+        "id": "white-sapphire",
+        "name": "White Sapphire",
+        "color": "#E8EEFA",
+        "family": "Corundum"
+    },
+    {
+        "id": "padparadscha",
+        "name": "Padparadscha Sapphire",
+        "color": "#F48B70",
+        "family": "Corundum"
+    },
+    {
+        "id": "aquamarine",
+        "name": "Aquamarine",
+        "color": "#72D5E8",
+        "family": "Beryl"
+    },
+    {
+        "id": "morganite",
+        "name": "Morganite",
+        "color": "#F2B8A8",
+        "family": "Beryl"
+    },
+    {
+        "id": "amethyst",
+        "name": "Amethyst",
+        "color": "#8543BE",
+        "family": "Quartz"
+    },
+    {
+        "id": "citrine",
+        "name": "Citrine",
+        "color": "#E99A28",
+        "family": "Quartz"
+    },
+    {
+        "id": "rose-quartz",
+        "name": "Rose Quartz",
+        "color": "#F5C5D0",
+        "family": "Quartz"
+    },
+    {
+        "id": "jade",
+        "name": "Jade",
+        "color": "#37A568",
+        "family": "Jade"
+    },
+    {
+        "id": "garnet",
+        "name": "Garnet",
+        "color": "#86152D",
+        "family": "Garnet"
+    },
+    {
+        "id": "tanzanite",
+        "name": "Tanzanite",
+        "color": "#5145B8",
+        "family": "Zoisite"
+    },
+    {
+        "id": "blue-topaz",
+        "name": "Blue Topaz",
+        "color": "#30B5E7",
+        "family": "Topaz"
+    },
+    {
+        "id": "peridot",
+        "name": "Peridot",
+        "color": "#A5CB38",
+        "family": "Olivine"
+    },
+    {
+        "id": "moissanite",
+        "name": "Moissanite",
+        "color": "#EAF8F6",
+        "family": "Moissanite"
+    },
+    {
+        "id": "opal",
+        "name": "Opal",
+        "color": "#D9F2E9",
+        "family": "Opal"
+    }
+]
