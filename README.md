@@ -1,140 +1,253 @@
 <div align="center">
 
-# VALÉORIN
+  <h1>💎 VALÉORIN</h1>
+  <h3><em>The Art of Precision</em></h3>
 
-### The Art of Precision
+  <p><strong>Intelligent 3D Jewellery Design Studio</strong></p>
+  <p>Where fine jewellery meets interactive 3D design and AI-powered catalogue photography.</p>
 
-**An intelligent, interactive 3D jewellery design studio**
+  <a href="https://valeorin.debnathsoumili782.workers.dev/"><img alt="Explore the live studio" src="https://img.shields.io/badge/EXPLORE_LIVE_STUDIO-083C2E?style=for-the-badge&logo=cloudflare&logoColor=EACB89"></a>
+  <a href="https://github.com/debnathsoumili782-ui/VALEORIN"><img alt="GitHub repository" src="https://img.shields.io/badge/GITHUB_REPOSITORY-191919?style=for-the-badge&logo=github&logoColor=EACB89"></a>
 
-[Live deployment](https://valeorin.debnathsoumili782.workers.dev/) · [Features](#features) · [Local setup](#local-development) · [Architecture](#architecture)
+  <br>
+
+  <img alt="Portfolio release v1.0" src="https://img.shields.io/badge/Version-1.0-C8A567?style=flat-square">
+  <img alt="Three.js" src="https://img.shields.io/badge/Three.js-3D_Rendering-083C2E?style=flat-square&logo=threedotjs&logoColor=white">
+  <img alt="FLUX.2 Klein 9B" src="https://img.shields.io/badge/AI-FLUX.2_Klein_9B-C8A567?style=flat-square">
+  <img alt="Cloudflare Workers" src="https://img.shields.io/badge/Cloudflare-Workers-083C2E?style=flat-square&logo=cloudflare&logoColor=white">
+
+  <br><br>
+
+  <img src="assets/images/explore/rings.webp" width="92%" alt="VALÉORIN jewellery collection artwork">
+
+  <br><br>
+
+  [Live Demo](https://valeorin.debnathsoumili782.workers.dev/) · [Features](#-signature-features) · [Collections](#-the-collections) · [Architecture](#-system-architecture) · [Getting Started](#-getting-started)
 
 </div>
 
+---
+
+## ✨ The Vision
+
+**VALÉORIN** is an interactive jewellery design and exploration platform built to make the experience of creating bespoke jewellery accessible through a browser.
+
+Explore a luxury-inspired catalogue, select precious metals and gemstones, arrange a custom ring stack, inspect the result in three dimensions, and transform your design into an AI-generated catalogue-style concept photograph.
+
+Inspired by the elegance of emerald silk, luminous gemstones and champagne gold, VALÉORIN brings digital craftsmanship and personal expression together in a single design experience.
+
+> **Discover. Design. Refine. Make it yours.**
+
+## 💍 Signature Features
+
+| Experience | What you can do |
+| :--- | :--- |
+| 💎 **Interactive 3D Studio** | Rotate and zoom jewellery, explore parametric ring geometry and assemble custom ring stacks. |
+| 🎨 **Personalisation** | Select metals, purity, gemstones, cuts and supported dimensions. |
+| 💍 **Bridal & Stack Rings** | Combine main rings with complementary bands, reorder the stack and explore silhouettes. |
+| 💌 **Hinged Lockets** | Customise supported hinged pendant designs. |
+| ✒️ **Engraving** | Personalise supported jewellery designs with inscriptions and font options. |
+| 🪙 **Budget Advisor** | Explore indicative estimates based on selected design specifications. |
+| 📸 **AI Catalogue Photography** | Turn a rendered 3D reference into a luxury-style photograph using FLUX.2 Klein 9B. |
+| 🗂️ **My Atelier** | Save, revisit, duplicate or delete supported designs. Choose an AI concept photo or Studio preview. |
+| 🛡️ **Protected AI Endpoint** | Server-side AI binding, Turnstile verification and shared daily generation limits. |
+
+## 👑 The Collections
+
 <p align="center">
-  <img src="assets/images/collections/rings/stacks/bridal-couture/bridal-49.webp" width="46%" alt="VALÉORIN bridal ring stack catalogue design">
-  <img src="assets/images/explore/necklaces.webp" width="46%" alt="VALÉORIN luxury necklace collection">
+  <a href="https://valeorin.debnathsoumili782.workers.dev/pages/collections.html"><img src="assets/images/collections/rings/stacks/bridal-couture/bridal-49.webp" width="47%" alt="Bridal ring stack collection"></a>
+  <a href="https://valeorin.debnathsoumili782.workers.dev/pages/necklaces.html"><img src="assets/images/explore/necklaces.webp" width="47%" alt="Necklace collection"></a>
+</p>
+<p align="center">
+  <a href="https://valeorin.debnathsoumili782.workers.dev/pages/earrings.html"><img src="assets/images/explore/earrings.webp" width="30%" alt="Earrings collection"></a>
+  <a href="https://valeorin.debnathsoumili782.workers.dev/pages/bracelets.html"><img src="assets/images/explore/bracelets.webp" width="30%" alt="Bracelets collection"></a>
+  <a href="https://valeorin.debnathsoumili782.workers.dev/pages/pendants.html"><img src="assets/images/explore/pendants.webp" width="30%" alt="Pendants collection"></a>
 </p>
 
-## Overview
+| Collection | Collection |
+| :--- | :--- |
+| 💍 [Rings & Bridal Stacks](https://valeorin.debnathsoumili782.workers.dev/pages/collections.html) | ✨ [Earrings](https://valeorin.debnathsoumili782.workers.dev/pages/earrings.html) |
+| 📿 [Necklaces](https://valeorin.debnathsoumili782.workers.dev/pages/necklaces.html) | 🪄 [Bracelets](https://valeorin.debnathsoumili782.workers.dev/pages/bracelets.html) |
+| 🟡 [Bangles](https://valeorin.debnathsoumili782.workers.dev/pages/bangles.html) | 💖 [Pendants](https://valeorin.debnathsoumili782.workers.dev/pages/pendants.html) |
+| 🌸 [Brooches](https://valeorin.debnathsoumili782.workers.dev/pages/brooches.html) | |
 
-VALÉORIN is a jewellery design and exploration portfolio project that brings together a luxury catalogue, a parametric 3D ring studio, customisation controls, indicative price estimation, and AI-enhanced catalogue photography.
+The full parametric 3D design workflow focuses on rings and supported lockets. Other collections offer browsing and category-specific selection options.
 
-Its emerald-and-champagne visual identity unifies design discovery and personal jewellery creation. Visitors can build a ring stack, inspect it in 3D, save an editable design, and request a realistic 2D concept image without installing local AI software.
+## 🛠️ From Inspiration to Creation
 
-## Features
+1. **Discover** a design from the jewellery collections or open the Studio.
+2. **Customise** your selected ring or supported locket using the available controls.
+3. **Inspect** your design from different angles and review its indicative estimate.
+4. **Save** the original design configuration in My Atelier.
+5. **Capture** a Studio preview or request a catalogue-style AI concept photograph when AI is available.
 
-### Interactive 3D design studio
+<p align="center">
+  <a href="https://valeorin.debnathsoumili782.workers.dev/pages/studio.html"><b>✦ Open the 3D Studio ✦</b></a>
+  &nbsp; · &nbsp;
+  <a href="https://valeorin.debnathsoumili782.workers.dev/pages/atelier.html"><b>✦ Visit My Atelier ✦</b></a>
+</p>
 
-- Ring and bridal stack libraries with reusable main rings and complementary bands.
-- Interactive rotation and zoom, configurable stack order, and editable designs.
-- Metal and purity selection, gemstone and cut options, and size controls.
-- Dimensions, engraving where supported, and an indicative budget estimator.
-- Hinged locket design workflow for supported pendant styles.
+## 📸 AI-Powered Catalogue Photography
 
-### Jewellery collections
+The hosted application uses **FLUX.2 Klein 9B** through Cloudflare Workers AI to refine a captured render of the user's customised 3D design.
 
-Browse seven categories: **Rings, Earrings, Necklaces, Bracelets, Bangles, Pendants and Brooches**. Category pages provide design discovery and category-specific options; the full parametric 3D editing workflow focuses on rings and supported lockets.
+- 🖼️ AI concept photographs are generated at **1152 × 768** resolution.
+- 💎 The material-aware request includes available gemstone, cut, metal and ring-level details alongside the reference image.
+- 🎨 The AI is instructed to preserve the design while improving photographic lighting, reflections and finish.
+- 🌿 The signature emerald backdrop gives the generated imagery a cohesive catalogue aesthetic.
+- 💾 The original editable configuration is retained independently of the AI photograph.
 
-### My Atelier
+> [!IMPORTANT]
+> AI photographs are illustrative, not precision CAD renders. The model can alter gemstones, metal colours, shapes or other visual details, even with material-aware instructions. Compare the result against the original 3D design. For design fidelity, choose the Studio preview.
 
-- Save designs with their editable configuration and estimated price.
-- Reopen saved ring designs in Studio; duplicate or delete them.
-- Save a browser-rendered preview or request a catalogue-style AI concept photograph.
-- Designs and images are stored in the current browser; no account or cross-device sync is required or provided.
+### ⏳ Hosted AI availability
 
-### AI catalogue photography
+The public portfolio demo allows **5 AI generation attempts in total per UTC day**, with a maximum of **4 attempts per network/IP per UTC day**, subject to remaining Cloudflare AI quota and service availability. Failed inference attempts may also consume the application limit. Studio editing and standard previews remain available without using AI quota.
 
-The hosted photo endpoint uses **FLUX.2 Klein 9B** on Cloudflare Workers AI. The actual customised 3D ring design is captured as a reference image and converted into a **1152 × 768** concept photograph.
+## 🧰 Technology Stack
 
-The AI preview is an illustration of the design, not a manufacturing specification or a guarantee of identical gemstone geometry. The original editable configuration is retained separately.
+<div align="center">
 
-The public demonstration has a shared limit of **5 AI attempts per UTC day** and **4 attempts per network/IP per UTC day**, subject to the account's remaining Cloudflare free quota. Failed AI attempts may consume the application limit. Standard editing and browser previews remain available without using AI quota.
+<img alt="HTML5" src="https://img.shields.io/badge/HTML5-083C2E?style=for-the-badge&logo=html5&logoColor=white">
+<img alt="CSS3" src="https://img.shields.io/badge/CSS3-083C2E?style=for-the-badge&logo=css&logoColor=white">
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-083C2E?style=for-the-badge&logo=javascript&logoColor=white">
+<img alt="Three.js" src="https://img.shields.io/badge/Three.js-083C2E?style=for-the-badge&logo=threedotjs&logoColor=white">
+<img alt="Python" src="https://img.shields.io/badge/Python-083C2E?style=for-the-badge&logo=python&logoColor=white">
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-083C2E?style=for-the-badge&logo=nodedotjs&logoColor=white">
+<img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-083C2E?style=for-the-badge&logo=cloudflare&logoColor=white">
+<img alt="Git" src="https://img.shields.io/badge/Git-083C2E?style=for-the-badge&logo=git&logoColor=white">
 
-## Technology stack
+</div>
 
 | Layer | Technologies |
-| --- | --- |
-| Interface | HTML, CSS, JavaScript, Lucide icons |
-| 3D rendering | Three.js, WebGL, parametric geometry |
-| Catalogue and estimates | JSON datasets, JavaScript |
-| Personal design storage | Browser storage, IndexedDB |
-| Local development | Python HTTP server and Cloudflare REST bridge |
-| Hosted API | Cloudflare Workers, Workers AI, Turnstile, SQLite-backed Durable Object |
-| Version control and tests | Git, GitHub, pytest, Node.js test runner |
+| :--- | :--- |
+| 🖥️ Frontend | HTML, CSS, JavaScript, Lucide icons |
+| 📐 3D Rendering | Three.js, WebGL and parametric geometry |
+| 🗃️ Catalogue & Estimation | JSON datasets, JavaScript |
+| 💾 Personal Storage | Browser storage, IndexedDB |
+| 🤖 AI Inference | FLUX.2 Klein 9B, Cloudflare Workers AI |
+| ☁️ Hosting & API | Cloudflare Workers, static assets, Wrangler |
+| 🔐 Request Protection | Turnstile, rate limiting, SQLite-backed Durable Object |
+| 🧪 Testing & Build | Python, pytest, Node.js test runner |
+| 🌿 Version Control | Git and GitHub |
 
-## Architecture
+## 🏗️ System Architecture
 
 ```mermaid
-flowchart LR
-    A[Explore and Collections] --> B[3D Studio]
-    B --> C[Editable design]
-    B --> D[Actual rendered reference]
-    D --> E[Secure Cloudflare Worker]
-    E --> F[Turnstile and daily quota]
-    F --> G[FLUX.2 Klein 9B]
-    G --> H[2D catalogue concept]
-    C --> I[My Atelier]
-    H --> I
+flowchart TD
+    A["Explore & Jewellery Collections"] --> B["Interactive 3D Studio"]
+    B --> C["Editable design configuration"]
+    B --> D["Rendered jewellery reference"]
+    D --> E["AI photo request + material details"]
+    E --> F["Cloudflare Worker"]
+    F --> G["Turnstile + rate limits + daily quota"]
+    G --> H["FLUX.2 Klein 9B"]
+    H --> I["Catalogue-style concept photo"]
+    C --> J["My Atelier"]
+    I --> J
+    D --> J
+    J --> K["Browser-local storage"]
+    classDef emerald fill:#083C2E,stroke:#C8A567,color:#FFFFFF;
+    classDef gold fill:#EACB89,stroke:#9C7838,color:#13241C;
+    class B,F,H,J emerald;
+    class C,I,K gold;
 ```
 
-The public frontend and photo endpoints share one origin. The Worker validates requests, verifies Turnstile, reserves a daily attempt, and invokes Workers AI through its server-side binding. No personal API token is exposed in browser JavaScript. The Worker does not persist reference images or generated photographs in its quota database.
+The frontend and hosted API share one origin. The Worker checks request data, verifies Turnstile, reserves a quota attempt and invokes Workers AI through a server-side binding. AI credentials remain outside browser JavaScript. The quota database tracks generation limits, not jewellery photographs.
 
-## Local development
+## 📁 Project Structure
 
-Prerequisites: Python 3, Git, and (for deployment and Worker tests) a supported Node.js and npm installation.
+```text
+VALEORIN/
+├── assets/                       # Catalogue imagery, fonts and visual assets
+├── css/                          # Interface, Studio and collection styling
+├── data/
+│   ├── collections/              # Jewellery catalogue datasets
+│   └── studio/                   # Design references and pricing data
+├── js/
+│   ├── studio/                   # 3D design, customisation and Atelier logic
+│   └── ui/                       # Navigation and catalogue interactions
+├── pages/                        # Explore, collections, Studio and My Atelier
+├── tests/                        # Python and Worker tests
+├── tools/
+│   ├── atelier_flux.py          # Local FLUX integration
+│   ├── atelier_server.py        # Local server
+│   └── build_public.py          # Allowlisted deployment asset builder
+├── worker/
+│   └── atelier-worker.mjs        # Hosted photo API and quota handling
+├── index.html                    # Landing page
+├── package.json
+├── wrangler.toml                 # Cloudflare Worker configuration
+└── README.md
+```
+
+## 🚀 Getting Started
+
+### 1. Clone the project
+
+Prerequisites: Git, Python 3, and a supported Node.js/npm installation for Worker testing and deployment.
 
 ```powershell
-git clone <your-repository-url>
+git clone https://github.com/debnathsoumili782-ui/VALEORIN.git
 cd VALEORIN
-python tools/atelier_server.py --port 8001 --preview-only
 ```
 
-Open **http://localhost:8001/**. The preview-only server supports browsing and local design functionality without AI credentials.
-
-For local AI photography, run without `--preview-only`:
+### 2. Run the browser preview
 
 ```powershell
-python tools/atelier_server.py --port 8001
+python -m http.server 8000
 ```
 
-The local server reads credentials from its environment or asks for them interactively. It uses the earlier locally verified FLUX.2 Klein 9B workflow; the public Worker uses FLUX.2 Klein 9B. Never expose the development server publicly.
+Open [http://localhost:8000/](http://localhost:8000/).
 
-## Testing and deployment
+The standalone frontend supports browsing, design editing and standard previews without AI credentials. For hosted AI generation, use the [live demo](https://valeorin.debnathsoumili782.workers.dev/) or configure your own Cloudflare deployment.
+
+### 3. Test the project
 
 ```powershell
-npm ci
+python -m pip install pytest
+npm.cmd ci
 python -m pytest -q
 node --test tests/cloud-worker.test.mjs
-python tools/build_public.py
-npx wrangler deploy --dry-run
-npx wrangler deploy
 ```
 
-Configure a production Managed Turnstile widget for the deployed hostname. The public site key belongs in `wrangler.toml`; store the secret separately:
+**Development validation:** 10 Python tests and 6 Worker tests passed during development. Worker tests use mocked inference and verification; they do not guarantee the visual accuracy of live AI photographs.
+
+### 4. Deploy your own Cloudflare Worker
+
+Configure your own Cloudflare account, Worker hostname and production Turnstile widget. Update the public hostname and public Turnstile site key in `wrangler.toml` for your deployment. Keep the Turnstile secret outside Git.
 
 ```powershell
-npx wrangler secret put TURNSTILE_SECRET
+npx.cmd wrangler login
+python tools/build_public.py
+npx.cmd wrangler deploy --dry-run
+npx.cmd wrangler secret put TURNSTILE_SECRET
+npx.cmd wrangler deploy
 ```
 
-Only the allowlisted, tracked frontend is packaged as deployment assets. The Python tools, Git metadata, virtual environment, archives, and secrets are excluded from the hosted website. Keep Workers on the Free plan to avoid paid usage; the shared free allowance can be exhausted before the application cap.
+The asset builder packages tracked, allowlisted frontend files rather than the entire repository. Python development tools, archives, virtual environments, and secrets are excluded from hosted assets. Review Cloudflare plan limits and usage before deploying.
 
-The Worker endpoint uses `GET /api/atelier/status` for availability and `POST /api/atelier/refine` for authenticated-challenge image requests. Local tests exercise mocked inference and verification, not the live hosted service.
+## 🔒 Privacy & Responsible Use
 
-## Limitations
-
-- AI photos are illustrative previews; they may alter gemstone types, metal colours, shapes, or other design details. Use the original editable 3D design or Studio preview for design fidelity.
-- Estimates are indicative, not a live purchase offer or certified jewellery valuation.
-- Browser-saved designs are specific to the browser and website origin.
-- The hosted AI feature is subject to the shared daily quota and service availability.
-- The project is a design and portfolio demonstration, not an e-commerce checkout or manufacturing CAD system.
+- My Atelier saves designs in the current browser. No account, cloud design storage or cross-device synchronisation is provided.
+- AI generation sends the rendered jewellery reference and relevant design details to the hosted AI service.
+- API credentials and Turnstile secrets must never be committed to GitHub or included in public JavaScript.
+- Jewellery estimates are indicative, not certified valuations or purchase offers.
+- VALÉORIN is a portfolio and design exploration project, not a commercial checkout system or manufacturing-grade CAD platform.
 
 ---
 
 <div align="center">
 
-**Designed and developed by Soumili Debnath**
+  <h3>✦ Designed & Developed by Soumili Debnath ✦</h3>
 
-VALÉORIN · The Art of Precision
+  <a href="https://github.com/debnathsoumili782-ui"><img alt="Soumili Debnath on GitHub" src="https://img.shields.io/badge/GitHub-Soumili_Debnath-083C2E?style=for-the-badge&logo=github&logoColor=white"></a>
+
+  <p>Made with curiosity, creativity and a love for fine design.</p>
+
+  <p>⭐ If you enjoyed exploring VALÉORIN, consider starring the repository.</p>
+
+  <strong>VALÉORIN</strong><br>
+  <em>The Art of Precision</em>
 
 </div>
-
