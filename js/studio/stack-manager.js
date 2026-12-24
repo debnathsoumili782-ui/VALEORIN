@@ -2,7 +2,7 @@ import {connectEstimate} from "./estimate.js?v=live1";
 import {measure,mainStone} from "./measurements.js";
 import {updateMetalMaterial} from "../materials/metal.js";
 import {bridalPart,build} from "./bridal.js?v=optics3";
-import {connectSave} from "./atelier-save.js?v=flux1";
+import {connectSave} from "./atelier-save.js?v=fidelity1";
 import {personalPanel,clearText,draw as drawInk} from "./inscription.js?v=atelier1";
 import {applyGemstone,restoreStones,getStones} from "./gemstone-controls.js?v=stones2";
 import { createDiamondMaterial } from "../materials/diamond.js";

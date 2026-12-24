@@ -5,7 +5,7 @@ const locketMode = new URLSearchParams(location.search).has('locket');
    ========================================= */
 
 import { initLibrary } from "./library.js?v=stones2";
-import { connectStack } from "./stack-manager.js?v=flux1";
+import { connectStack } from "./stack-manager.js?v=fidelity1";
 import { createDiamondGlow } from
     "../lighting/diamond-glow.js";
 

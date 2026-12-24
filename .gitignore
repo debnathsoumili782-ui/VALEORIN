@@ -40,3 +40,12 @@ node_modules/
 # Build outputs
 dist/
 build/
+node_modules/
+.wrangler/
+.dev.vars*
+.env*
+dist/
+single-rings.zip
+tools/atelier_ai.py
+tools/atelier_cycles.py
+tools/atelier_models.py

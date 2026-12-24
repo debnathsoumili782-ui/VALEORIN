@@ -1,6 +1,6 @@
 import {read,write,snapshot} from './atelier-store.js';
 import {renderAtelierImage} from './atelier-hd-render.js?v=ai1';
-import {renderAIPhoto} from './atelier-ai-photo.js?v=flux1';
+import {renderAIPhoto} from './atelier-ai-photo.js?v=fidelity1';
 import {putPreview,releaseUnusedPreview} from './atelier-render-store.js';
 export function connectSave(studio,parts,getStones,context){
  const btn=document.getElementById('saveAtelierBtn');
