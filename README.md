@@ -47,7 +47,7 @@ Inspired by the elegance of emerald silk, luminous gemstones and champagne gold,
 | 💍 **Bridal & Stack Rings** | Combine main rings with complementary bands, reorder the stack and explore silhouettes. |
 | 💌 **Hinged Lockets** | Customise supported hinged pendant designs. |
 | ✒️ **Engraving** | Personalise supported jewellery designs with inscriptions and font options. |
-| 🪙 **Budget Advisor** | Explore indicative estimates based on selected design specifications. |
+| 🪙 **Indicative Price Estimate** | Explore indicative estimates based on selected design specifications. |
 | 📸 **AI Catalogue Photography** | Turn a rendered 3D reference into a luxury-style photograph using FLUX.2 Klein 9B. |
 | 🗂️ **My Atelier** | Save, revisit, duplicate or delete supported designs. Choose an AI concept photo or Studio preview. |
 | 🛡️ **Protected AI Endpoint** | Server-side AI binding, Turnstile verification and shared daily generation limits. |
