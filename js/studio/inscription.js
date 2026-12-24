@@ -1,3 +1,4 @@
+import {sizes} from './measurements.js';
 import * as T from 'three';
 const fonts=['Great Vibes','Allura','Cinzel','Cormorant Garamond','Montserrat','Dancing Script'];
 const css=document.createElement('style');
@@ -18,7 +19,7 @@ export function clearText(part){
  const old=part?.ink;if(!old)return;
  old.removeFromParent();old.material.map.dispose();old.geometry.dispose();old.material.dispose();part.ink=null;
 }
-function draw(p){
+export function draw(p){
  clearText(p);
  if(!p.text.trim())return;
  const c=document.createElement('canvas');c.width=1536;c.height=160;
@@ -33,10 +34,10 @@ function draw(p){
  const map=new T.CanvasTexture(c);map.colorSpace=T.SRGBColorSpace;
  const g=new T.PlaneGeometry(1,1,96,1),v=g.attributes.position;
  // Map the inscription to the back inner wall, facing the centre.
- const r=p.mm/2-.026;
+ const r=p.profile.r-.034;
  for(let i=0;i<v.count;i++){
   const a=v.getX(i)*11.3/r;
-  v.setXYZ(i,r*Math.sin(a),v.getY(i)*1.17,-r*Math.cos(a));
+  v.setXYZ(i,r*Math.sin(a),p.profile.mid+v.getY(i)*Math.min(1.28,p.backWidth*.74),-r*Math.cos(a));
  }
  const ink=new T.Mesh(g,new T.MeshBasicMaterial({map,transparent:true,depthWrite:false,side:T.DoubleSide}));
  ink.rotation.z=p.mesh.rotation.z;
@@ -49,12 +50,20 @@ export function personalPanel(studio,parts){
  const close=()=>{restore?.();restore=null};
  function render(p,resize){
   close();host.replaceChildren();
-  label.textContent=p?.source?'Size & Engraving':'Dimensions';
-  if(!p?.source)return;
+  label.textContent=p?'Size & Engraving':'Dimensions';
+  if(!p)return;
   const box=document.createElement('div');box.className='personal';host.append(box);
+  const ix=p.stoneIndex==='all'?0:p.stoneIndex||0;
+  const current=p.source?p.scale:(p.gemScales?.[ix]||1);
+  const slider=(name,key,val,min,max,step)=>`<label>${name}<span class="${key}"></span><input aria-label="${name}" type="range" min="${min}" max="${max}" step="${step}" value="${val}"></label>`;
   box.innerHTML=`
-    <label>Inner diameter · <span class="mm"></span><input aria-label="Inner diameter" type="range" min="15" max="21" step=".1" value="${p.mm}"></label>
-    ${p.main?'<label>Diamond size <span class="size"></span><input aria-label="Diamond size" type="range" min=".8" max="1.2" step=".05" value="'+p.scale+'"></label>':''}
+    <label>Indian ring size<select class="india"><option value="">Custom</option>${sizes.map((d,i)=>'<option value="'+d+'">IN '+(7+i)+' · '+d.toFixed(1)+' mm</option>').join('')}</select></label>
+    ${slider('Inner diameter','mm',p.mm,15,21,.1)}
+    <span class="circ"></span>
+    ${p.adjustable?slider('Back band width','bw',p.backWidth,(p.profile.w*.86).toFixed(2),(p.profile.w*1.22).toFixed(2),.01)+slider('Back thickness','bt',p.backDepth,(p.profile.t*.86).toFixed(2),(p.profile.t*1.18).toFixed(2),.01):''}
+    ${p.main||p.currentSize?slider(p.main?'Diamond size':'Selected stone size','size',current,p.main?.8:.92,p.main?1.2:1.08,p.main?.05:.01):''}
+    <small>Approximate fit · AVR size guide</small>
+    <div class="engrave-fields" style="display:grid;gap:9px">
     <label for="inscriptionText">Inside engraving</label>
     <div class="engraving-line">
       <input id="inscriptionText" maxlength="28" placeholder="Initials, date or message" type="text">
@@ -63,15 +72,42 @@ export function personalPanel(studio,parts){
     </div>
     <label>Font<select>${fonts.map(f=>'<option>'+f+'</option>').join('')}</select></label>
     <label>Letter size<input aria-label="Letter size" type="range" min=".65" max="1.12" step=".05" value="${p.letterSize}"></label>
-    <output></output><button class="inside-view" type="button">View Inside Ring</button>`;
-  const q=s=>box.querySelector(s),mm=q('input'),scale=q('[aria-label="Diamond size"]');
+    <output></output><button class="inside-view" type="button">View Inside Ring</button></div>`;
+  const q=s=>box.querySelector(s),mm=q('.mm + input'),scale=q('.size + input');
+  const india=q('.india'),bw=q('.bw + input'),bt=q('.bt + input');
   const dims=()=>{
-   q('.mm').textContent=Number(mm.value).toFixed(1)+' mm';
-   if(scale)q('.size').textContent=p.size.map(x=>(x*scale.value/p.scale).toFixed(1)).join(' × ')+' mm';
+   const d=+mm.value;
+   india.value=sizes.includes(d)?String(d):'';
+   q('.mm').textContent=d.toFixed(1)+' mm';
+   q('.circ').textContent='Inner circumference · '+(d*Math.PI).toFixed(2)+' mm';
+   if(bw){q('.bw').textContent=(+bw.value).toFixed(2)+' mm';q('.bt').textContent=(+bt.value).toFixed(2)+' mm'}
+   if(scale){
+    const base=p.source?p.size.map(x=>x/p.scale):[p.currentSize.w,p.currentSize.h];
+    q('.size').textContent=base.map(x=>(x*scale.value).toFixed(2)).join(' × ')+' mm';
+   }
   };
-  dims();mm.oninput=dims;mm.onchange=()=>resize(+mm.value,p.scale);
-  if(scale){scale.oninput=dims;scale.onchange=()=>resize(p.mm,+scale.value)}
-  const input=q('[type=text]'),select=q('select'),letters=q('[aria-label="Letter size"]');
+  function commit(){
+   resize(+mm.value,p.main?+scale.value:p.scale,bw?+bw.value:undefined,bt?+bt.value:undefined);
+  }
+  dims();
+  india.onchange=()=>{if(india.value){mm.value=india.value;commit()}else mm.focus()};
+  for(const el of [mm,bw,bt].filter(Boolean)){el.oninput=dims;el.onchange=commit}
+  if(scale){
+   scale.oninput=()=>{
+    dims();
+    if(!p.source){
+     const prior=p.gemScales?.[ix]||1;
+     p.currentSize.stone.scale.multiplyScalar(+scale.value/prior);
+     (p.gemScales??={})[ix]=+scale.value;
+    }
+   };
+   if(p.main)scale.onchange=commit;
+  }
+  if(!p.canEngrave){
+    q('.engrave-fields').textContent='This design has no continuous inner surface for engraving.';
+    return;
+  }
+  const input=q('[type=text]'),select=q('.engrave-fields select'),letters=q('[aria-label="Letter size"]');
   input.value=p.text;select.selectedIndex=p.font;
   function paint(){
    p.text=input.value;p.font=select.selectedIndex;p.letterSize=+letters.value;

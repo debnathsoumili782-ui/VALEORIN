@@ -1,0 +1,89 @@
+body.collections-page{background:radial-gradient(ellipse at 50% 0%,#074231,transparent 650px),#00170f;color:#f9efd7;overflow:auto}
+#ear{width:94.5%;max-width:1920px;margin:0 auto;padding:14px 0 60px;font:14px/1.6 Manrope,Arial,sans-serif}
+#ear a,#ear small,.trail{color:#e6c787;text-decoration:none}
+#ear h1,#ear h2,#ear b{font:500 clamp(48px,5vw,82px)/1.12 'Cormorant Garamond',Georgia,serif}
+#ear h1{text-align:center;color:#efd9a2;margin:0 0 26px}
+#ear em{color:ivory}
+#filters{display:flex;gap:10px;padding:15px;flex-wrap:wrap;border:1px solid #ad925b88;border-radius:18px;margin-bottom:18px}
+#ear select,#ear input,#ear button{font:inherit;background:#03271e;color:#f4dca8;padding:10px 15px;border:1px solid #ad925b88;border-radius:24px;cursor:pointer;min-width:0}
+#filters>*{flex:1 1 145px}
+#ear input::placeholder{color:#efe4c7}
+#ear #save,#ear button[type=reset]{background:linear-gradient(120deg,#bd9957,#ffedb9,#c2994f);color:#241700}
+#rates,#terms{color:#a9c6bc;font-size:12px;margin:6px 0 20px}
+#pairs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+#ear #pairs button{padding:0 0 18px;overflow:hidden;border-radius:18px;text-align:left;background:#03231a}
+#ear img{width:100%;aspect-ratio:1;display:block;object-fit:cover}
+#ear b{font-size:clamp(22px,2vw,33px);color:#fff0cc;display:block;margin:14px 14px 6px}
+#ear #pairs span{display:block;margin:0 14px;color:#bbd1c9;font-size:13px}
+#ear #pairs button:hover{border-color:#fada8d;transform:translateY(-2px)}
+#detail{position:fixed;inset:0;margin:auto;width:min(840px,93vw);max-height:88dvh;background:#03271e;color:#fff0d0;border:1px solid #af8b48;border-radius:18px;padding:0;overflow:auto}
+#detail[open]{display:grid;grid-template-columns:1fr 1.1fr;align-items:center}
+#detail::backdrop{background:#00110ed9}
+#detail section{padding:30px}#detail h2{font-size:40px;margin:5px 0}
+#detail dl{display:grid;grid-template-columns:auto 1fr;gap:7px;margin:18px 0}
+#detail dd{text-align:right;margin:0}#detail dt{color:#afcabe}
+#detail strong{font-size:21px}#detail #close{position:absolute;right:10px;top:10px;font-size:22px;line-height:1}
+#detail a{margin-left:8px}
+@media(max-width:900px){#pairs{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#detail[open]{display:block}#detail img{max-height:38vh;object-fit:contain}#detail section{padding:18px}#ear{padding-top:10px}#filters>*{flex:1 1 40%}#ear select,#ear input{padding:9px;font-size:13px}}
+#budget{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:12px 0 20px}
+#budget label{font:italic 24px Georgia;color:#f6db99}
+#budget input{width:152px}
+#budget [aria-pressed=true]{background:#eac881;color:#142519}
+#ear #pairs span{line-height:1.7}
+#finder{margin:24px 0 14px;padding:14px 18px;background:#092f23;border:1px solid #997840;border-radius:16px}
+#finder>label:first-child{font:italic 24px Georgia;color:#f2d399;margin-right:14px}
+#finder select,#finder input{margin:6px;max-width:95%}
+#finder input{width:142px}
+#quote{font-size:14px;color:#f6da99}
+#filters [hidden],#finder [hidden]{display:none}
+#pairs small{display:block;margin:13px 14px 0;color:#dbc184;font-size:13px}#ear #pairs b{margin-top:5px}#filters #style{flex-basis:235px}
+.quickRose{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}#ear #showRose{background:linear-gradient(115deg,#c38c7a,#ffe1d3,#dfa891);color:#361c15;font-weight:700}#ear #pairs img,#ear #detail img{object-fit:contain}
+.earHead{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;margin:0 0 12px}
+#ear .earHead h1{font-size:clamp(42px,3.6vw,64px);margin:0}
+.earHead .quickRose{justify-content:flex-end;gap:6px}
+#ear :is(.quickRose,.earTools,#budget) :is(select,input,button){padding:7px 12px;font-size:13px;min-height:38px;margin:0}
+.earTools{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;padding:10px 14px;background:#06281f;border:1px solid #af96567a;border-radius:16px}
+#ear #finder,#ear #filters{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0;border:0;padding:0;background:none}
+#ear #filters{flex:1 1 790px}
+#ear #filters>*{flex:1 1 114px}
+#ear #filters #style{flex:1.5 1 174px}
+#ear #filters button{flex:0 1 80px}
+#ear #finder>label:first-child,#ear #budget label{font-size:20px;margin:0 4px 0 0}
+#quote:empty{display:none}
+#ear #budget{margin:10px 0;gap:7px}
+.earInfo{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 12px;margin:0 0 12px}
+#ear .earInfo p{margin:0}
+@media(max-width:1100px){
+ .earHead{grid-template-columns:auto 1fr}
+ #ear .trail{display:none}
+ #ear #finder{width:100%}
+ #ear #budget{flex-wrap:nowrap;overflow-x:auto;padding:2px 0 6px}
+ #ear #budget>*{flex:none}
+}
+@media(max-width:650px){
+ .earHead{grid-template-columns:1fr;gap:7px}
+ .earHead .quickRose{justify-content:center}
+ #ear .earHead h1{font-size:38px}
+ .earTools{padding:8px}
+ #ear #filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+ #ear #filters>*{width:100%}
+ #ear #finder>label:first-child{font-size:17px}
+ #ear #finder select{flex:1}
+ #ear #budget label{font-size:17px}
+ #ear #budget input{width:121px}
+ #ear #budget button{white-space:nowrap}
+}
+#ear .quickRose button[aria-pressed=true]{background:linear-gradient(110deg,#bc924e,#ffeab0);color:#241904}
+#ear .quickRose [data-section=rose][aria-pressed=true]{background:linear-gradient(120deg,#d19580,#ffe1d3)}
+#ear .quickRose [data-section=rose]:not([aria-pressed=true]){color:#ffd5c6;border-color:#c88974}
+@media(max-width:1500px){#ear .earHead{grid-template-columns:1fr auto}#ear .trail{display:none}}
+@media(max-width:820px){#ear .earHead{grid-template-columns:1fr}#ear .quickRose{justify-content:center}}
+
+/* Keep four columns within the source photo resolution. */
+#ear{max-width:1240px}
+#ear #pairs button{display:flex;flex-direction:column;align-items:stretch;transition:border-color .2s}
+#ear #pairs button:hover{transform:none}
+#ear #pairs img,#ear #detail img{object-fit:scale-down;background:#001710;transform:none;transition:none;width:100%;height:auto;aspect-ratio:1}
+#ear #pairs b{overflow-wrap:anywhere}
+@media(max-width:1100px) and (min-width:901px){#ear #pairs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:701px) and (max-width:900px){#ear #pairs{grid-template-columns:repeat(3,minmax(0,1fr))}}

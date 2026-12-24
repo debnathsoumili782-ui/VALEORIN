@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pendants | VALÉORIN</title>
+    <meta name="description" content="Explore 140 pendant designs.">
+    <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Manrope:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+<link rel="stylesheet" href="../css/pendants.css?v=gold140"><script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script><script type="module" src="../js/ui/pendants.js?v=collection-match1"></script><link rel="stylesheet" href="../css/collections.css">
+<link rel="stylesheet" href="../css/category-catalogue.css?v=collection-compact2">
+</head>
+<body class="collections-page category-collections">
+    <header class="site-header">
+        <a href="../index.html" class="brand-logo">
+            <span class="brand-name gold-text">VALÉORIN</span>
+            <span class="brand-tagline">The Art of Precision</span>
+        </a>
+        <nav class="navigation" aria-label="Main navigation">
+            <a href="../index.html" class="nav-link"><i data-lucide="house"></i><span>Home</span></a>
+            <a href="explore.html" class="nav-link"><i data-lucide="compass"></i><span>Explore</span></a>
+            <a href="collections.html" class="nav-link active" aria-current="page"><i data-lucide="layout-grid"></i><span>Collections</span></a>
+            <a href="studio.html" class="nav-link"><i data-lucide="gem"></i><span>Studio</span></a>
+            <a href="atelier.html" class="nav-link"><i data-lucide="bookmark"></i><span>My Atelier</span></a>
+        </nav>
+    </header>
+
+<main id="ear" class="collections-main category-catalogue" data-catalogue-category="pendants"><h1 class="collections-title">
+            <i data-lucide="sparkle" aria-hidden="true"></i>
+            <span class="gold-text">The</span> <em>Collections</em>
+            <i data-lucide="sparkle" aria-hidden="true"></i>
+        </h1>
+<form id="filters" class="catalogue-filter-form" aria-label="Filter pendants">
+<div class="collection-toolbar">
+<select id="categoryFilter" aria-label="Jewellery category"><option value="rings">Rings</option><option value="earrings">Earrings</option><option value="necklaces">Necklaces</option><option value="bracelets">Bracelets</option><option value="bangles">Bangles</option><option value="pendants" selected>Pendants</option><option value="brooches">Brooches</option></select>
+<nav class="ring-switch quickRose" aria-label="Pendant collection"><button type="button" data-section="all">All · 140</button><button type="button" data-section="locket">Hinged · 28</button><button type="button" data-section="diamond">Diamond · 88</button><button type="button" data-section="emerald">Emerald · 24</button></nav>
+<span class="category-spacer"></span>
+<select id="stone" aria-label="Stone"><option value="">All stones</option></select><select id="metal" aria-label="Metal and purity"><option value="">All metals</option></select>
+<button type="button" id="categoryExtraToggle" aria-expanded="false" aria-controls="categoryExtra"><i data-lucide="sliders-horizontal" aria-hidden="true"></i> Filters</button>
+</div>
+<div id="categoryExtra" class="category-extra" hidden><select id="style" aria-label="Style"><option value="">All styles</option></select><select id="weight" aria-label="Metal weight per pendant"><option value="">All weights</option><option value="light">Light · up to 3 g</option><option value="mid">Medium · 3–8 g</option><option value="heavy">Heavy · over 8 g</option></select><select id="sizeFilter" aria-label="Chain length"><option value="">Chain length</option><option value="40">40 cm</option><option value="45">45 cm</option></select><section id="finder"><label for="karat">Gold by budget</label>
+<select id="karat" aria-label="Gold purity"><option value="">All pendants</option><option>18K</option><option>22K</option></select>
+<label id="shop" hidden>Jeweller’s rate ₹/g <input type="number" min="1" step="0.01" id="rate" placeholder="Optional"></label>
+<p id="quote" aria-live="polite"></p></section><button type="reset">Clear filters</button></div>
+<div class="shared-budget-bar" id="budget"><label for="max">Your budget</label><input id="max" form="filters" type="text" inputmode="numeric" maxlength="14" placeholder="₹ Max budget"><button type="button" class="catalogue-find">Find designs</button>
+<button type="button" data-b="1000">₹1,000</button><button type="button" data-b="2000">₹2,000</button><button type="button" data-b="5000">₹5,000</button><button type="button" data-b="10000">₹10,000</button><button type="button" data-b="25000">₹25,000</button><button type="button" data-b="50000">₹50,000</button><button type="button" data-b="100000">₹1 lakh</button><button type="button" data-b="200000">₹2 lakh</button><button type="button" data-b="">Clear budget</button><select id="order" aria-label="Order"><option value="">Collection order</option><option value="asc">Lowest price first</option><option value="desc">Highest price first</option></select><small class="budget-unit">Choose a maximum for one pendant and its chain.</small></div>
+</form>
+<div class="earInfo"><p id="count" role="status">Preparing designs…</p>
+<p id="rates">AI concept images · Proposed specifications · Estimates per pendant, excluding tax and delivery</p>
+</div><section id="pairs"></section>
+<dialog id="detail" aria-labelledby="title"><button id="close" aria-label="Close">×</button><img alt=""><section>
+<small></small><h2 id="title"></h2><p id="shape"></p><dl></dl><strong></strong>
+<p id="terms"></p><a id="customise" hidden>Explore in Studio ↗</a><button id="save">Save to My Atelier</button> <a href="atelier.html">My Atelier →</a><p id="msg" role="status"></p></section></dialog>
+</main><script>document.addEventListener("DOMContentLoaded",()=>window.lucide?.createIcons())</script><script src="../js/ui/category-catalogue.js?v=collection-match1"></script>
+</body></html>

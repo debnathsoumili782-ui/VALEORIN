@@ -1,3 +1,5 @@
+/* VALEORIN COUTURE52 */
+import {expandedIds,makeExpandedRing} from "./rings100.js?v=optics3";
 // VALÉORIN • Main Rings extension. Millimetres, local +Z faces the viewer.
 import * as T from "three";
 import {createMetalMaterial} from "../materials/metal.js";
@@ -39,7 +41,7 @@ const rows = [
  ["Soleil Doux","Platinum","Yellow Diamond","cushion",6.6,7,"soleil","plain","Diamond"],
  ["Ciel Rosé","Platinum","Pink Diamond","pear",4.35,6.45,"cielrose","bypass","Blue Diamond"]
 ];
-export const atelierIds=rows.map(row=>"atelier-"+row[6]);
+export const atelierIds=rows.map(row=>"atelier-"+row[6]).concat(expandedIds);
 const optics={ "Blue Diamond":0x9fd8f3,
  "Diamond":0xffffff,"Pink Diamond":0xffbad3,"Yellow Diamond":0xffd660,
  "Black Diamond":0x313042,"Blue Sapphire":0x264abc,"Pink Sapphire":0xf04594,
@@ -78,6 +80,7 @@ function jewel(shape,w,h){
  return g;
 }
 export function makeAtelierRing(id,diameter=17.3){
+ if(expandedIds.includes(id)) return makeExpandedRing(id,diameter);
  const row=rows[atelierIds.indexOf(id)];
  if(!row)return null;
  const [name,metal,main,cut,w,h,style,band,accent]=row;

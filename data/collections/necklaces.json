@@ -1,0 +1,1604 @@
+[
+  {
+    "id": "mini-01",
+    "name": "Jui Mala",
+    "style": "Lightweight Gold",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 3.9,
+    "length": 40,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/mini-01.webp"
+  },
+  {
+    "id": "mini-02",
+    "name": "Shankh Lata",
+    "style": "Lightweight Gold",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 4.6,
+    "length": 40,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/mini-02.webp"
+  },
+  {
+    "id": "mini-03",
+    "name": "Pallab",
+    "style": "Lightweight Gold",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 4.2,
+    "length": 40,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/mini-03.webp"
+  },
+  {
+    "id": "mini-04",
+    "name": "Trikona",
+    "style": "Lightweight Gold",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 4.8,
+    "length": 40,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/mini-04.webp"
+  },
+  {
+    "id": "mini-05",
+    "name": "Dola",
+    "style": "Lightweight Gold",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 3.4,
+    "length": 35,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/mini-05.webp"
+  },
+  {
+    "id": "mini-06",
+    "name": "Bakul",
+    "style": "Lightweight Gold",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 3.8,
+    "length": 35,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/mini-06.webp"
+  },
+  {
+    "id": "mini-07",
+    "name": "Kalika",
+    "style": "Lightweight Gold",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 4.1,
+    "length": 35,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/mini-07.webp"
+  },
+  {
+    "id": "mini-08",
+    "name": "Dhan Siri",
+    "style": "Lightweight Gold",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 3.6,
+    "length": 35,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/mini-08.webp"
+  },
+  {
+    "id": "mini-09",
+    "name": "Rose Petal",
+    "style": "Lightweight Gold",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "grams": 4.4,
+    "length": 40,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/mini-09.webp"
+  },
+  {
+    "id": "mini-10",
+    "name": "Projapoti",
+    "style": "Lightweight Gold",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "grams": 4.3,
+    "length": 40,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/mini-10.webp"
+  },
+  {
+    "id": "mini-11",
+    "name": "Rose Jali",
+    "style": "Lightweight Gold",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "grams": 4.6,
+    "length": 40,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/mini-11.webp"
+  },
+  {
+    "id": "mini-12",
+    "name": "Bonolata",
+    "style": "Lightweight Gold",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "grams": 4.9,
+    "length": 40,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/mini-12.webp"
+  },
+  {
+    "id": "mini-13",
+    "name": "Kalka",
+    "style": "Lightweight Gold",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 4.5,
+    "length": 40,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/mini-13.webp"
+  },
+  {
+    "id": "mini-14",
+    "name": "Padma Rekha",
+    "style": "Lightweight Gold",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 4.7,
+    "length": 40,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/mini-14.webp"
+  },
+  {
+    "id": "mini-15",
+    "name": "Surya Kiran",
+    "style": "Lightweight Gold",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 4.4,
+    "length": 40,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/mini-15.webp"
+  },
+  {
+    "id": "mini-16",
+    "name": "Madhabilata",
+    "style": "Lightweight Gold",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 5,
+    "length": 40,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/mini-16.webp"
+  },
+  {
+    "id": "mini-17",
+    "name": "Alo Chhaya",
+    "style": "Lightweight Gold",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 4.3,
+    "length": 40,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/mini-17.webp"
+  },
+  {
+    "id": "mini-18",
+    "name": "Taranga",
+    "style": "Lightweight Gold",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 4.1,
+    "length": 40,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/mini-18.webp"
+  },
+  {
+    "id": "mini-19",
+    "name": "Mayur Pankh",
+    "style": "Lightweight Gold",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 4.8,
+    "length": 40,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/mini-19.webp"
+  },
+  {
+    "id": "mini-20",
+    "name": "Chandmala",
+    "style": "Lightweight Gold",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 4.5,
+    "length": 40,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/mini-20.webp"
+  },
+  {
+    "id": "haar-01",
+    "name": "Mayuri",
+    "style": "Sita Haar",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 32,
+    "length": 62,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-01.webp"
+  },
+  {
+    "id": "haar-13",
+    "name": "Aparajita",
+    "style": "Paati Haar",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 23,
+    "length": 41,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-13.webp"
+  },
+  {
+    "id": "haar-09",
+    "name": "Bela",
+    "style": "Chik",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 9,
+    "length": 34,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-09.webp"
+  },
+  {
+    "id": "haar-05",
+    "name": "Malati",
+    "style": "Layered Gold Haar",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 30,
+    "length": 55,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-05.webp"
+  },
+  {
+    "id": "haar-17",
+    "name": "Chandrika",
+    "style": "Short Gold Haar",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 16,
+    "length": 43,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-17.webp"
+  },
+  {
+    "id": "haar-21",
+    "name": "Mrinalini",
+    "style": "Sita Haar",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 65,
+    "length": 69,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-21.webp"
+  },
+  {
+    "id": "haar-02",
+    "name": "Padmalata",
+    "style": "Sita Haar",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 42,
+    "length": 63,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-02.webp"
+  },
+  {
+    "id": "haar-14",
+    "name": "Ishani",
+    "style": "Paati Haar",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 28,
+    "length": 42,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-14.webp"
+  },
+  {
+    "id": "haar-10",
+    "name": "Nandita",
+    "style": "Chik",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 18,
+    "length": 35,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-10.webp"
+  },
+  {
+    "id": "haar-06",
+    "name": "Shreya",
+    "style": "Layered Gold Haar",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 49,
+    "length": 56,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-06.webp"
+  },
+  {
+    "id": "haar-18",
+    "name": "Padmini",
+    "style": "Short Gold Haar",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 18,
+    "length": 44,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-18.webp"
+  },
+  {
+    "id": "haar-22",
+    "name": "Golap",
+    "style": "Sita Haar",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 51,
+    "length": 70,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-22.webp"
+  },
+  {
+    "id": "haar-03",
+    "name": "Madhuri",
+    "style": "Sita Haar",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 39,
+    "length": 64,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-03.webp"
+  },
+  {
+    "id": "haar-15",
+    "name": "Kamalini",
+    "style": "Paati Haar",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 22,
+    "length": 43,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-15.webp"
+  },
+  {
+    "id": "haar-11",
+    "name": "Charu",
+    "style": "Chik",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 14,
+    "length": 36,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-11.webp"
+  },
+  {
+    "id": "haar-07",
+    "name": "Keya",
+    "style": "Layered Gold Haar",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 36,
+    "length": 57,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-07.webp"
+  },
+  {
+    "id": "haar-19",
+    "name": "Pallabi",
+    "style": "Short Gold Haar",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 15,
+    "length": 45,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-19.webp"
+  },
+  {
+    "id": "haar-23",
+    "name": "Surya",
+    "style": "Sita Haar",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 62,
+    "length": 71,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-23.webp"
+  },
+  {
+    "id": "haar-04",
+    "name": "Tarika",
+    "style": "Sita Haar",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 45,
+    "length": 65,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-04.webp"
+  },
+  {
+    "id": "haar-16",
+    "name": "Jui",
+    "style": "Paati Haar",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 19,
+    "length": 44,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-16.webp"
+  },
+  {
+    "id": "haar-12",
+    "name": "Urmi",
+    "style": "Chik",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 12,
+    "length": 37,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-12.webp"
+  },
+  {
+    "id": "haar-08",
+    "name": "Manjari",
+    "style": "Layered Gold Haar",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 40,
+    "length": 58,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-08.webp"
+  },
+  {
+    "id": "haar-20",
+    "name": "Titli",
+    "style": "Short Gold Haar",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 14,
+    "length": 46,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-20.webp"
+  },
+  {
+    "id": "haar-24",
+    "name": "Anindita",
+    "style": "Sita Haar",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 70,
+    "length": 72,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/gold-24.webp"
+  },
+  {
+    "id": "neck-001",
+    "name": "Diamond Rivière",
+    "style": "Western Luxury Diamond",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 23,
+    "length": 41,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 287500,
+    "image": "../assets/images/collections/necklaces/western-01.webp"
+  },
+  {
+    "id": "neck-003",
+    "name": "Rose Vine",
+    "style": "Rose Gold",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "grams": 8,
+    "length": 43,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 36000,
+    "image": "../assets/images/collections/necklaces/western-03.webp"
+  },
+  {
+    "id": "neck-004",
+    "name": "Deco Skyline",
+    "style": "Western Luxury Diamond",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 44,
+    "length": 44,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 550000,
+    "image": "../assets/images/collections/necklaces/western-04.webp"
+  },
+  {
+    "id": "neck-005",
+    "name": "Seraphina",
+    "style": "Western Luxury Diamond",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 22,
+    "length": 45,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 275000,
+    "image": "../assets/images/collections/necklaces/western-05.webp"
+  },
+  {
+    "id": "neck-006",
+    "name": "Rosé Bloom",
+    "style": "Coloured Diamond & Gemstone",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "grams": 35,
+    "length": 40,
+    "stones": [
+      "Pink Diamond",
+      "Diamond"
+    ],
+    "stoneAllowance": 518000,
+    "image": "../assets/images/collections/necklaces/western-06.webp"
+  },
+  {
+    "id": "neck-007",
+    "name": "Soleil",
+    "style": "Coloured Diamond & Gemstone",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 46,
+    "length": 41,
+    "stones": [
+      "Yellow Diamond",
+      "Diamond"
+    ],
+    "stoneAllowance": 680800,
+    "image": "../assets/images/collections/necklaces/western-07.webp"
+  },
+  {
+    "id": "neck-008",
+    "name": "Ocean Royale",
+    "style": "Coloured Diamond & Gemstone",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 31,
+    "length": 42,
+    "stones": [
+      "Blue Diamond",
+      "Diamond"
+    ],
+    "stoneAllowance": 458800,
+    "image": "../assets/images/collections/necklaces/western-08.webp"
+  },
+  {
+    "id": "neck-009",
+    "name": "Lavender Orchid",
+    "style": "Coloured Diamond & Gemstone",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 42,
+    "length": 43,
+    "stones": [
+      "Lavender Diamond",
+      "Diamond"
+    ],
+    "stoneAllowance": 621600,
+    "image": "../assets/images/collections/necklaces/western-09.webp"
+  },
+  {
+    "id": "neck-010",
+    "name": "Golden Éclipse",
+    "style": "Western Luxury Diamond",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 28,
+    "length": 44,
+    "stones": [
+      "Champagne Diamond",
+      "Diamond"
+    ],
+    "stoneAllowance": 350000,
+    "image": "../assets/images/collections/necklaces/western-10.webp"
+  },
+  {
+    "id": "neck-011",
+    "name": "Midnight Gatsby",
+    "style": "Layered",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 35,
+    "length": 51,
+    "stones": [
+      "Black Diamond",
+      "Diamond"
+    ],
+    "stoneAllowance": 227500,
+    "image": "../assets/images/collections/necklaces/western-11.webp"
+  },
+  {
+    "id": "neck-012",
+    "name": "Emerald Duchess",
+    "style": "Coloured Diamond & Gemstone",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 23,
+    "length": 40,
+    "stones": [
+      "Emerald",
+      "Diamond"
+    ],
+    "stoneAllowance": 340400,
+    "image": "../assets/images/collections/necklaces/western-12.webp"
+  },
+  {
+    "id": "neck-013",
+    "name": "Chantilly",
+    "style": "Western Luxury Diamond",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 20,
+    "length": 41,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 250000,
+    "image": "../assets/images/collections/necklaces/western-13.webp"
+  },
+  {
+    "id": "neck-014",
+    "name": "Comet Trail",
+    "style": "Western Luxury Diamond",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 27,
+    "length": 42,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 337500,
+    "image": "../assets/images/collections/necklaces/western-14.webp"
+  },
+  {
+    "id": "neck-017",
+    "name": "Silken Bow",
+    "style": "Western Luxury Diamond",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 19,
+    "length": 45,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 237500,
+    "image": "../assets/images/collections/necklaces/western-17.webp"
+  },
+  {
+    "id": "neck-018",
+    "name": "Star Atlas",
+    "style": "Western Luxury Diamond",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 26,
+    "length": 40,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 325000,
+    "image": "../assets/images/collections/necklaces/western-18.webp"
+  },
+  {
+    "id": "neck-021",
+    "name": "Snowfall",
+    "style": "Western Luxury Diamond",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 18,
+    "length": 43,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 225000,
+    "image": "../assets/images/collections/necklaces/western-21.webp"
+  },
+  {
+    "id": "neck-023",
+    "name": "Cascade",
+    "style": "Western Luxury Diamond",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 32,
+    "length": 45,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 400000,
+    "image": "../assets/images/collections/necklaces/western-23.webp"
+  },
+  {
+    "id": "neck-025",
+    "name": "Papillon",
+    "style": "Western Luxury Diamond",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 17,
+    "length": 41,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 212500,
+    "image": "../assets/images/collections/necklaces/western-25.webp"
+  },
+  {
+    "id": "neck-027",
+    "name": "Lily Court",
+    "style": "Western Luxury Diamond",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 31,
+    "length": 43,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 387500,
+    "image": "../assets/images/collections/necklaces/western-27.webp"
+  },
+  {
+    "id": "neck-029",
+    "name": "Capri",
+    "style": "Western Luxury Diamond",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 16,
+    "length": 45,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 200000,
+    "image": "../assets/images/collections/necklaces/western-29.webp"
+  },
+  {
+    "id": "neck-032",
+    "name": "Olive Grove",
+    "style": "Western Luxury Diamond",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 37,
+    "length": 42,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 462500,
+    "image": "../assets/images/collections/necklaces/western-32.webp"
+  },
+  {
+    "id": "neck-033",
+    "name": "Ice Crown",
+    "style": "Western Luxury Diamond",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 44,
+    "length": 43,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 550000,
+    "image": "../assets/images/collections/necklaces/western-33.webp"
+  },
+  {
+    "id": "neck-035",
+    "name": "Plume",
+    "style": "Western Luxury Diamond",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 29,
+    "length": 45,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 362500,
+    "image": "../assets/images/collections/necklaces/western-35.webp"
+  },
+  {
+    "id": "neck-037",
+    "name": "Rouge Palais",
+    "style": "Coloured Diamond & Gemstone",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 38,
+    "length": 41,
+    "stones": [
+      "Ruby",
+      "Diamond"
+    ],
+    "stoneAllowance": 562400,
+    "image": "../assets/images/collections/necklaces/western-37.webp"
+  },
+  {
+    "id": "neck-038",
+    "name": "Sapphire Court",
+    "style": "Coloured Diamond & Gemstone",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 23,
+    "length": 42,
+    "stones": [
+      "Blue Sapphire",
+      "Diamond"
+    ],
+    "stoneAllowance": 340400,
+    "image": "../assets/images/collections/necklaces/western-38.webp"
+  },
+  {
+    "id": "neck-039",
+    "name": "Aqua Fleur",
+    "style": "Coloured Diamond & Gemstone",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 34,
+    "length": 43,
+    "stones": [
+      "Aquamarine",
+      "Diamond"
+    ],
+    "stoneAllowance": 503200,
+    "image": "../assets/images/collections/necklaces/western-39.webp"
+  },
+  {
+    "id": "neck-040",
+    "name": "Violet Mist",
+    "style": "Coloured Diamond & Gemstone",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 45,
+    "length": 44,
+    "stones": [
+      "Amethyst",
+      "Diamond"
+    ],
+    "stoneAllowance": 666000,
+    "image": "../assets/images/collections/necklaces/western-40.webp"
+  },
+  {
+    "id": "neck-041",
+    "name": "Jardin Vert",
+    "style": "Coloured Diamond & Gemstone",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 30,
+    "length": 45,
+    "stones": [
+      "Emerald",
+      "Diamond"
+    ],
+    "stoneAllowance": 444000,
+    "image": "../assets/images/collections/necklaces/western-41.webp"
+  },
+  {
+    "id": "neck-042",
+    "name": "Marigold",
+    "style": "Coloured Diamond & Gemstone",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 41,
+    "length": 40,
+    "stones": [
+      "Citrine",
+      "Diamond"
+    ],
+    "stoneAllowance": 606800,
+    "image": "../assets/images/collections/necklaces/western-42.webp"
+  },
+  {
+    "id": "neck-043",
+    "name": "Pink Dawn",
+    "style": "Coloured Diamond & Gemstone",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 26,
+    "length": 41,
+    "stones": [
+      "Pink Sapphire",
+      "Diamond"
+    ],
+    "stoneAllowance": 384800,
+    "image": "../assets/images/collections/necklaces/western-43.webp"
+  },
+  {
+    "id": "neck-044",
+    "name": "Lagoon",
+    "style": "Coloured Diamond & Gemstone",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 37,
+    "length": 42,
+    "stones": [
+      "Blue Topaz",
+      "Diamond"
+    ],
+    "stoneAllowance": 547600,
+    "image": "../assets/images/collections/necklaces/western-44.webp"
+  },
+  {
+    "id": "neck-045",
+    "name": "Noir Check",
+    "style": "Coloured Diamond & Gemstone",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 22,
+    "length": 43,
+    "stones": [
+      "Black Diamond",
+      "Diamond"
+    ],
+    "stoneAllowance": 325600,
+    "image": "../assets/images/collections/necklaces/western-45.webp"
+  },
+  {
+    "id": "neck-046",
+    "name": "Blue Plume",
+    "style": "Coloured Diamond & Gemstone",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 33,
+    "length": 44,
+    "stones": [
+      "Blue Sapphire",
+      "Diamond"
+    ],
+    "stoneAllowance": 488400,
+    "image": "../assets/images/collections/necklaces/western-46.webp"
+  },
+  {
+    "id": "neck-047",
+    "name": "Amour",
+    "style": "Coloured Diamond & Gemstone",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 44,
+    "length": 45,
+    "stones": [
+      "Pink Diamond",
+      "Diamond"
+    ],
+    "stoneAllowance": 651200,
+    "image": "../assets/images/collections/necklaces/western-47.webp"
+  },
+  {
+    "id": "neck-048",
+    "name": "Mint Clover",
+    "style": "Coloured Diamond & Gemstone",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 29,
+    "length": 40,
+    "stones": [
+      "Green Diamond",
+      "Diamond"
+    ],
+    "stoneAllowance": 429200,
+    "image": "../assets/images/collections/necklaces/western-48.webp"
+  },
+  {
+    "id": "neck-049",
+    "name": "Ruby Garden",
+    "style": "Coloured Diamond & Gemstone",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 40,
+    "length": 41,
+    "stones": [
+      "Ruby",
+      "Diamond"
+    ],
+    "stoneAllowance": 592000,
+    "image": "../assets/images/collections/necklaces/western-49.webp"
+  },
+  {
+    "id": "neck-050",
+    "name": "Tanzanite Prism",
+    "style": "Coloured Diamond & Gemstone",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 25,
+    "length": 42,
+    "stones": [
+      "Tanzanite",
+      "Diamond"
+    ],
+    "stoneAllowance": 370000,
+    "image": "../assets/images/collections/necklaces/western-50.webp"
+  },
+  {
+    "id": "neck-051",
+    "name": "Spring Vine",
+    "style": "Coloured Diamond & Gemstone",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 36,
+    "length": 43,
+    "stones": [
+      "Peridot",
+      "Diamond"
+    ],
+    "stoneAllowance": 532800,
+    "image": "../assets/images/collections/necklaces/western-51.webp"
+  },
+  {
+    "id": "neck-052",
+    "name": "Blush Ribbon",
+    "style": "Rose Gold",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "grams": 6,
+    "length": 44,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 27000,
+    "image": "../assets/images/collections/necklaces/western-52.webp"
+  },
+  {
+    "id": "neck-053",
+    "name": "Origami",
+    "style": "Rose Gold",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "grams": 11,
+    "length": 45,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 49500,
+    "image": "../assets/images/collections/necklaces/western-53.webp"
+  },
+  {
+    "id": "neck-054",
+    "name": "Sakura",
+    "style": "Rose Gold",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "grams": 16,
+    "length": 40,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 72000,
+    "image": "../assets/images/collections/necklaces/western-54.webp"
+  },
+  {
+    "id": "neck-055",
+    "name": "Silk Mesh",
+    "style": "Rose Gold",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "grams": 8,
+    "length": 41,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 36000,
+    "image": "../assets/images/collections/necklaces/western-55.webp"
+  },
+  {
+    "id": "neck-056",
+    "name": "Rose Arc",
+    "style": "Rose Gold",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "grams": 13,
+    "length": 42,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 58500,
+    "image": "../assets/images/collections/necklaces/western-56.webp"
+  },
+  {
+    "id": "neck-057",
+    "name": "Copper Moon",
+    "style": "Rose Gold",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "grams": 18,
+    "length": 43,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/western-57.webp"
+  },
+  {
+    "id": "neck-058",
+    "name": "Crescent",
+    "style": "Rose Gold",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "grams": 10,
+    "length": 44,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 45000,
+    "image": "../assets/images/collections/necklaces/western-58.webp"
+  },
+  {
+    "id": "neck-059",
+    "name": "Infinity",
+    "style": "Rose Gold",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "grams": 15,
+    "length": 45,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/western-59.webp"
+  },
+  {
+    "id": "neck-060",
+    "name": "Laurel",
+    "style": "Rose Gold",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "grams": 7,
+    "length": 40,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 31500,
+    "image": "../assets/images/collections/necklaces/western-60.webp"
+  },
+  {
+    "id": "neck-061",
+    "name": "Evening Star",
+    "style": "Rose Gold",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "grams": 12,
+    "length": 41,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 54000,
+    "image": "../assets/images/collections/necklaces/western-61.webp"
+  },
+  {
+    "id": "neck-062",
+    "name": "Ballet",
+    "style": "Rose Gold",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "grams": 17,
+    "length": 42,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 76500,
+    "image": "../assets/images/collections/necklaces/western-62.webp"
+  },
+  {
+    "id": "neck-074",
+    "name": "Crystal Grid",
+    "style": "Diamond Choker",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 27,
+    "length": 38,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 251100,
+    "image": "../assets/images/collections/necklaces/western-74.webp"
+  },
+  {
+    "id": "neck-075",
+    "name": "Scallop",
+    "style": "Diamond Choker",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 32,
+    "length": 36,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 297600,
+    "image": "../assets/images/collections/necklaces/western-75.webp"
+  },
+  {
+    "id": "neck-076",
+    "name": "First Frost",
+    "style": "Diamond Choker",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 17,
+    "length": 37,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 158100,
+    "image": "../assets/images/collections/necklaces/western-76.webp"
+  },
+  {
+    "id": "neck-077",
+    "name": "Cross Stitch",
+    "style": "Diamond Choker",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 22,
+    "length": 38,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 204600,
+    "image": "../assets/images/collections/necklaces/western-77.webp"
+  },
+  {
+    "id": "neck-078",
+    "name": "Garden Lace",
+    "style": "Diamond Choker",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 27,
+    "length": 36,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 251100,
+    "image": "../assets/images/collections/necklaces/western-78.webp"
+  },
+  {
+    "id": "neck-079",
+    "name": "Twin Lights",
+    "style": "Diamond Choker",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 32,
+    "length": 37,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 297600,
+    "image": "../assets/images/collections/necklaces/western-79.webp"
+  },
+  {
+    "id": "neck-080",
+    "name": "Empire",
+    "style": "Diamond Choker",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 17,
+    "length": 38,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 158100,
+    "image": "../assets/images/collections/necklaces/western-80.webp"
+  },
+  {
+    "id": "neck-081",
+    "name": "Sunburst",
+    "style": "Diamond Choker",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 22,
+    "length": 36,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 204600,
+    "image": "../assets/images/collections/necklaces/western-81.webp"
+  },
+  {
+    "id": "neck-082",
+    "name": "Trinity",
+    "style": "Layered",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 28,
+    "length": 52,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/western-82.webp"
+  },
+  {
+    "id": "neck-083",
+    "name": "Rosette",
+    "style": "Layered",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "grams": 35,
+    "length": 53,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 227500,
+    "image": "../assets/images/collections/necklaces/western-83.webp"
+  },
+  {
+    "id": "neck-084",
+    "name": "Gala",
+    "style": "Layered",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 14,
+    "length": 54,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 91000,
+    "image": "../assets/images/collections/necklaces/western-84.webp"
+  },
+  {
+    "id": "neck-085",
+    "name": "Riviera Rope",
+    "style": "Layered",
+    "metal": "Yellow Gold",
+    "purity": "18K",
+    "grams": 21,
+    "length": 50,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/western-85.webp"
+  },
+  {
+    "id": "neck-086",
+    "name": "Night Sky",
+    "style": "Layered",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 28,
+    "length": 51,
+    "stones": [
+      "Diamond"
+    ],
+    "stoneAllowance": 182000,
+    "image": "../assets/images/collections/necklaces/western-86.webp"
+  },
+  {
+    "id": "neck-087",
+    "name": "Rose Dew",
+    "style": "Layered",
+    "metal": "Rose Gold",
+    "purity": "18K",
+    "grams": 35,
+    "length": 52,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/western-87.webp"
+  },
+  {
+    "id": "neck-088",
+    "name": "Pearl Sonata",
+    "style": "Layered",
+    "metal": "White Gold",
+    "purity": "18K",
+    "grams": 14,
+    "length": 53,
+    "stones": [
+      "Pearl",
+      "Diamond"
+    ],
+    "stoneAllowance": 91000,
+    "image": "../assets/images/collections/necklaces/western-88.webp"
+  },
+  {
+    "id": "neck-089",
+    "name": "Gulnaar",
+    "style": "Indian Bridal",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 72,
+    "length": 45,
+    "stones": [
+      "Ruby",
+      "Diamond"
+    ],
+    "stoneAllowance": 266400,
+    "image": "../assets/images/collections/necklaces/western-89.webp"
+  },
+  {
+    "id": "neck-090",
+    "name": "Zoya",
+    "style": "Indian Bridal",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 48,
+    "length": 40,
+    "stones": [
+      "Emerald",
+      "Diamond"
+    ],
+    "stoneAllowance": 177600,
+    "image": "../assets/images/collections/necklaces/western-90.webp"
+  },
+  {
+    "id": "neck-091",
+    "name": "Padma",
+    "style": "Indian Bridal",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 59,
+    "length": 41,
+    "stones": [
+      "Pearl",
+      "Diamond"
+    ],
+    "stoneAllowance": 218300,
+    "image": "../assets/images/collections/necklaces/western-91.webp"
+  },
+  {
+    "id": "neck-092",
+    "name": "Mayura",
+    "style": "Indian Bridal",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 70,
+    "length": 42,
+    "stones": [
+      "Ruby",
+      "Emerald",
+      "Diamond"
+    ],
+    "stoneAllowance": 259000,
+    "image": "../assets/images/collections/necklaces/western-92.webp"
+  },
+  {
+    "id": "neck-093",
+    "name": "Kamala",
+    "style": "Indian Bridal",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 46,
+    "length": 43,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/western-93.webp"
+  },
+  {
+    "id": "neck-094",
+    "name": "Meera",
+    "style": "Indian Bridal",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 57,
+    "length": 44,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/western-94.webp"
+  },
+  {
+    "id": "neck-095",
+    "name": "Anara",
+    "style": "Indian Bridal",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 68,
+    "length": 45,
+    "stones": [
+      "Ruby"
+    ],
+    "stoneAllowance": 251600,
+    "image": "../assets/images/collections/necklaces/western-95.webp"
+  },
+  {
+    "id": "neck-096",
+    "name": "Moti",
+    "style": "Indian Bridal",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 44,
+    "length": 40,
+    "stones": [
+      "Pearl"
+    ],
+    "stoneAllowance": 162800,
+    "image": "../assets/images/collections/necklaces/western-96.webp"
+  },
+  {
+    "id": "neck-097",
+    "name": "Mudra",
+    "style": "Antique Gold",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 44,
+    "length": 41,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/western-97.webp"
+  },
+  {
+    "id": "neck-098",
+    "name": "Morni",
+    "style": "Antique Gold",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 57,
+    "length": 42,
+    "stones": [
+      "Ruby"
+    ],
+    "stoneAllowance": 19950,
+    "image": "../assets/images/collections/necklaces/western-98.webp"
+  },
+  {
+    "id": "neck-099",
+    "name": "Kamal",
+    "style": "Antique Gold",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 70,
+    "length": 43,
+    "stones": [],
+    "stoneAllowance": 0,
+    "image": "../assets/images/collections/necklaces/western-99.webp"
+  },
+  {
+    "id": "neck-100",
+    "name": "Amra",
+    "style": "Antique Gold",
+    "metal": "Yellow Gold",
+    "purity": "22K",
+    "grams": 55,
+    "length": 44,
+    "stones": [
+      "Ruby"
+    ],
+    "stoneAllowance": 19250,
+    "image": "../assets/images/collections/necklaces/western-100.webp"
+  }
+]

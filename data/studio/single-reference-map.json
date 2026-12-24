@@ -834,5 +834,861 @@
       }
     ],
     "implemented": true
+  },
+  {
+    "id": "atelier-couture-01",
+    "reference": "atelier-couture-01.webp",
+    "setting": "baguette",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "cut": "emerald",
+        "gemstone": "Diamond"
+      },
+      {
+        "cut": "baguette",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-02",
+    "reference": "atelier-couture-02.webp",
+    "setting": "double-halo",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "cut": "oval",
+        "gemstone": "Pink Diamond"
+      },
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-03",
+    "reference": "atelier-couture-03.webp",
+    "setting": "bypass",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "cut": "pear",
+        "gemstone": "Champagne Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-04",
+    "reference": "atelier-couture-04.webp",
+    "setting": "solitaire",
+    "metal": "White Gold",
+    "stones": [
+      {
+        "cut": "radiant",
+        "gemstone": "Blue Diamond"
+      },
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-05",
+    "reference": "atelier-couture-05.webp",
+    "setting": "solitaire",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "cut": "cushion",
+        "gemstone": "Champagne Diamond"
+      },
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-06",
+    "reference": "atelier-couture-06.webp",
+    "setting": "floral-halo",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      },
+      {
+        "cut": "marquise",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-07",
+    "reference": "atelier-couture-07.webp",
+    "setting": "pear-sides",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "cut": "heart",
+        "gemstone": "Pink Diamond"
+      },
+      {
+        "cut": "pear",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-08",
+    "reference": "atelier-couture-08.webp",
+    "setting": "hidden-halo",
+    "metal": "White Gold",
+    "stones": [
+      {
+        "cut": "oval",
+        "gemstone": "Blue Diamond"
+      },
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-09",
+    "reference": "atelier-couture-09.webp",
+    "setting": "steps",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "cut": "asscher",
+        "gemstone": "Diamond"
+      },
+      {
+        "cut": "baguette",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-10",
+    "reference": "atelier-couture-10.webp",
+    "setting": "vine",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "cut": "marquise",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-11",
+    "reference": "atelier-couture-11.webp",
+    "setting": "solitaire",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "cut": "pear",
+        "gemstone": "Pink Diamond"
+      },
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-12",
+    "reference": "atelier-couture-12.webp",
+    "setting": "trillion-sides",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "cut": "trillion",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-13",
+    "reference": "atelier-couture-13.webp",
+    "setting": "halo",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "cut": "radiant",
+        "gemstone": "Yellow Diamond"
+      },
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-14",
+    "reference": "atelier-couture-14.webp",
+    "setting": "solitaire",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "cut": "cushion",
+        "gemstone": "Pink Diamond"
+      },
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-15",
+    "reference": "atelier-couture-15.webp",
+    "setting": "bezel",
+    "metal": "White Gold",
+    "stones": [
+      {
+        "cut": "pear",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-16",
+    "reference": "atelier-couture-16.webp",
+    "setting": "graduated-round",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "cut": "oval",
+        "gemstone": "Blue Diamond"
+      },
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-17",
+    "reference": "atelier-couture-17.webp",
+    "setting": "pear-sides",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "cut": "oval",
+        "gemstone": "Yellow Diamond"
+      },
+      {
+        "cut": "pear",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-18",
+    "reference": "atelier-couture-18.webp",
+    "setting": "double-halo",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "cut": "emerald",
+        "gemstone": "Diamond"
+      },
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-19",
+    "reference": "atelier-couture-19.webp",
+    "setting": "solitaire",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "cut": "round",
+        "gemstone": "Champagne Diamond"
+      },
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-20",
+    "reference": "atelier-couture-20.webp",
+    "setting": "tiara",
+    "metal": "White Gold",
+    "stones": [
+      {
+        "cut": "marquise",
+        "gemstone": "Pink Diamond"
+      },
+      {
+        "cut": "pear",
+        "gemstone": "Diamond"
+      },
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-21",
+    "reference": "atelier-couture-21.webp",
+    "setting": "scroll",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "cut": "oval",
+        "gemstone": "Diamond"
+      },
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-22",
+    "reference": "atelier-couture-22.webp",
+    "setting": "baguette",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "cut": "cushion",
+        "gemstone": "Blue Diamond"
+      },
+      {
+        "cut": "baguette",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-23",
+    "reference": "atelier-couture-23.webp",
+    "setting": "solitaire",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "cut": "princess",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-24",
+    "reference": "atelier-couture-24.webp",
+    "setting": "halo",
+    "metal": "White Gold",
+    "stones": [
+      {
+        "cut": "radiant",
+        "gemstone": "Pink Diamond"
+      },
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-25",
+    "reference": "atelier-couture-25.webp",
+    "setting": "emerald-baguette",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "cut": "emerald",
+        "gemstone": "Yellow Diamond"
+      },
+      {
+        "cut": "baguette",
+        "gemstone": "Emerald"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-26",
+    "reference": "atelier-couture-26.webp",
+    "setting": "vine",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "cut": "oval",
+        "gemstone": "Pink Diamond"
+      },
+      {
+        "cut": "marquise",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-27",
+    "reference": "atelier-couture-27.webp",
+    "setting": "solitaire",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "cut": "marquise",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-28",
+    "reference": "atelier-couture-28.webp",
+    "setting": "spray",
+    "metal": "White Gold",
+    "stones": [
+      {
+        "cut": "pear",
+        "gemstone": "Blue Sapphire"
+      },
+      {
+        "cut": "marquise",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-29",
+    "reference": "atelier-couture-29.webp",
+    "setting": "petal-halo",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "cut": "cushion",
+        "gemstone": "Diamond"
+      },
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-30",
+    "reference": "atelier-couture-30.webp",
+    "setting": "solitaire",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "cut": "pear",
+        "gemstone": "Champagne Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-31",
+    "reference": "atelier-couture-31.webp",
+    "setting": "baguette",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "cut": "asscher",
+        "gemstone": "Pink Diamond"
+      },
+      {
+        "cut": "baguette",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-32",
+    "reference": "atelier-couture-32.webp",
+    "setting": "fan",
+    "metal": "White Gold",
+    "stones": [
+      {
+        "cut": "round",
+        "gemstone": "Blue Diamond"
+      },
+      {
+        "cut": "baguette",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-33",
+    "reference": "atelier-couture-33.webp",
+    "setting": "solitaire",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-34",
+    "reference": "atelier-couture-34.webp",
+    "setting": "clusters",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "cut": "pear",
+        "gemstone": "Diamond"
+      },
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      },
+      {
+        "cut": "marquise",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-35",
+    "reference": "atelier-couture-35.webp",
+    "setting": "trillion-sides",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "cut": "princess",
+        "gemstone": "Pink Diamond"
+      },
+      {
+        "cut": "trillion",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-36",
+    "reference": "atelier-couture-36.webp",
+    "setting": "halo",
+    "metal": "White Gold",
+    "stones": [
+      {
+        "cut": "oval",
+        "gemstone": "Blue Diamond"
+      },
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-37",
+    "reference": "atelier-couture-37.webp",
+    "setting": "trapezoid",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "cut": "emerald",
+        "gemstone": "Emerald"
+      },
+      {
+        "cut": "trapezoid",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-38",
+    "reference": "atelier-couture-38.webp",
+    "setting": "open-vine",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "cut": "marquise",
+        "gemstone": "Champagne Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-39",
+    "reference": "atelier-couture-39.webp",
+    "setting": "baguette",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "cut": "radiant",
+        "gemstone": "Yellow Diamond"
+      },
+      {
+        "cut": "baguette",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-40",
+    "reference": "atelier-couture-40.webp",
+    "setting": "halo",
+    "metal": "White Gold",
+    "stones": [
+      {
+        "cut": "heart",
+        "gemstone": "Diamond"
+      },
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-41",
+    "reference": "atelier-couture-41.webp",
+    "setting": "duo",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "cut": "pear",
+        "gemstone": "Blue Diamond"
+      },
+      {
+        "cut": "emerald",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-42",
+    "reference": "atelier-couture-42.webp",
+    "setting": "duo",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "cut": "pear",
+        "gemstone": "Champagne Diamond"
+      },
+      {
+        "cut": "oval",
+        "gemstone": "Yellow Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-43",
+    "reference": "atelier-couture-43.webp",
+    "setting": "duo",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "cut": "pear",
+        "gemstone": "Pink Diamond"
+      },
+      {
+        "cut": "marquise",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-44",
+    "reference": "atelier-couture-44.webp",
+    "setting": "duo",
+    "metal": "White Gold",
+    "stones": [
+      {
+        "cut": "oval",
+        "gemstone": "Diamond"
+      },
+      {
+        "cut": "oval",
+        "gemstone": "Blue Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-45",
+    "reference": "atelier-couture-45.webp",
+    "setting": "five-oval",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "cut": "oval",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-46",
+    "reference": "atelier-couture-46.webp",
+    "setting": "five-round",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "cut": "round",
+        "gemstone": "Champagne Diamond"
+      },
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-47",
+    "reference": "atelier-couture-47.webp",
+    "setting": "oval-sides",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "cut": "cushion",
+        "gemstone": "Pink Diamond"
+      },
+      {
+        "cut": "oval",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-48",
+    "reference": "atelier-couture-48.webp",
+    "setting": "pear-sides",
+    "metal": "White Gold",
+    "stones": [
+      {
+        "cut": "radiant",
+        "gemstone": "Blue Diamond"
+      },
+      {
+        "cut": "pear",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-49",
+    "reference": "atelier-couture-49.webp",
+    "setting": "bezel-vine",
+    "metal": "Rose Gold",
+    "stones": [
+      {
+        "cut": "round",
+        "gemstone": "Pink Diamond"
+      },
+      {
+        "cut": "marquise",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-50",
+    "reference": "atelier-couture-50.webp",
+    "setting": "milgrain-halo",
+    "metal": "Yellow Gold",
+    "stones": [
+      {
+        "cut": "oval",
+        "gemstone": "Diamond"
+      },
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-51",
+    "reference": "atelier-couture-51.webp",
+    "setting": "solitaire",
+    "metal": "Platinum",
+    "stones": [
+      {
+        "cut": "emerald",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
+  },
+  {
+    "id": "atelier-couture-52",
+    "reference": "atelier-couture-52.webp",
+    "setting": "floral-sides",
+    "metal": "White Gold",
+    "stones": [
+      {
+        "cut": "cushion",
+        "gemstone": "Blue Sapphire"
+      },
+      {
+        "cut": "round",
+        "gemstone": "Diamond"
+      },
+      {
+        "cut": "marquise",
+        "gemstone": "Diamond"
+      },
+      {
+        "cut": "pear",
+        "gemstone": "Diamond"
+      }
+    ],
+    "implemented": true
   }
 ]

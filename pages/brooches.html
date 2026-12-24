@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brooches | VALÉORIN</title>
+<meta name="description" content="Browse 100 original brooch concepts and filter by your budget, metal and dimensions.">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Manrope:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../css/variables.css">
+<link rel="stylesheet" href="../css/global.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/navbar.css">
+<link rel="stylesheet" href="../css/collections.css">
+<link rel="stylesheet" href="../css/budget.css">
+<link rel="stylesheet" href="../css/brooches.css?v=brooch100">
+<script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script type="module" src="../js/ui/brooches.js?v=brooch100"></script>
+</head>
+<body class="collections-page">
+<header class="site-header">
+<a href="../index.html" class="brand-logo"><span class="brand-name gold-text">VALÉORIN</span><span class="brand-tagline">The Art of Precision</span></a>
+<nav class="navigation" aria-label="Main navigation">
+<a href="../index.html" class="nav-link"><i data-lucide="house"></i><span>Home</span></a>
+<a href="explore.html" class="nav-link"><i data-lucide="compass"></i><span>Explore</span></a>
+<a href="collections.html" class="nav-link active" aria-current="page"><i data-lucide="layout-grid"></i><span>Collections</span></a>
+<a href="studio.html" class="nav-link"><i data-lucide="gem"></i><span>Studio</span></a>
+<a href="atelier.html" class="nav-link"><i data-lucide="bookmark"></i><span>My Atelier</span></a>
+</nav></header>
+<main class="collections-main brooch-catalogue">
+<h1 class="collections-title"><i data-lucide="sparkle" aria-hidden="true"></i><span class="gold-text">The</span> <em>Collections</em><i data-lucide="sparkle" aria-hidden="true"></i></h1>
+<section id="browsePanel" aria-label="Browse brooch designs">
+<div class="collection-toolbar">
+<select id="categoryFilter" aria-label="Jewellery category"><option value="rings">Rings</option><option value="earrings">Earrings</option><option value="necklaces">Necklaces</option><option value="bracelets">Bracelets</option><option value="bangles">Bangles</option><option value="pendants">Pendants</option><option value="brooches" selected>Brooches</option></select>
+<div class="ring-switch" role="group" aria-label="Brooch collection">
+<button type="button" data-section="all" aria-pressed="true">All</button>
+<button type="button" data-section="diamond" aria-pressed="false">Diamond</button>
+<button type="button" data-section="rose" aria-pressed="false">Rose Gold</button>
+<button type="button" data-section="emerald" aria-pressed="false">Emerald</button>
+</div>
+<select id="stone" aria-label="Gemstone"><option value="">All stones</option></select>
+<select id="metal" aria-label="Metal"><option value="">All metals</option></select>
+<button type="button" id="filterToggle" aria-expanded="false" aria-controls="extraFilters"><i data-lucide="sliders-horizontal" aria-hidden="true"></i> Filters</button>
+</div>
+<div id="extraFilters" hidden>
+<select id="style" aria-label="Design style"><option value="">All styles</option></select>
+<select id="purity" aria-label="Gold purity"><option value="">All purities</option><option>18K</option><option>22K</option></select>
+<select id="size" aria-label="Brooch length"><option value="">All lengths</option><option value="short">Up to 30 mm</option><option value="mid">Over 30–45 mm</option><option value="long">Over 45 mm</option></select>
+<select id="weight" aria-label="Gold weight"><option value="">All weights</option><option value="light">Up to 4 g</option><option value="mid">Over 4–9 g</option><option value="heavy">Over 9 g</option></select>
+<select id="clasp" aria-label="Pin backing"><option value="">All pin backings</option><option>Safety catch</option><option>Roll-lock pin</option></select>
+<label id="manualLabel" hidden>Jeweller rate ₹/g <input id="rate" type="number" min="1" step="0.01" placeholder="Optional"></label>
+<button type="button" id="clearFilters">Clear filters</button>
+</div>
+<form id="budgetBar">
+<label for="budgetMax">Your budget</label><input id="budgetMax" type="text" inputmode="numeric" placeholder="₹ Maximum" maxlength="16">
+<button type="submit">Find designs</button>
+<button type="button" data-cap="10000">₹10,000</button>
+<button type="button" data-cap="25000">₹25,000</button>
+<button type="button" data-cap="50000">₹50,000</button>
+<button type="button" data-cap="100000">₹1 lakh</button>
+<button type="button" data-cap="200000">₹2 lakh</button>
+<select id="budgetSort" aria-label="Sort by price"><option value="default">Collection order</option><option value="high">Highest price first</option><option value="low">Lowest price first</option></select>
+<button type="button" id="budgetReset">Clear budget</button>
+<small id="budgetNote">Choose a maximum for one brooch. Concept images and illustrative price estimates.</small>
+</form>
+<div class="brooch-status"><p id="catalogueStatus" role="status">Preparing designs…</p><p id="priceSource"></p></div>
+<p id="saveStatus" role="status"></p>
+<section class="design-grid" id="designGrid" aria-label="Brooch designs"></section>
+</section>
+<dialog id="broochDetail" aria-labelledby="detailTitle">
+<button type="button" id="closeDetail" aria-label="Close details">×</button><img id="detailImage" alt="">
+<section>
+<small id="detailStyle"></small><h2 id="detailTitle"></h2><p id="detailDescription"></p>
+<dl id="detailSpecs"></dl>
+<strong id="detailEstimate"></strong><p id="detailTerms"></p>
+<button type="button" id="saveDetail">Save to My Atelier</button>
+<a href="atelier.html" class="atelier-link">My Atelier ↗</a>
+<p id="detailStatus" role="status"></p>
+</section></dialog>
+</main>
+<template id="broochCard"><article class="design-card">
+<button type="button" class="brooch-card-open">
+<img alt="" width="617" height="617" decoding="async">
+<small></small><h2 class="design-name"></h2><span class="card-spec"></span>
+</button>
+<button type="button" class="save-design" aria-label="Save to My Atelier" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-5-7 5z"/></svg></button>
+</article></template>
+<script>document.addEventListener("DOMContentLoaded",()=>window.lucide?.createIcons())</script>
+</body>
+</html>

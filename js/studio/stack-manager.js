@@ -1,6 +1,10 @@
-import {bridalPart,build} from "./bridal.js";
-import {personalPanel,clearText} from "./inscription.js";
-import {restoreStones,getStones} from "./gemstone-controls.js?v=stones2";
+import {connectEstimate} from "./estimate.js?v=live1";
+import {measure,mainStone} from "./measurements.js";
+import {updateMetalMaterial} from "../materials/metal.js";
+import {bridalPart,build} from "./bridal.js?v=optics3";
+import {connectSave} from "./atelier-save.js?v=flux1";
+import {personalPanel,clearText,draw as drawInk} from "./inscription.js?v=atelier1";
+import {applyGemstone,restoreStones,getStones} from "./gemstone-controls.js?v=stones2";
 import { createDiamondMaterial } from "../materials/diamond.js";
 import * as T from "three";
 import { createRoundBrilliant } from "../geometry/stone-cuts.js";
@@ -11,9 +15,9 @@ import {
 import {
     renderGemstoneControls
 } from "./gemstone-controls.js?v=stones2";
-function solitaire() {
+function solitaire(mm=17.3) {
     const ring = createRing({
-        metal: "Yellow Gold", innerDiameterMm: 17.3,
+        metal: "Yellow Gold", innerDiameterMm: mm,
         bandWidthMm: 1.65, bandThicknessMm: 1.35, edgeRadiusMm: 0.59
     });
     const head = new T.Group();
@@ -22,7 +26,7 @@ function solitaire() {
     head.rotation.x = Math.PI / 2;
     const scale = 6.15 / 7.5;
     head.scale.setScalar(scale);
-    head.position.z = 10 + 3.35 * scale;
+    head.position.z = mm/2+1.35 + 3.35 * scale;
     const cut = createRoundBrilliant(7.5);
     const diamond = createDiamondMaterial(cut);
     const centreStone = new T.Mesh(cut, diamond);
@@ -66,7 +70,7 @@ function solitaire() {
 
 /* VALEORIN ATELIER30 */
 import {makeMainFive,mainFiveIds} from "./main-five.js";
-import {makeAtelierRing, atelierIds} from "./atelier30.js?v=stones2";
+import {makeAtelierRing, atelierIds} from "./atelier30.js?v=optics3";
 import {makeBand as buildStackBand, bandIds as stackBandIds} from "./band-pack.js";
 const bandIds = [...stackBandIds, ...mainFiveIds, ...atelierIds];
 function makeBand(id, ...args) {
@@ -86,14 +90,28 @@ export function connectStack(studio) {
     const add=el("addRingBtn"), replace=el("replaceRingBtn");
     const parts=[];
     const personal=personalPanel(studio,parts);
+    const costs=connectEstimate(parts);
     let setName="",disposed=false;
+    const atelier=connectSave(studio,parts,getStones,()=>{personal.close();costs.draw();return {setName,selected:parts.indexOf(selected)}});
     const release=p=>{clearText(p);disposeRing(p.mesh)};
-    function resize(mm,scale){
+    function resize(mm,scale,backWidth,backDepth){
         const p=selected;
-        const next={...p,mm,scale,mesh:new T.Group(),ink:null};
-        build(next);
+        if(!p)return;
+        const next={...p,mm,scale,backWidth,backDepth,measured:false,ink:null,mesh:new T.Group()};
+        if(p.source)build(next);
+        else if(p.id==="solitaire"){next.mesh=solitaire(mm);next.width=1.65}
+        else Object.assign(next,makeBand(p.id,mm));
+        if(p.metal){
+            next.mesh.traverse(m=>{if(m.material?.userData?.metal)updateMetalMaterial(m.material,p.metal)});
+        }
+        measure(next);
         restoreStones(p,next);
+        if(!p.source)getStones(next).forEach((stone,i)=>{
+            const factor=p.gemScales?.[i]||1;
+            if(factor!==1)stone.scale.multiplyScalar(factor);
+        });
         next.mesh.userData.purity=p.purity;
+        next.mesh.userData.metal=p.metal;
         release(p);Object.assign(p,next);root.add(p.mesh);refresh();
     }
     let selected=null, mode="", dragged=null;
@@ -166,7 +184,7 @@ export function connectStack(studio) {
                 let distance=(prev.width+part.width)/2+.25+gap;
                 if(prev.main||part.main){
                     const centre=prev.main?prev:part,comp=prev.main?part:prev;
-                    const relief=Math.abs(comp.bend(0));
+                    const relief=(comp.source?.coutureBridal?.inward?-1:1)*Math.abs(comp.bend(0));
                     distance=Math.max(distance,centre.faceHeight/2+comp.width/2+.15-relief);
                 }
                 y-=distance;
@@ -189,6 +207,7 @@ export function connectStack(studio) {
     }
     function refresh(){
         personal.close();
+        atelier.update();
         positionStack();
         list.replaceChildren();
         parts.forEach((p,i)=>{
@@ -236,7 +255,13 @@ export function connectStack(studio) {
         el("selectedRingName").textContent=selected?.name||"Customise";
         renderMetalControls(selected);
         renderGemstoneControls(selected);
+        if(selected){
+            measure(selected);
+            const gem=mainStone(selected,getStones(selected));
+            selected.currentSize=gem;
+        }
         personal.render(selected,resize);
+        parts.forEach(measure);costs.draw();
         const empty=el("viewportEmpty");
         empty.hidden=n>0;
         empty.querySelector("h2").textContent="Begin your design";
@@ -276,6 +301,7 @@ export function connectStack(studio) {
             id,mesh:solitaire(),name:"Solitaire",width:1.65,bend:()=>0,
             image:"../assets/images/collections/rings/single/solitaire.webp"
         }:makeBand(id);
+        measure(part);
         if(mode==="replace"){
             parts[parts.indexOf(selected)]=part;
             release(selected);
@@ -287,6 +313,13 @@ export function connectStack(studio) {
         }else parts.push(part);
         root.add(part.mesh);selected=part;mode="";refresh();
     }
+    function showStone(){
+        if(!selected||selected.source)return;
+        selected.currentSize=mainStone(selected,getStones(selected));
+        personal.render(selected,resize);
+        parts.forEach(measure);costs.draw();
+    }
+    el("gemstoneControls").addEventListener("change",showStone);
     const canvas=studio.renderer.domElement;
     let point=null;
     const startPick=e=>{
@@ -312,6 +345,49 @@ export function connectStack(studio) {
     canvas.addEventListener("pointerup",endPick);
     refresh();
     const id=new URLSearchParams(location.search).get("design");
+    function reopen(saved){
+        const rebuilt=[];
+        try{
+            for(const data of saved.parts){
+                const {stones,...fields}=data;
+                const p={...fields,mesh:new T.Group()};
+                if(p.source)build(p);
+                else if(p.id==='solitaire'){
+                    p.mesh=solitaire(p.mm);p.width=1.65;p.bend=()=>0;
+                }else{
+                    if(!bandIds.includes(p.id))throw Error('Unknown design');
+                    Object.assign(p,makeBand(p.id,p.mm),fields);
+                }
+                rebuilt.push(p);
+                if(p.metal)p.mesh.traverse(m=>{
+                    if(m.material?.userData?.metal)updateMetalMaterial(m.material,p.metal);
+                });
+                measure(p);
+                const gems=getStones(p);
+                if(gems.length!==stones.length)throw Error('Stone layout changed');
+                gems.forEach((m,i)=>{
+                    if(stones[i].id)applyGemstone(p,stones[i],i);
+                    if(!p.source&&p.gemScales?.[i])m.scale.multiplyScalar(p.gemScales[i]);
+                });
+                renderMetalControls(p);
+            }
+        }catch(err){rebuilt.forEach(release);throw err}
+        setName=saved.setName||'';
+        parts.push(...rebuilt);
+        parts.forEach(p=>root.add(p.mesh));
+        selected=parts[saved.selected]||parts[0];
+        refresh();
+        for(const p of parts)if(p!==selected&&p.text&&p.canEngrave){
+            document.fonts.load('32px VEng'+p.font).catch(()=>{}).then(()=>{
+                if(parts.includes(p)&&p.canEngrave)drawInk(p);
+            });
+        }
+    }
+    const savedId=new URLSearchParams(location.search).get('saved');
+    if(savedId){
+        try{reopen(atelier.load(savedId))}
+        catch(err){console.error(err);message('Could not reopen this design. Check My Atelier in the original browser.')}
+    }else
     if(id?.startsWith("bridal-")){
         message("Opening bridal stack…");
         fetch(new URL("../../data/collections/stacks.json",import.meta.url),{cache:"no-cache"})
@@ -321,7 +397,7 @@ export function connectStack(studio) {
             if(!item)throw Error("Unknown bridal set");
             const rings=item.bands.map((_,i)=>bridalPart(item,i));
             setName=item.name;
-            parts.push(...rings);rings.forEach(p=>root.add(p.mesh));
+            rings.forEach(measure);parts.push(...rings);rings.forEach(p=>root.add(p.mesh));
             const ring=new URLSearchParams(location.search).get("ring");
             selected=(ring!==null&&rings[Number(ring)])||rings.find(p=>p.main)||rings[0];
             mode="";refresh();
@@ -334,7 +410,8 @@ export function connectStack(studio) {
     }else if(id)select({id,name:id});
     else if(studio.selectedDesign)select(studio.selectedDesign);
     return {select,dispose(){
-        canvas.removeEventListener("pointerdown",startPick);canvas.removeEventListener("pointerup",endPick);disposed=true;personal.close();parts.forEach(release);parts.length=0;
+        atelier.dispose();costs.dispose();
+        el("gemstoneControls").removeEventListener("change",showStone);canvas.removeEventListener("pointerdown",startPick);canvas.removeEventListener("pointerup",endPick);disposed=true;personal.close();parts.forEach(release);parts.length=0;
         add.onclick=replace.onclick=null;css.remove();note.remove();
     }};
 }

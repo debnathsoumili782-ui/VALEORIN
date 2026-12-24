@@ -1522,5 +1522,1589 @@
       "metal",
       "gemstone"
     ]
+  },
+  {
+    "id": "atelier-couture-01",
+    "name": "Éclat Royal",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-01.webp",
+    "description": "Éclat Royal features a emerald-cut diamond in platinum, with a tapered baguette side stones. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Éclat Royal",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "cut": "emerald",
+            "gemstone": "Diamond"
+          },
+          {
+            "cut": "baguette",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-02",
+    "name": "Rosée de Paris",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-02.webp",
+    "description": "Rosée de Paris features a oval-cut pink diamond in rose gold, with a double halo and polished shoulders. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Rosée de Paris",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "cut": "oval",
+            "gemstone": "Pink Diamond"
+          },
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-03",
+    "name": "Champagne Veil",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-03.webp",
+    "description": "Champagne Veil features a pear-cut champagne diamond in yellow gold, with a sculptural bypass with a sweeping shank. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Champagne Veil",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "cut": "pear",
+            "gemstone": "Champagne Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-04",
+    "name": "Bleu Radiance",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-04.webp",
+    "description": "Bleu Radiance features a radiant-cut blue diamond in white gold, with a solitaire setting with pavé split shoulders. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Bleu Radiance",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "cut": "radiant",
+            "gemstone": "Blue Diamond"
+          },
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-05",
+    "name": "Golden Cushion",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-05.webp",
+    "description": "Golden Cushion features a cushion-cut champagne diamond in yellow gold, with a solitaire setting with pavé shoulders. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Golden Cushion",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "cut": "cushion",
+            "gemstone": "Champagne Diamond"
+          },
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-06",
+    "name": "Fleur de Neige",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-06.webp",
+    "description": "Fleur de Neige features a round-cut diamond in platinum, with a floral halo. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Fleur de Neige",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          },
+          {
+            "cut": "marquise",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-07",
+    "name": "Cœur Rosé",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-07.webp",
+    "description": "Cœur Rosé features a heart-cut pink diamond in rose gold, with a pear-cut side stones. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Cœur Rosé",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "cut": "heart",
+            "gemstone": "Pink Diamond"
+          },
+          {
+            "cut": "pear",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-08",
+    "name": "Ice Whisper",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-08.webp",
+    "description": "Ice Whisper features a oval-cut blue diamond in white gold, with a hidden halo. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Ice Whisper",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "cut": "oval",
+            "gemstone": "Blue Diamond"
+          },
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-09",
+    "name": "Deco Lumière",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-09.webp",
+    "description": "Deco Lumière features a asscher-cut diamond in platinum, with a Art Deco stepped shoulders. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Deco Lumière",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "cut": "asscher",
+            "gemstone": "Diamond"
+          },
+          {
+            "cut": "baguette",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-10",
+    "name": "Vigne Éternelle",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-10.webp",
+    "description": "Vigne Éternelle features a marquise-cut diamond in yellow gold, with a diamond leaf shoulders with a sweeping shank. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Vigne Éternelle",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "cut": "marquise",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-11",
+    "name": "Rose Cascade",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-11.webp",
+    "description": "Rose Cascade features a pear-cut pink diamond in rose gold, with a solitaire setting with a sweeping shank. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Rose Cascade",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "cut": "pear",
+            "gemstone": "Pink Diamond"
+          },
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-12",
+    "name": "Trinity Glace",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-12.webp",
+    "description": "Trinity Glace features a trillion-cut diamond in platinum, with a trillion side stones. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Trinity Glace",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "cut": "trillion",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-13",
+    "name": "Canary Étoile",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-13.webp",
+    "description": "Canary Étoile features a radiant-cut yellow diamond in yellow gold, with a diamond halo. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Canary Étoile",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "cut": "radiant",
+            "gemstone": "Yellow Diamond"
+          },
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-14",
+    "name": "Rosé Mirage",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-14.webp",
+    "description": "Rosé Mirage features a cushion-cut pink diamond in rose gold, with a solitaire setting with pavé split shoulders. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Rosé Mirage",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "cut": "cushion",
+            "gemstone": "Pink Diamond"
+          },
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-15",
+    "name": "Silhouette",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-15.webp",
+    "description": "Silhouette features a pear-cut diamond in white gold, with a bezel mount. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Silhouette",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "cut": "pear",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-16",
+    "name": "Azure Promesse",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-16.webp",
+    "description": "Azure Promesse features a oval-cut blue diamond in platinum, with a graduated diamond shoulders. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Azure Promesse",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "cut": "oval",
+            "gemstone": "Blue Diamond"
+          },
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-17",
+    "name": "Soleil Trilogy",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-17.webp",
+    "description": "Soleil Trilogy features a oval-cut yellow diamond in yellow gold, with a pear-cut side stones. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Soleil Trilogy",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "cut": "oval",
+            "gemstone": "Yellow Diamond"
+          },
+          {
+            "cut": "pear",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-18",
+    "name": "Palais de Cristal",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-18.webp",
+    "description": "Palais de Cristal features a emerald-cut diamond in platinum, with a double halo with pavé shoulders. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Palais de Cristal",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "cut": "emerald",
+            "gemstone": "Diamond"
+          },
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-19",
+    "name": "Champagne Rêve",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-19.webp",
+    "description": "Champagne Rêve features a round-cut champagne diamond in rose gold, with a solitaire setting with pavé split shoulders. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Champagne Rêve",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "cut": "round",
+            "gemstone": "Champagne Diamond"
+          },
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-20",
+    "name": "Tiara Rosée",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-20.webp",
+    "description": "Tiara Rosée features a marquise-cut pink diamond in white gold, with a tiara halo. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Tiara Rosée",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "cut": "marquise",
+            "gemstone": "Pink Diamond"
+          },
+          {
+            "cut": "pear",
+            "gemstone": "Diamond"
+          },
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-21",
+    "name": "Arabesque",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-21.webp",
+    "description": "Arabesque features a oval-cut diamond in rose gold, with a scrollwork shoulders. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Arabesque",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "cut": "oval",
+            "gemstone": "Diamond"
+          },
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-22",
+    "name": "Glacier Bleu",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-22.webp",
+    "description": "Glacier Bleu features a cushion-cut blue diamond in platinum, with a tapered baguette side stones. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Glacier Bleu",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "cut": "cushion",
+            "gemstone": "Blue Diamond"
+          },
+          {
+            "cut": "baguette",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-23",
+    "name": "Princesse Or",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-23.webp",
+    "description": "Princesse Or features a princess-cut diamond in yellow gold, with a solitaire setting with a split shank. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Princesse Or",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "cut": "princess",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-24",
+    "name": "Rose Lumière",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-24.webp",
+    "description": "Rose Lumière features a radiant-cut pink diamond in white gold, with a diamond halo. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Rose Lumière",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "cut": "radiant",
+            "gemstone": "Pink Diamond"
+          },
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-25",
+    "name": "Jardin Solaire",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-25.webp",
+    "description": "Jardin Solaire features a emerald-cut yellow diamond in yellow gold, with a emerald baguette shoulders. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Jardin Solaire",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "cut": "emerald",
+            "gemstone": "Yellow Diamond"
+          },
+          {
+            "cut": "baguette",
+            "gemstone": "Emerald"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-26",
+    "name": "Rosé Botanique",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-26.webp",
+    "description": "Rosé Botanique features a oval-cut pink diamond in rose gold, with a diamond leaf shoulders. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Rosé Botanique",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "cut": "oval",
+            "gemstone": "Pink Diamond"
+          },
+          {
+            "cut": "marquise",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-27",
+    "name": "Marquise Pure",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-27.webp",
+    "description": "Marquise Pure features a marquise-cut diamond in platinum, with a solitaire setting. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Marquise Pure",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "cut": "marquise",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-28",
+    "name": "Sapphire Aile",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-28.webp",
+    "description": "Sapphire Aile features a pear-cut blue sapphire in white gold, with a asymmetric diamond spray. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Sapphire Aile",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "cut": "pear",
+            "gemstone": "Blue Sapphire"
+          },
+          {
+            "cut": "marquise",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-29",
+    "name": "Camélia Blanc",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-29.webp",
+    "description": "Camélia Blanc features a cushion-cut diamond in platinum, with a petal halo. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Camélia Blanc",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "cut": "cushion",
+            "gemstone": "Diamond"
+          },
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-30",
+    "name": "Poire Dorée",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-30.webp",
+    "description": "Poire Dorée features a pear-cut champagne diamond in yellow gold, with a solitaire setting with a sweeping shank. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Poire Dorée",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "cut": "pear",
+            "gemstone": "Champagne Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-31",
+    "name": "Rose Vendôme",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-31.webp",
+    "description": "Rose Vendôme features a asscher-cut pink diamond in rose gold, with a tapered baguette side stones. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Rose Vendôme",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "cut": "asscher",
+            "gemstone": "Pink Diamond"
+          },
+          {
+            "cut": "baguette",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-32",
+    "name": "Frost Deco",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-32.webp",
+    "description": "Frost Deco features a round-cut blue diamond in white gold, with a Art Deco fan shoulders. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Frost Deco",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "cut": "round",
+            "gemstone": "Blue Diamond"
+          },
+          {
+            "cut": "baguette",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-33",
+    "name": "Lumière Croisée",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-33.webp",
+    "description": "Lumière Croisée features a round-cut diamond in yellow gold, with a solitaire setting with pavé split shoulders. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Lumière Croisée",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-34",
+    "name": "Brume de Diamant",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-34.webp",
+    "description": "Brume de Diamant features a pear-cut diamond in platinum, with a diamond clusters. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Brume de Diamant",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "cut": "pear",
+            "gemstone": "Diamond"
+          },
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          },
+          {
+            "cut": "marquise",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-35",
+    "name": "Pink Triomphe",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-35.webp",
+    "description": "Pink Triomphe features a princess-cut pink diamond in rose gold, with a trillion side stones. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Pink Triomphe",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "cut": "princess",
+            "gemstone": "Pink Diamond"
+          },
+          {
+            "cut": "trillion",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-36",
+    "name": "Bleu Halo",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-36.webp",
+    "description": "Bleu Halo features a oval-cut blue diamond in white gold, with a diamond halo with pavé shoulders. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Bleu Halo",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "cut": "oval",
+            "gemstone": "Blue Diamond"
+          },
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-37",
+    "name": "Vert Impérial",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-37.webp",
+    "description": "Vert Impérial features a emerald-cut emerald in yellow gold, with a trapezoid side stones. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Vert Impérial",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "cut": "emerald",
+            "gemstone": "Emerald"
+          },
+          {
+            "cut": "trapezoid",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-38",
+    "name": "Champagne Vine",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-38.webp",
+    "description": "Champagne Vine features a marquise-cut champagne diamond in rose gold, with a sculpted open gold leaf shoulders with a sweeping shank. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Champagne Vine",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "cut": "marquise",
+            "gemstone": "Champagne Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-39",
+    "name": "D'Or Lumière",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-39.webp",
+    "description": "D'Or Lumière features a radiant-cut yellow diamond in platinum, with a tapered baguette side stones. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "D'Or Lumière",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "cut": "radiant",
+            "gemstone": "Yellow Diamond"
+          },
+          {
+            "cut": "baguette",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-40",
+    "name": "Cœur de Glace",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-40.webp",
+    "description": "Cœur de Glace features a heart-cut diamond in white gold, with a diamond halo with pavé shoulders. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Cœur de Glace",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "cut": "heart",
+            "gemstone": "Diamond"
+          },
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-41",
+    "name": "Deux Horizons",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-41.webp",
+    "description": "Deux Horizons features a pear-cut blue diamond in platinum, with a two-stone toi et moi setting with a sweeping shank. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Deux Horizons",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "cut": "pear",
+            "gemstone": "Blue Diamond"
+          },
+          {
+            "cut": "emerald",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-42",
+    "name": "Deux Soleils",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-42.webp",
+    "description": "Deux Soleils features a pear-cut champagne diamond in yellow gold, with a two-stone toi et moi setting with a sweeping shank. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Deux Soleils",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "cut": "pear",
+            "gemstone": "Champagne Diamond"
+          },
+          {
+            "cut": "oval",
+            "gemstone": "Yellow Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-43",
+    "name": "Bisou Rose",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-43.webp",
+    "description": "Bisou Rose features a pear-cut pink diamond in rose gold, with a two-stone toi et moi setting with a sweeping shank. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Bisou Rose",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "cut": "pear",
+            "gemstone": "Pink Diamond"
+          },
+          {
+            "cut": "marquise",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-44",
+    "name": "Bleu et Blanc",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-44.webp",
+    "description": "Bleu et Blanc features a oval-cut diamond in white gold, with a two-stone toi et moi setting with a sweeping shank. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Bleu et Blanc",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "cut": "oval",
+            "gemstone": "Diamond"
+          },
+          {
+            "cut": "oval",
+            "gemstone": "Blue Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-45",
+    "name": "Cinq Étoiles",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-45.webp",
+    "description": "Cinq Étoiles features a oval-cut diamond in platinum, with a graduated five-stone setting. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Cinq Étoiles",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "cut": "oval",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-46",
+    "name": "Champagne Quintet",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-46.webp",
+    "description": "Champagne Quintet features a round-cut champagne diamond in yellow gold, with a graduated five-stone setting. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Champagne Quintet",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "cut": "round",
+            "gemstone": "Champagne Diamond"
+          },
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-47",
+    "name": "Rosé Trilogie",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-47.webp",
+    "description": "Rosé Trilogie features a cushion-cut pink diamond in rose gold, with a oval side stones. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Rosé Trilogie",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "cut": "cushion",
+            "gemstone": "Pink Diamond"
+          },
+          {
+            "cut": "oval",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-48",
+    "name": "Lagune Royale",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-48.webp",
+    "description": "Lagune Royale features a radiant-cut blue diamond in white gold, with a pear-cut side stones. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Lagune Royale",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "cut": "radiant",
+            "gemstone": "Blue Diamond"
+          },
+          {
+            "cut": "pear",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-49",
+    "name": "Rose Sculptée",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-49.webp",
+    "description": "Rose Sculptée features a round-cut pink diamond in rose gold, with a bezel and diamond leaf shoulders. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Rose Sculptée",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "cut": "round",
+            "gemstone": "Pink Diamond"
+          },
+          {
+            "cut": "marquise",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-50",
+    "name": "Belle Héritage",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-50.webp",
+    "description": "Belle Héritage features a oval-cut diamond in yellow gold, with a milgrain halo with pavé shoulders. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Belle Héritage",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "cut": "oval",
+            "gemstone": "Diamond"
+          },
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-51",
+    "name": "Cristal Moderne",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-51.webp",
+    "description": "Cristal Moderne features a emerald-cut diamond in platinum, with a solitaire setting with a split shank. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Cristal Moderne",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "cut": "emerald",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
+  },
+  {
+    "id": "atelier-couture-52",
+    "name": "Sapphire Flora",
+    "category": "rings",
+    "type": "single",
+    "style": "Engagement",
+    "image": "../assets/images/collections/rings/single/atelier-couture-52.webp",
+    "description": "Sapphire Flora features a cushion-cut blue sapphire in white gold, with a floral side stones. Concept photography; the Studio model is an editable interpretation.",
+    "bands": [
+      {
+        "position": "single",
+        "design": "Sapphire Flora",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "cut": "cushion",
+            "gemstone": "Blue Sapphire"
+          },
+          {
+            "cut": "round",
+            "gemstone": "Diamond"
+          },
+          {
+            "cut": "marquise",
+            "gemstone": "Diamond"
+          },
+          {
+            "cut": "pear",
+            "gemstone": "Diamond"
+          }
+        ]
+      }
+    ],
+    "customization": [
+      "innerDiameterMm",
+      "metal",
+      "gemstone"
+    ]
   }
 ]

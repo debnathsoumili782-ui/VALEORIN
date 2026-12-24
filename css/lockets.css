@@ -1,0 +1,48 @@
+#locketEntry,.lk a,.lk button,.lk select,.lk input:not([type=range]){display:block;padding:9px 11px;min-width:0;max-width:100%;width:100%;background:#03281e;color:#ffe7b1;border:1px solid #c3ac7360;border-radius:14px;text-align:center;text-decoration:none;font:14px system-ui;box-sizing:border-box}
+#locketEntry{margin-bottom:8px;flex:none}
+.studio-workspace .lk{overflow:auto;display:block;color:#f6e8cb;font:14px/1.45 system-ui}
+.lk h2{font:normal 29px Georgia;color:#ffe6b0;margin:0 0 16px}
+.lk label,.lk p,.lk a{display:block;margin:12px 0}
+.lk input{width:100%;accent-color:#edc983}
+.lk small{display:block;color:#c8dcd2;margin-top:8px}
+.lk [hidden]{display:none!important}
+.lk .row{display:flex;gap:6px;margin:10px 0;flex-wrap:wrap}
+.lk .row button{flex:1 0 auto;width:auto}
+.lk button[aria-pressed=true],.lk #lkSave{background:linear-gradient(110deg,#d2a558,#ffebb3);color:#211704}
+#lkStyles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#lkStyles button{padding:5px;font-size:13px}
+#lkStyles img{display:block;width:100%;border-radius:10px;margin-bottom:7px}
+#lkSave{margin-top:16px}
+@media(max-width:1100px){#lkStyles{grid-template-columns:repeat(4,minmax(0,1fr))}.studio-workspace .lk{max-height:none}}
+
+.studio-workspace .keepsake{font:14px/1.4 Manrope,system-ui;color:#f9efd8;padding:clamp(14px,1.25vw,23px)}
+.keepsake :is(button,a,input,select){font-family:inherit;cursor:pointer}
+.keepsake :is(button,a):hover,.keepsake .ksUpload:hover{border-color:#e5c57c;color:#ffefbd}
+.keepsake :focus-visible,.keepsake .ksUpload:focus-within{outline:2px solid #f5d590;outline-offset:2px}
+.ksHead,.ksMetal,.ksViews,.ksTools{display:flex;gap:8px;align-items:center}
+.ksHead{justify-content:space-between;margin-bottom:14px}
+.ksHead h2{font:600 31px/1.1 "Cormorant Garamond",Georgia;margin:0}
+.keepsake .ksHead a,.keepsake .ksTools button{width:auto;background:none;border:0;font-size:12px;margin:0;padding:5px 0;color:#dec68d}
+.keepsake .ksMetal button{display:flex;align-items:center;justify-content:center;gap:7px;font-size:13px;padding:10px 2px}
+.ksMetal i{width:17px;height:17px;flex:none;border-radius:50%;background:linear-gradient(130deg,#90591c,#fff2ab 38%,#d6a347 66%,#fff1c7);box-shadow:0 0 0 1px #ffe1916b}
+.ksMetal button+button i{background:linear-gradient(130deg,#ab6156,#ffe0cb 38%,#ca8069 66%,#ffdac2)}
+.keepsake .ksMetal button[aria-pressed=true]{background:#ecce8614;color:#ffe6af;border-color:#ddb86c}
+.ksViews{margin:16px 0;padding:4px;border-radius:30px;background:#001a15;border:1px solid #ceb47440;gap:3px}
+.keepsake .ksViews button{border:0;border-radius:22px;background:transparent;font-size:13px;padding:8px 0}
+.keepsake .ksViews button[aria-pressed=true]{background:linear-gradient(115deg,#d4aa60,#ffe8a8);color:#291e0d}
+.keepsake label.ksUpload{display:flex;align-items:center;position:relative;padding:12px;gap:12px;background:linear-gradient(120deg,#10423488,#06241d);border:1px dashed #ddbc736e;border-radius:16px;color:#f6db9f;cursor:pointer}
+.ksUpload svg{margin-left:auto;flex:none}
+.keepsake .ksUpload input{position:absolute;inset:0;height:100%;opacity:0}
+#ksPic{display:block;width:48px;height:48px;border-radius:50%;border:1px solid #dab971;flex:none}
+.ksUpload small,.keepsake .ksNote{margin-top:3px;font-size:11px;color:#b5d0c5}
+.keepsake label.ksScale{display:grid;grid-template-columns:74px 1fr 49px;gap:8px;align-items:center;margin:5px 0;font-size:13px}
+.ksScale output{text-align:right;font-variant-numeric:tabular-nums;color:#efd090}
+.keepsake .ksScale input[type=range]{appearance:none;min-width:0;height:32px;margin:0;padding:0;border:0;background:linear-gradient(to right,#e6bd71 var(--value),#49695d var(--value)) center/100% 4px no-repeat}
+.ksScale input::-webkit-slider-thumb{appearance:none;border:1px solid #f9e3ab;background:#edc679;border-radius:50%;width:14px;height:14px}
+.ksTools{justify-content:space-between;border-top:1px solid #d7b76e30;padding-top:6px}
+.ksTools #lkRemove{color:#dcb7a8}
+.keepsake #lkSave{border-radius:25px;font-weight:600;padding:12px 5px;margin-top:13px}
+.keepsake .ksNote,#lkMessage{text-align:center;margin:8px 0 0}
+#lkMessage:empty{display:none}
+.keepsake #lkSymbols button{padding:7px 4px}
+.keepsake #lkEngrave :is(input,select){margin-top:6px}

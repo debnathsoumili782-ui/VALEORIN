@@ -1,0 +1,222 @@
+﻿/* VALÉORIN — Atelier. Shared heading, navigation and background from explore.css. */
+.atelier-page .vault {
+    min-width: 0;
+}
+.atelier-page .atelier-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 0;
+    border-top: 1px solid rgba(212,175,106,.27);
+    border-bottom: 1px solid rgba(212,175,106,.27);
+    animation: exploreReveal .75s both;
+}
+.atelier-page .atelier-status { min-width: 0; }
+.atelier-page #notice {
+    margin: 0;
+    color: var(--gold-light);
+    font-size: 15px;
+    line-height: 1.5;
+}
+.atelier-page .atelier-note {
+    margin: 5px 0 0;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+.atelier-page .atelier-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.atelier-page .new, .atelier-page .atelier-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 10px 20px;
+    border-radius: 999px;
+    font: 600 14px/1.3 var(--font-body);
+    text-decoration: none;
+    transition: filter .25s, box-shadow .25s;
+}
+.atelier-page .new {
+    color: #22180b;
+    background: var(--gradient-gold);
+    border: 1px solid transparent;
+}
+.atelier-page .atelier-secondary {
+    color: var(--gold-light);
+    border: 1px solid rgba(212,175,106,.55);
+    background: rgba(0,20,14,.5);
+}
+.atelier-page .new:hover, .atelier-page .atelier-secondary:hover {
+    filter: brightness(1.12);
+    box-shadow: 0 4px 18px rgba(212,175,106,.18);
+}
+.atelier-page .atelier-empty-mark, .atelier-page .atelier-secondary { display: none; }
+.atelier-page .vault:has(#designs:empty) .atelier-toolbar {
+    align-self: center;
+    width: min(100%, 720px);
+    margin-inline: auto;
+    padding: clamp(26px,4vw,48px) clamp(18px,4vw,48px);
+    flex-direction: column;
+    text-align: center;
+    gap: 18px;
+    border: 1px solid rgba(212,175,106,.42);
+    border-radius: 16px;
+    background: rgba(0,24,17,.45);
+}
+.atelier-page .vault:has(#designs:empty) .atelier-empty-mark {
+    display: block;
+    width: 38px;
+    height: 38px;
+    stroke-width: 1.2;
+    color: var(--gold-primary);
+}
+.atelier-page .vault:has(#designs:empty) .atelier-secondary { display: inline-flex; }
+.atelier-page #designs {
+    display: grid;
+    grid-template-columns: repeat(4,minmax(0,1fr));
+    gap: clamp(12px,1vw,20px);
+    margin-top: 22px;
+}
+.atelier-page #designs:empty { display: none; }
+.atelier-page #designs article {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid rgba(224,190,119,.58);
+    border-radius: 13px;
+    background: #03241c;
+    box-shadow: 0 10px 28px rgba(0,0,0,.26);
+    transition: border-color .3s,box-shadow .3s;
+    animation: cardEntrance .65s both;
+}
+.atelier-page #designs article:hover {
+    border-color: #ffe5a3;
+    box-shadow: 0 12px 28px rgba(0,0,0,.3);
+}
+.atelier-page #designs article img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: contain;
+    background: #03251d;
+    display: block;
+}
+.atelier-page #designs article section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: clamp(12px,1.25vw,20px);
+    gap: 6px;
+}
+.atelier-page #designs small {
+    color: var(--gold-primary);
+    font: 500 11px/1.4 var(--font-body);
+    letter-spacing: .07em;
+}
+.atelier-page #designs h2 {
+    margin: 0;
+    font: 500 clamp(25px,1.9vw,34px)/1.1 var(--font-brand);
+    overflow-wrap: anywhere;
+    color: var(--ivory);
+}
+.atelier-page #designs p {
+    color: var(--text-muted);
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+.atelier-page #designs strong { color: var(--gold-light); font-size: 16px; }
+.atelier-page #designs footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding-top: 14px;
+    margin-top: auto;
+    font-size: 13px;
+}
+.atelier-page #designs button {
+    border: 0;
+    background: transparent;
+    color: var(--gold-light);
+    padding: 8px 0;
+}
+.atelier-page #designs button:hover { text-decoration: underline; }
+.atelier-page #designs [hidden] { display: none !important; }
+@media (max-width:1100px) {
+    .atelier-page #designs { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:600px) {
+    .atelier-page .atelier-toolbar { flex-direction: column; text-align: center; }
+    .atelier-page #designs { grid-template-columns: 1fr; }
+}
+
+
+
+
+/* Premium Atelier action buttons */
+
+.atelier-page #designs article footer {
+    display: flex !important;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.atelier-page #designs article footer > button:not([hidden]) {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 10px 13px !important;
+    border-radius: 999px !important;
+    font-family: "Manrope", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.atelier-page #designs article footer > button:first-of-type {
+    background: linear-gradient(145deg, #10392e, #08231d) !important;
+    border: 1px solid #bda16a !important;
+    color: #ead5a0 !important;
+}
+
+.atelier-page #designs article footer > button:first-of-type:hover {
+    background: #21483a !important;
+    border-color: #f5d99b !important;
+    box-shadow: 0 0 15px #c9a65b26;
+    transform: translateY(-2px);
+}
+
+.atelier-page #designs article footer > button:last-of-type {
+    background: rgba(147, 65, 65, 0.08) !important;
+    border: 1px solid #946d68 !important;
+    color: #dfb6ac !important;
+}
+
+.atelier-page #designs article footer > button:last-of-type:hover {
+    background: rgba(147, 65, 65, 0.25) !important;
+    border-color: #dfb6ac !important;
+    box-shadow: 0 0 12px #b76e7926;
+    transform: translateY(-2px);
+}
+
+.atelier-page #designs article footer > button[hidden] {
+    display: none !important;
+}
+
+.atelier-page #designs article footer > button:focus-visible {
+    outline: 2px solid #e8cd91;
+    outline-offset: 3px;
+}
+

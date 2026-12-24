@@ -1,0 +1,321 @@
+/* VALÉORIN — category collections use the same frame as the rings catalogue. */
+body.category-collections {
+    --line: rgba(222,184,109,.57);
+    --champagne: #f7d990;
+}
+#ear.category-catalogue, #neck.category-catalogue {
+    width:94.5%; max-width:none;
+    margin:0 auto;
+    padding:clamp(16px,2.4vh,32px) 0 48px;
+    font-family:var(--font-body);
+}
+#ear.category-catalogue > .collections-title,
+#neck.category-catalogue > .collections-title {
+    display:flex; align-items:center; justify-content:center;
+    gap:.2em; margin:0 0 12px;
+    font:500 clamp(48px,4.45vw,80px)/1.08 var(--font-brand);
+    letter-spacing:-.025em; color:#fff4de;
+}
+.category-catalogue > .collections-title em { font-weight:400; color:#fff4de; }
+#ear.category-catalogue #filters,
+#neck.category-catalogue #refine {
+    display:block; margin:28px 0 0; padding:0;
+    border:0; border-radius:0; background:none;
+}
+#ear.category-catalogue :is(.collection-toolbar,.category-extra),
+#neck.category-catalogue :is(.collection-toolbar,.category-extra) {
+    display:flex; align-items:center; justify-content:flex-start;
+    flex-wrap:wrap; gap:10px 16px; padding:10px 18px;
+    border:1px solid var(--line); border-radius:18px;
+    background:linear-gradient(105deg,#00150ec9,#00312299,#00160fc9);
+}
+#ear.category-catalogue .category-extra, #neck.category-catalogue .category-extra { margin-top:10px; }
+.category-catalogue [hidden] { display:none !important; }
+#ear.category-catalogue .collection-toolbar :is(select,button),
+#neck.category-catalogue .collection-toolbar :is(select,button),
+#ear.category-catalogue .category-extra :is(select,input,button),
+#neck.category-catalogue .category-extra :is(select,input,button) {
+    font:500 clamp(14px,1vw,18px)/1.4 var(--font-body);
+    color:var(--white); cursor:pointer; min-width:0; width:auto;
+    max-width:100%; min-height:44px; padding:8px 16px;
+    border:1px solid transparent; border-radius:24px;
+    background:transparent; margin:0;
+}
+#ear.category-catalogue #categoryFilter, #neck.category-catalogue #categoryFilter {
+    border-color:var(--line); min-width:135px;
+}
+#ear.category-catalogue .category-extra :is(select,input,button),
+#neck.category-catalogue .category-extra :is(select,input,button) {
+    background:#021d15; border-color:rgba(172,144,92,.55);
+}
+.category-catalogue .collection-toolbar .category-spacer { flex:1; min-width:0; }
+#ear.category-catalogue .ring-switch.quickRose {
+    display:flex; flex-wrap:wrap; align-items:center; justify-content:flex-start;
+    gap:0; margin:0; border-radius:32px; border:1px solid var(--line); background:#00150f;
+    min-width:0;
+}
+#ear.category-catalogue .ring-switch.quickRose button {
+    border:1px solid transparent; margin:0; padding-inline:clamp(12px,1.4vw,24px);
+}
+#ear.category-catalogue .ring-switch.quickRose [aria-pressed="true"] {
+    color:#1b1206; font-weight:700; background:var(--gradient-gold);
+    box-shadow:inset 0 1px 2px #fff4ccaa;
+}
+#ear.category-catalogue .ring-switch.quickRose [aria-pressed="false"] {
+    color:var(--white);
+}
+#ear.category-catalogue #finder {
+    display:flex; flex-wrap:wrap; align-items:center; gap:8px;
+    width:auto; border:0; background:none; padding:0; margin:0;
+}
+#ear.category-catalogue #finder > label:first-child {
+    font:italic 18px var(--font-brand); color:var(--gold-light); margin:0;
+}
+#ear.category-catalogue #shop {display:flex;align-items:center;gap:8px;}
+.category-catalogue #quote:empty { display:none; }
+#neck.category-catalogue .collection-toolbar label,
+#neck.category-catalogue .category-extra label {
+    font:inherit; display:inline-flex;align-items:center;gap:8px;
+}
+#ear.category-catalogue .shared-budget-bar,
+#neck.category-catalogue .shared-budget-bar {
+    display:flex; flex-wrap:wrap; align-items:center; gap:10px;
+    margin:16px auto 8px; padding:14px 18px;
+    background:linear-gradient(115deg,#0b3529,#021e17);
+    border:1px solid #bb9c5a78; border-radius:16px;
+    color:#f5dfae; font:14px var(--font-body);
+    overflow:visible;
+}
+#ear.category-catalogue .shared-budget-bar label,
+#neck.category-catalogue .shared-budget-bar label {
+    font:italic 24px Georgia,serif; margin-right:5px; white-space:nowrap;
+}
+#ear.category-catalogue .shared-budget-bar :is(input,button,select),
+#neck.category-catalogue .shared-budget-bar :is(input,button,select) {
+    background:#021d15;color:#f9e6bd;border:1px solid #ac905c99;border-radius:24px;
+    font:inherit;padding:10px 15px;min-height:42px;cursor:pointer;
+    width:auto;max-width:100%; margin:0;white-space:normal;
+}
+#ear.category-catalogue .shared-budget-bar input,
+#neck.category-catalogue .shared-budget-bar input {
+    width:155px; cursor:text; color:#fff;
+}
+#ear.category-catalogue .shared-budget-bar input::placeholder,
+#neck.category-catalogue .shared-budget-bar input::placeholder {color:#b4c1b6;}
+#ear.category-catalogue .shared-budget-bar :is(.catalogue-find,[aria-pressed=true]),
+#neck.category-catalogue .shared-budget-bar :is(.catalogue-find,[aria-pressed=true]) {
+    background:linear-gradient(110deg,#c19a54,#ffebbb);color:#241a0b;
+}
+.category-catalogue .budget-unit {
+    width:100%;color:#cad8cd;font-size:12px;line-height:1.6;
+}
+.category-catalogue .earInfo {margin:12px 0;gap:6px 20px;}
+#ear.category-catalogue .earInfo p {margin:0;color:var(--text-muted);}
+#neck.category-catalogue :is(#notice,#results) {color:var(--text-muted);margin:12px 0;}
+#ear.category-catalogue #pairs,
+#neck.category-catalogue #catalog {
+    display:grid; grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:clamp(12px,1vw,22px); margin-top:18px;
+}
+#ear.category-catalogue #pairs > button,
+#neck.category-catalogue #catalog > button {
+    display:flex; flex-direction:column; align-items:stretch; justify-content:flex-start;
+    position:relative; isolation:isolate; overflow:hidden; min-width:0;
+    border-radius:14px; border:1px solid var(--line);
+    background:#00130d; padding:0 0 14px; gap:0; text-align:left;
+    transition:border-color .4s,box-shadow .4s;
+}
+#ear.category-catalogue #pairs > button:hover,
+#neck.category-catalogue #catalog > button:hover {
+    border-color:#f5d88c; box-shadow:0 5px 20px #d8ac511f; transform:none;
+}
+/* Taller jewellery photos keep their entire composition visible. */
+#ear.category-catalogue #pairs img, #neck.category-catalogue #catalog img {
+    display:block; width:100%; height:auto; aspect-ratio:1;
+    object-fit:contain; background:#001710; transform:none; transition:none;
+}
+#ear.category-catalogue #pairs small, #neck.category-catalogue #catalog small {
+    color:var(--gold-primary); font:500 12px/1.45 var(--font-body);
+    margin:12px 5% 0; padding:0;
+}
+#ear.category-catalogue #pairs b, #neck.category-catalogue #catalog b {
+    font:italic 500 clamp(22px,1.9vw,38px)/1.05 var(--font-brand);
+    color:#fff5df; margin:6px 11% 8px 5%; overflow-wrap:anywhere;
+}
+#ear.category-catalogue #pairs span, #neck.category-catalogue #catalog span {
+    color:var(--text-muted); font:500 13px/1.5 var(--font-body);
+    margin: auto 5% 0; overflow-wrap:anywhere;
+}
+#ear.category-catalogue #pairs > button::after,
+#neck.category-catalogue #catalog > button::after {
+    content:"↗"; position:absolute; right:5%; bottom:43px;
+    font:500 20px/1 var(--font-body); color:var(--champagne); pointer-events:none;
+}
+.category-catalogue select option { background:#002016; color:var(--ivory); }
+@media(max-width:1100px) {
+    #ear.category-catalogue #pairs,#neck.category-catalogue #catalog {grid-template-columns:repeat(2,minmax(0,1fr))}
+    #ear.category-catalogue .collection-toolbar,#neck.category-catalogue .collection-toolbar {justify-content:center;gap:8px}
+    .category-catalogue .category-spacer{display:none}
+}
+@media(max-width:650px) {
+    #ear.category-catalogue,#neck.category-catalogue {width:92%}
+    #ear.category-catalogue > .collections-title,#neck.category-catalogue > .collections-title {font-size:clamp(34px,9vw,48px)}
+    #ear.category-catalogue #pairs,#neck.category-catalogue #catalog {grid-template-columns:1fr}
+    #ear.category-catalogue .ring-switch.quickRose {width:100%;justify-content:center;}
+    #ear.category-catalogue .ring-switch.quickRose button {font-size:13px;padding:6px 10px;min-height:36px}
+    #ear.category-catalogue .shared-budget-bar,#neck.category-catalogue .shared-budget-bar {gap:7px;padding:12px}
+    #ear.category-catalogue .shared-budget-bar label,#neck.category-catalogue .shared-budget-bar label {width:100%}
+    #ear.category-catalogue .shared-budget-bar :is(button,select),#neck.category-catalogue .shared-budget-bar :is(button,select) {font-size:12px;padding:8px 10px}
+    #ear.category-catalogue .shared-budget-bar input,#neck.category-catalogue .shared-budget-bar input {flex:1;min-width:110px;font-size:16px}
+}
+
+/* VALÉORIN — compact category controls v2 */
+/* The original category pages assigned every form button an 80px flex basis.
+   Keep whole labels together and let the surrounding row wrap when required. */
+#ear.category-catalogue #filters .collection-toolbar,
+#neck.category-catalogue #refine .collection-toolbar {
+    gap: 8px 14px;
+    padding: 10px 18px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+#ear.category-catalogue #filters .collection-toolbar > *,
+#neck.category-catalogue #refine .collection-toolbar > * {
+    flex: 0 0 auto;
+    min-width: 0;
+    max-width: 100%;
+}
+#ear.category-catalogue #filters .collection-toolbar > .category-spacer,
+#neck.category-catalogue #refine .collection-toolbar > .category-spacer {
+    flex: 1 1 0;
+}
+#ear.category-catalogue #filters .collection-toolbar > .ring-switch.quickRose {
+    display: flex;
+    flex: 0 0 auto;
+    width: max-content;
+    max-width: 100%;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0;
+    padding: 0;
+    margin: 0;
+    border-radius: 32px;
+}
+#ear.category-catalogue #filters .collection-toolbar .quickRose > button {
+    flex: 0 0 auto;
+    width: auto;
+    max-width: none;
+    white-space: nowrap;
+    padding: 9px clamp(12px, 1.15vw, 19px);
+    min-height: 44px;
+    line-height: 1.25;
+    font-size: clamp(13px, .95vw, 16px);
+}
+#ear.category-catalogue #filters .collection-toolbar > #categoryFilter,
+#neck.category-catalogue #refine .collection-toolbar > #categoryFilter {
+    flex: 0 0 auto;
+    width: auto;
+    min-width: 135px;
+}
+#ear.category-catalogue #filters .collection-toolbar > :is(#stone,#metal),
+#neck.category-catalogue #refine .collection-toolbar > :is(#stone,#metal) {
+    flex: 0 1 auto;
+    width: auto;
+    min-width: 115px;
+    max-width: min(210px, 100%);
+    text-overflow: ellipsis;
+}
+#neck.category-catalogue #refine .category-neck-style {
+    flex: 0 1 auto;
+    max-width: min(265px, 100%);
+}
+#neck.category-catalogue #refine .category-neck-style select {
+    max-width: 100%;
+}
+#ear.category-catalogue #filters .collection-toolbar > button,
+#neck.category-catalogue #refine .collection-toolbar > button {
+    flex: 0 0 auto;
+    white-space: nowrap;
+}
+#ear.category-catalogue #filters .shared-budget-bar,
+#neck.category-catalogue #refine .shared-budget-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 12px 0 8px;
+    padding: 12px 18px;
+    overflow: visible;
+}
+#ear.category-catalogue #filters .shared-budget-bar > :is(button,select),
+#neck.category-catalogue #refine .shared-budget-bar > :is(button,select) {
+    flex: 0 0 auto;
+    width: auto;
+    max-width: 100%;
+    min-height: 42px;
+    white-space: nowrap;
+    font-size: 13px;
+    padding: 9px 12px;
+    line-height: 1.4;
+}
+#ear.category-catalogue #filters .shared-budget-bar > input,
+#neck.category-catalogue #refine .shared-budget-bar > input {
+    flex: 0 1 155px;
+    width: 155px;
+    min-width: 115px;
+    max-width: 100%;
+}
+#ear.category-catalogue #filters .shared-budget-bar > .budget-unit,
+#neck.category-catalogue #refine .shared-budget-bar > .budget-unit {
+    flex: 0 0 100%;
+    width: 100%;
+    margin: 0;
+}
+#ear.category-catalogue #filters .category-extra button,
+#neck.category-catalogue #refine .category-extra button {
+    flex: 0 0 auto;
+    white-space: nowrap;
+}
+@media (max-width: 1100px) {
+    #ear.category-catalogue #filters .collection-toolbar,
+    #neck.category-catalogue #refine .collection-toolbar {
+        justify-content: flex-start;
+        padding: 10px 12px;
+        gap: 8px;
+    }
+    #ear.category-catalogue #filters .collection-toolbar > .category-spacer,
+    #neck.category-catalogue #refine .collection-toolbar > .category-spacer {
+        display: none;
+    }
+}
+@media (max-width: 650px) {
+    #ear.category-catalogue #filters .collection-toolbar > .ring-switch.quickRose {
+        flex: 0 1 auto;
+        width: 100%;
+        flex-wrap: wrap;
+        border-radius: 18px;
+    }
+    #ear.category-catalogue #filters .collection-toolbar .quickRose > button {
+        padding: 7px 10px;
+        min-height: 36px;
+        font-size: 13px;
+    }
+    #ear.category-catalogue #filters .collection-toolbar > #categoryFilter,
+    #neck.category-catalogue #refine .collection-toolbar > #categoryFilter {
+        width: 100%;
+    }
+    #ear.category-catalogue #filters .shared-budget-bar,
+    #neck.category-catalogue #refine .shared-budget-bar {
+        padding: 12px;
+        gap: 7px;
+    }
+    #ear.category-catalogue #filters .shared-budget-bar > label,
+    #neck.category-catalogue #refine .shared-budget-bar > label {
+        width: 100%;
+    }
+    #ear.category-catalogue #filters .shared-budget-bar > input,
+    #neck.category-catalogue #refine .shared-budget-bar > input {
+        flex: 1 1 125px;
+    }
+}

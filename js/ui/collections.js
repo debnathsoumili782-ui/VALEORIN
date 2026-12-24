@@ -397,6 +397,10 @@
 
     /* Jewellery Specifications */
 
+    if(cap!==null&&prices.has(item)){
+        const q=prices.get(item);
+        find(".preview-description").append(document.createElement("br"),money(q.total)+" · "+q.label+" · Full design");
+    }
     const specs = find(".preview-specs");
 
     const specifications = [
@@ -711,6 +715,60 @@
        DYNAMIC JEWELLERY CARDS
        ========================================= */
 
+    const form=byId('budgetBar'),amount=byId('budgetMax'),sort=byId('budgetSort'),hint=byId('budgetNote');
+    const money=n=>'₹'+n.toLocaleString('en-IN');
+    let cap=null,generation=0,prices=new Map(),loading=false,failed=false;
+    function clearBudget(){
+        generation++;amount.setCustomValidity('');cap=null;amount.value='';sort.value='high';loading=failed=false;
+        hint.textContent='Choose a maximum for one ring or a complete stack.';
+        try{sessionStorage.removeItem('valeorin.cap')}catch{}
+    }
+    async function calculate(){
+        if(cap===null||!catalogues.has(currentType))return;
+        const token=++generation;
+        loading=true;failed=false;prices=new Map();render();
+        hint.textContent='Checking metal rates and ring measurements…';
+        try{
+            const engine=await import('../studio/budget-model.js?v=bridal100');
+            const rates=await engine.rates();
+            const items=catalogues.get(currentType);
+            let last=performance.now();
+            for(const item of items){
+                if(token!==generation)return;
+                try{prices.set(item,engine.price(item,rates))}catch(error){console.warn(item.id,error)}
+                if(performance.now()-last>22){
+                    hint.textContent='Checking designs · '+prices.size+' / '+items.length;
+                    await new Promise(resolve=>setTimeout(resolve,10));last=performance.now();
+                }
+            }
+            if(token!==generation)return;
+            if(!prices.size)throw Error('No estimates');
+            const missing=items.length-prices.size;
+            hint.textContent='Up to '+money(cap)+' · Default size 17.3 mm · Whole design · Stones and labour estimated · Tax and delivery excluded.'+(missing?' '+missing+' unpriced designs hidden.':'');
+        }catch(e){
+            if(token!==generation)return;
+            failed=true;console.error(e);hint.textContent='Prices unavailable. Retry Find designs or clear the budget.';
+        }
+        loading=false;render();
+    }
+    function applyCap(){
+        const raw=amount.value.trim().replace(/^₹\s*/,'');
+        if(!raw){clearBudget();render();return}
+        const n=Number(raw.replaceAll(',',''));
+        if(!/^(?:\d+|\d{1,3}(?:,\d{2})*,\d{3})$/.test(raw)||!Number.isSafeInteger(n)||n<1){
+            amount.setCustomValidity('Enter a positive amount, e.g. 50000 or 1,00,000.');amount.reportValidity();return
+        }
+        cap=n;amount.value=n.toLocaleString('en-IN');
+        try{sessionStorage.setItem('valeorin.cap',String(cap))}catch{}
+        calculate();
+    }
+    form.onsubmit=e=>{e.preventDefault();applyCap()};
+    amount.oninput=()=>amount.setCustomValidity('');
+    form.querySelectorAll('[data-cap]').forEach(b=>b.onclick=()=>{amount.setCustomValidity('');amount.value=b.dataset.cap;applyCap()});
+    byId('budgetReset').onclick=()=>{clearBudget();render()};
+    sort.onchange=()=>render();
+    try{const n=Number(sessionStorage.getItem('valeorin.cap'));if(Number.isSafeInteger(n)&&n>0){cap=n;amount.value=n.toLocaleString('en-IN')}}catch{}
+
     function render() {
 
         const items = catalogues.get(currentType);
@@ -723,10 +781,12 @@
             select => select.value
         );
 
-        const visible = items.filter(
-            item => matches(item, filters)
-        );
-
+        if(cap!==null&&(loading||failed)){
+            grid.replaceChildren();status.textContent=loading?'Calculating estimates…':'';return;
+        }
+        const matchesNow=items.filter(item=>matches(item,filters));
+        const visible=cap===null?matchesNow:matchesNow.filter(item=>prices.get(item)?.total<=cap)
+          .sort((a,b)=>(prices.get(a).total-prices.get(b).total)*(sort.value==='low'?1:-1));
         const cards = document.createDocumentFragment();
 
 
@@ -745,6 +805,11 @@
             );
 
             name.textContent = item.name;
+            if(cap!==null){
+                const tag=document.createElement('span'),q=prices.get(item);
+                tag.className='budgetTag';tag.textContent=money(q.total)+' · '+q.label;
+                card.querySelector('.design-card').append(tag);
+            }
 
 
             /* Jewellery Preview Link */
@@ -833,7 +898,11 @@
 
         /* Results Status */
 
-        if (visible.length === 0) {
+        if(cap!==null){
+            const cheapest=Math.min(...matchesNow.map(x=>prices.get(x)?.total??Infinity));
+            status.textContent=visible.length?visible.length+' of '+items.length+' designs within '+money(cap):
+                Number.isFinite(cheapest)?'No designs within '+money(cap)+'. Lowest matching estimate: '+money(cheapest):'No priced designs match these filters.';
+        }else if (visible.length === 0) {
 
             status.textContent =
                 "No matching designs. Try clearing your filters.";
@@ -931,7 +1000,7 @@
 
         });
 
-        render();
+        if(cap!==null)calculate();else         render();
 
     }
 
@@ -1089,6 +1158,7 @@
     /* Clear All Filters */
 
     byId("clearFilters").onclick = () => {
+        clearBudget();
 
         selects.forEach(select => {
 

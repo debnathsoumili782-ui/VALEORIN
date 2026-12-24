@@ -1,9 +1,11 @@
+/* VALEORIN HINGED */
+const locketMode = new URLSearchParams(location.search).has('locket');
 /* =========================================
    VALÉORIN — 3D STUDIO APPLICATION
    ========================================= */
 
 import { initLibrary } from "./library.js?v=stones2";
-import { connectStack } from "./stack-manager.js?v=stack360";
+import { connectStack } from "./stack-manager.js?v=flux1";
 import { createDiamondGlow } from
     "../lighting/diamond-glow.js";
 
@@ -200,6 +202,30 @@ async function initializeEngine() {
            FIRST PARAMETRIC GOLD RING
            ================================= */
 
+        if (locketMode) {
+            const {connectLocket} = await import("./lockets.js?v=ks24");
+            const locket = await connectLocket(studio);
+            emptyState.hidden = true;
+            studio.ready = true;
+            const timer = new THREE.Clock();
+            studio.renderer.setAnimationLoop(() => {
+                const dt = Math.min(timer.getDelta(), 0.1);
+                locket.tick(dt);
+                studio.controls.update(dt);
+                studio.renderer.render(studio.scene, studio.camera);
+            });
+            window.addEventListener("pagehide", event => {
+                if(event.persisted)return;
+                studio.renderer.setAnimationLoop(null);
+                cleanupToolbar();
+                cleanupResize();
+                studio.controls.dispose();
+                locket.dispose();
+                studio.lighting.dispose();
+                rendererModule.disposeRenderer(studio.renderer);
+            });
+            return;
+        }
         const ring = ringModule.createRing({
 
             innerDiameterMm: 17.3,
@@ -432,7 +458,7 @@ async function startStudio() {
 
     await Promise.allSettled([
 
-        initLibrary().catch(error => {
+        (locketMode ? Promise.resolve() : initLibrary()).catch(error => {
 
             console.error(
                 "Library initialization failed:",

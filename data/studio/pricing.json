@@ -1,0 +1,22 @@
+{
+  "notice": "Illustrative INR rates only. Replace with jeweller-approved inputs before quoting.",
+  "metals": {
+    "Yellow Gold":{"14K":[6000,13.2],"18K":[7800,15.5],"22K":[9500,17.7]},
+    "Rose Gold":{"14K":[6100,13.4],"18K":[7900,15.2],"22K":[9600,17.6]},
+    "White Gold":{"14K":[6200,13.5],"18K":[8000,15.7]},
+    "Platinum":{"950":[4200,20.5]},
+    "Silver":{"925":[120,10.3]},
+    "Black Titanium":{"Titanium":[180,4.5]}
+  },
+  "metalUnits":["INR per gram","model density in g/cm3"],
+  "stoneINRAt6mm":{
+    "Diamond":85000,"Pink Diamond":155000,"Blue Diamond":165000,
+    "Yellow Diamond":110000,"Black Diamond":32000,"Champagne Diamond":68000,
+    "Emerald":38000,"Ruby":43000,"Blue Sapphire":36000,"Pink Sapphire":31000,
+    "Yellow Sapphire":22000,"White Sapphire":12000,"Padparadscha Sapphire":52000,
+    "Aquamarine":8500,"Morganite":7000,"Amethyst":1800,"Citrine":1500,
+    "Rose Quartz":900,"Jade":4200,"Garnet":2900,"Tanzanite":21000,
+    "Blue Topaz":2300,"Peridot":2500,"Moissanite":10500,"Opal":6200,"Pearl":3600
+  },
+  "makingMinimum":850,"makingFraction":0.12,"settingPerStone":90,"engravingPerRing":450
+}

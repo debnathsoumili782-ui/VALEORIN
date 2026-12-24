@@ -1,0 +1,10 @@
+#budgetBar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:16px auto 8px;padding:14px 18px;background:linear-gradient(115deg,#0b3529,#021e17);border:1px solid #bb9c5a78;border-radius:16px;color:#f5dfae;font:14px Manrope,Arial,sans-serif}
+#budgetBar label{font:italic 24px Georgia,serif;margin-right:5px}
+#budgetBar input,#budgetBar button,#budgetBar select{background:#021d15;color:#f9e6bd;border:1px solid #ac905c99;border-radius:24px;font:inherit;padding:10px 15px;min-height:42px;cursor:pointer}
+#budgetBar input{width:155px;cursor:text;color:white}
+#budgetBar input::placeholder{color:#b4c1b6}
+#budgetBar button:hover,#budgetBar [type=submit]{background:linear-gradient(110deg,#c19a54,#ffebbb);color:#241a0b}
+#budgetBar small{width:100%;color:#cad8cd;font-size:12px;line-height:1.6}
+#budgetBar :focus-visible{outline:2px solid #ffe8ad;outline-offset:2px}
+.budgetTag{display:block;color:#ffe4a6;background:#05271d;border-top:1px solid #bbaa6755;padding:11px 5%;font:600 14px Manrope,Arial,sans-serif}
+@media(max-width:650px){#budgetBar{gap:7px;padding:12px}#budgetBar label{width:100%}#budgetBar button,#budgetBar select{font-size:12px;padding:8px 10px}#budgetBar input{flex:1;min-width:110px;font-size:16px}}

@@ -1,3 +1,4 @@
+import {buildCoutureBridal} from "./bridal-couture.js?v=optics3";
 import * as T from "three";
 import {ConvexGeometry} from "three/addons/geometries/ConvexGeometry.js";
 import {createMetalMaterial} from "../materials/metal.js";
@@ -49,6 +50,7 @@ export function bridalPart(item,i){
  build(part);return part;
 }
 export function build(part){
+ if(part.source?.coutureBridal)return buildCoutureBridal(part);
  const {source:b,main,mm,scale,metal,mesh}=part;
  const design=b.design.toLowerCase(),width=main?1.78:1.64;
  const r=mm/2, trig=a=>Math.acos(T.MathUtils.clamp(Math.cos(a),-1,1));

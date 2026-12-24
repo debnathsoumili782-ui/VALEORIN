@@ -16,7 +16,16 @@
     <link rel="stylesheet" href="../css/collections.css">
     <link rel="stylesheet" href="../css/design-preview.css">
     <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
-    <script defer src="../js/ui/collections.js?v=stack360"></script>
+    <link rel="stylesheet" href="../css/budget.css">
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+        }
+    }
+    </script>
+    <script defer src="../js/ui/collections.js?v=bridal100"></script>
 </head>
 <body class="collections-page">
     <header class="site-header">
@@ -39,24 +48,9 @@
             <span class="gold-text">The</span> <em>Collections</em>
             <i data-lucide="sparkle" aria-hidden="true"></i>
         </h1>
-        <div class="collection-tools" role="group" aria-label="Collection tools">
-            <button type="button" data-view="browse" aria-pressed="true" aria-controls="browsePanel"><i data-lucide="gallery-horizontal"></i> Browse Designs</button>
-            <button type="button" data-view="stack" aria-pressed="false" aria-controls="stackPanel" disabled><i data-lucide="layers"></i> Build Your Stack</button>
-            <button type="button" data-view="inspiration" aria-pressed="false" aria-controls="inspirationPanel" disabled><i data-lucide="image-up"></i> Design from Inspiration</button>
-            <button type="button" data-view="cost" aria-pressed="false" aria-controls="costPanel" disabled><i data-lucide="calculator"></i> Cost Estimator</button>
-        </div>
-
-        <section id="browsePanel" aria-label="Browse designs">
+        <section style="margin-top:28px" id="browsePanel" aria-label="Browse designs">
             <div class="collection-toolbar">
-                <select id="categoryFilter" aria-label="Jewellery category">
-                    <option value="rings">Rings</option>
-                    <option disabled>Earrings</option>
-                    <option disabled>Necklaces</option>
-                    <option disabled>Bracelets</option>
-                    <option disabled>Bangles</option>
-                    <option disabled>Pendants</option>
-                    <option disabled>Brooches</option>
-                </select>
+                <select id="categoryFilter" aria-label="Jewellery category"><option value="rings" selected>Rings</option><option value="earrings">Earrings</option><option value="necklaces">Necklaces</option><option value="bracelets">Bracelets</option><option value="bangles">Bangles</option><option value="pendants">Pendants</option><option value="brooches">Brooches</option></select>
                 <div class="ring-switch" role="group" aria-label="Ring type">
                     <button type="button" data-type="single" data-source="../data/collections/rings.json" aria-pressed="true">Single Rings</button>
                     <button type="button" data-type="stacks" data-source="../data/collections/stacks.json" aria-pressed="false">Ring Stacks</button>
@@ -70,15 +64,22 @@
                 <select id="cutFilter" aria-label="Stone cut"><option value="">All cuts</option></select>
                 <button type="button" id="clearFilters">Clear filters</button>
             </div>
+            <form id="budgetBar">
+                <label for="budgetMax">Your budget</label>
+                <input id="budgetMax" type="text" inputmode="numeric" placeholder="₹ Maximum" maxlength="16" aria-label="Maximum budget in rupees">
+                <button type="submit">Find designs</button>
+                <button type="button" data-cap="25000">₹25,000</button>
+                <button type="button" data-cap="50000">₹50,000</button>
+                <button type="button" data-cap="100000">₹1 lakh</button>
+                <select id="budgetSort" aria-label="Sort within budget"><option value="high">Closest to budget</option><option value="low">Lowest price first</option></select>
+                <button type="button" id="budgetReset">Clear budget</button>
+                <small role="status" id="budgetNote">Choose a maximum for one ring or a complete stack.</small>
+            </form>
             <p id="catalogueStatus" role="status"></p>
             <noscript>Enable JavaScript to browse the collection.</noscript>
             <div id="designGrid" class="design-grid"></div>
         </section>
 
-        <!-- Enable each tool only when its controls are implemented. -->
-        <section id="stackPanel" hidden aria-label="Build your stack"></section>
-        <section id="inspirationPanel" hidden aria-label="Design from inspiration"></section>
-        <section id="costPanel" hidden aria-label="Cost estimator"></section>
     </main>
 
     <!-- The catalogue script will populate one copy per design. -->
@@ -97,5 +98,6 @@
     <script>
         document.addEventListener("DOMContentLoaded", () => window.lucide?.createIcons());
     </script>
+<script src="../js/ui/category-catalogue.js?v=collection-match1"></script>
 </body>
 </html>

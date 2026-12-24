@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Necklaces | VALÉORIN</title>
+    <meta name="description" content="Explore 120 necklace designs.">
+    <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Manrope:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+<link rel="stylesheet" href="../css/necklaces.css?v=detail3"><script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script><script type="module" src="../js/ui/necklaces.js?v=collection-match1"></script><link rel="stylesheet" href="../css/collections.css">
+<link rel="stylesheet" href="../css/category-catalogue.css?v=collection-compact2">
+</head>
+<body class="collections-page category-collections">
+    <header class="site-header">
+        <a href="../index.html" class="brand-logo">
+            <span class="brand-name gold-text">VALÉORIN</span>
+            <span class="brand-tagline">The Art of Precision</span>
+        </a>
+        <nav class="navigation" aria-label="Main navigation">
+            <a href="../index.html" class="nav-link"><i data-lucide="house"></i><span>Home</span></a>
+            <a href="explore.html" class="nav-link"><i data-lucide="compass"></i><span>Explore</span></a>
+            <a href="collections.html" class="nav-link active" aria-current="page"><i data-lucide="layout-grid"></i><span>Collections</span></a>
+            <a href="studio.html" class="nav-link"><i data-lucide="gem"></i><span>Studio</span></a>
+            <a href="atelier.html" class="nav-link"><i data-lucide="bookmark"></i><span>My Atelier</span></a>
+        </nav>
+    </header>
+
+<main id="neck" class="collections-main category-catalogue" data-catalogue-category="necklaces"><h1 class="collections-title">
+            <i data-lucide="sparkle" aria-hidden="true"></i>
+            <span class="gold-text">The</span> <em>Collections</em>
+            <i data-lucide="sparkle" aria-hidden="true"></i>
+        </h1>
+<form id="refine" class="catalogue-filter-form" aria-label="Filter necklaces">
+<div class="collection-toolbar">
+<select id="categoryFilter" aria-label="Jewellery category"><option value="rings">Rings</option><option value="earrings">Earrings</option><option value="necklaces" selected>Necklaces</option><option value="bracelets">Bracelets</option><option value="bangles">Bangles</option><option value="pendants">Pendants</option><option value="brooches">Brooches</option></select>
+<div class="category-neck-style"><select aria-label="Style" id="style"><option value="">All styles</option></select></div>
+<span class="category-spacer"></span>
+<select aria-label="Gemstone" id="stone"><option value="">All stones</option></select><select aria-label="Metal" id="metal"><option value="">All metals</option></select>
+<button type="button" id="categoryExtraToggle" aria-expanded="false" aria-controls="categoryExtra"><i data-lucide="sliders-horizontal" aria-hidden="true"></i> Filters</button>
+</div>
+<div id="categoryExtra" class="category-extra" hidden><select aria-label="Gold purity" id="purity"><option value="">As shown</option><option>18K</option><option selected>22K</option><option value="Y18">18K Yellow Gold</option><option value="Y22">22K Yellow Gold</option></select><select aria-label="Weight" id="weight"><option value="">All weights</option><option>Under 10 g</option><option>10 – 30 g</option><option>Over 30 g</option></select><select id="sizeFilter" aria-label="Necklace length"><option value="">Necklace length</option><option value="short">Up to 40 cm</option><option value="mid">Over 40–50 cm</option><option value="long">Over 50 cm</option></select><button type="reset">Clear filters</button></div>
+<div class="shared-budget-bar"><label for="budget">Your budget</label><input aria-label="Maximum necklace price" id="budget" inputmode="numeric" placeholder="Max price"><button type="button" class="catalogue-find">Find designs</button><button type="button" data-neck-budget="25000">₹25,000</button><button type="button" data-neck-budget="50000">₹50,000</button><button type="button" data-neck-budget="100000">₹1 lakh</button><select aria-label="Sort by" id="sort"><option>Collection order</option><option>Lowest price first</option><option>Highest price first</option></select><button type="button" data-neck-budget="">Clear budget</button><small class="budget-unit">Choose a maximum for one necklace. Filter by gold purity and necklace length.</small></div>
+</form>
+<p id="notice"></p><p id="results" role="status">Loading designs…</p>
+<button id="inspire" hidden>Browse designs above budget</button>
+<section aria-label="Necklaces" id="catalog"></section>
+<dialog id="jewel" aria-labelledby="title"><button id="close" aria-label="Close">×</button><section class="detailScroll"><figure><img alt=""></figure><div class="details"><small id="tag"></small><h2 id="title"></h2><p id="spec"></p><label class="karatRow">Gold purity<select id="compare"><option value="">As shown</option><option>18K</option><option selected>22K</option><option value="Y18">18K Yellow Gold</option><option value="Y22">22K Yellow Gold</option></select></label><dl id="bill"></dl><p id="sourceLine"></p><button type="button" id="sample">Save to My Atelier</button><div id="status22" role="status"></div><a id="openAtelier" href="atelier.html" hidden>View My Atelier →</a><details id="terms"><summary>How the estimate works</summary><p id="note"></p></details></div></section></dialog>
+</main><script src="../js/ui/category-catalogue.js?v=collection-match1"></script>
+</body></html>

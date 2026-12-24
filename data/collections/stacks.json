@@ -1662,5 +1662,2905 @@
       }
     ],
     "customization": []
+  },
+  {
+    "id": "bridal-49",
+    "name": "Aurelia Vow",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Oval-cut diamond engagement ring in yellow gold, paired with curved gold wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-49.webp",
+    "bands": [
+      {
+        "design": "Oval solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Oval"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6,
+          "h": 8,
+          "width": 1.75
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved gold wedding band",
+        "metal": "Yellow Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "curve",
+          "relief": 2.1,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-50",
+    "name": "Golden Époque",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Emerald-cut diamond engagement ring in yellow gold, paired with channel baguette wedding band and curved gold wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-50.webp",
+    "bands": [
+      {
+        "design": "Channel baguette wedding band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Baguette"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "baguette",
+          "relief": 0,
+          "width": 2.05
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Emerald solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Emerald"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 5.8,
+          "h": 8.3,
+          "width": 1.75
+        },
+        "position": "centre"
+      },
+      {
+        "design": "Curved gold wedding band",
+        "metal": "Yellow Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "curve",
+          "relief": 0.65,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-51",
+    "name": "Champagne Promise",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Cushion-cut champagne diamond engagement ring in yellow gold, paired with curved pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-51.webp",
+    "bands": [
+      {
+        "design": "Cushion solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Champagne Diamond",
+            "cut": "Cushion"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.9,
+          "h": 7.3,
+          "width": 1.75
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved pavé wedding band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "curve-pave",
+          "relief": 1.85,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-52",
+    "name": "Poire de Lumière",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Pear-cut diamond engagement ring in yellow gold, paired with chevron wedding band and pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-52.webp",
+    "bands": [
+      {
+        "design": "Chevron wedding band",
+        "metal": "Yellow Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "chevron",
+          "relief": 2.4,
+          "width": 1.6
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Pear solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Pear"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 5.8,
+          "h": 8.6,
+          "width": 1.75
+        },
+        "position": "centre"
+      },
+      {
+        "design": "Pavé wedding band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "pave",
+          "relief": 0,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-53",
+    "name": "Marquise Éternelle",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Marquise-cut diamond engagement ring in yellow gold, paired with curved pavé wedding band and marquise leaf wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-53.webp",
+    "bands": [
+      {
+        "design": "Curved pavé wedding band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "curve-pave",
+          "relief": 2.0,
+          "width": 1.6
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Marquise solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 4.9,
+          "h": 9.1,
+          "width": 1.75
+        },
+        "position": "centre"
+      },
+      {
+        "design": "Marquise leaf wedding band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "leaf",
+          "relief": 1.65,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-54",
+    "name": "Rosé Promise",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Oval-cut pink diamond engagement ring in rose gold, paired with curved gold wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-54.webp",
+    "bands": [
+      {
+        "design": "Oval solitaire engagement ring",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Diamond",
+            "cut": "Oval"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.2,
+          "h": 8.1,
+          "width": 1.75
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved gold wedding band",
+        "metal": "Rose Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "curve",
+          "relief": 2.1,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-55",
+    "name": "Golden Oath",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Round-cut diamond engagement ring in yellow gold, paired with twisted rope wedding band and pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-55.webp",
+    "bands": [
+      {
+        "design": "Twisted rope wedding band",
+        "metal": "Yellow Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "rope",
+          "relief": 0,
+          "width": 1.68
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Round solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.6,
+          "h": 6.6,
+          "width": 1.75
+        },
+        "position": "centre"
+      },
+      {
+        "design": "Pavé wedding band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "pave",
+          "relief": 0,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-56",
+    "name": "Azure Covenant",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Radiant-cut blue diamond engagement ring in platinum, paired with curved pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-56.webp",
+    "bands": [
+      {
+        "design": "Radiant solitaire engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Blue Diamond",
+            "cut": "Radiant"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.3,
+          "h": 8.15,
+          "width": 1.75
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved pavé wedding band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "curve-pave",
+          "relief": 1.9,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-57",
+    "name": "Princesse d’Or",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Princess-cut diamond engagement ring in yellow gold, paired with square step-cut channel wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-57.webp",
+    "bands": [
+      {
+        "design": "Princess solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Princess"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.7,
+          "h": 6.7,
+          "width": 1.75
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Square step-cut channel wedding band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Asscher"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "square-channel",
+          "relief": 0,
+          "width": 2.2
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-58",
+    "name": "Soleil Amour",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Round-cut yellow diamond engagement ring in yellow gold, paired with curved gold wedding band and curved gold wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-58.webp",
+    "bands": [
+      {
+        "design": "Curved gold wedding band",
+        "metal": "Yellow Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "curve",
+          "relief": 1.8,
+          "width": 1.6
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Round solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Yellow Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.9,
+          "h": 6.9,
+          "width": 1.75
+        },
+        "position": "centre"
+      },
+      {
+        "design": "Curved gold wedding band",
+        "metal": "Yellow Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "curve",
+          "relief": 1.8,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-59",
+    "name": "Cœur de Vœux",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Heart-cut pink diamond engagement ring in rose gold, paired with chevron pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-59.webp",
+    "bands": [
+      {
+        "design": "Heart solitaire engagement ring",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Diamond",
+            "cut": "Heart"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 7,
+          "h": 6.7,
+          "width": 1.75
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Chevron pavé wedding band",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "chevron-pave",
+          "relief": 2.0,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-60",
+    "name": "Ivory Enchantment",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Oval-cut diamond engagement ring in white gold, paired with marquise leaf wedding band and pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-60.webp",
+    "bands": [
+      {
+        "design": "Marquise leaf wedding band",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "leaf",
+          "relief": 1.1,
+          "width": 1.6,
+          "leafCount": 7
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Oval solitaire engagement ring",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Oval"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.2,
+          "h": 8.4,
+          "width": 1.75
+        },
+        "position": "centre"
+      },
+      {
+        "design": "Pavé wedding band",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "pave",
+          "relief": 0,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-61",
+    "name": "Aurelia Héritage",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Diamond in a emerald baguette trilogy engagement ring of yellow gold, paired with yellow gold curved pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-61.webp",
+    "bands": [
+      {
+        "design": "Emerald baguette trilogy engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Emerald"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Baguette"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6,
+          "h": 8.3,
+          "width": 1.75,
+          "setting": "baguette"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved pavé wedding band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "curve-pave",
+          "relief": 2.0,
+          "width": 1.68
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-62",
+    "name": "Rose Couronne",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Pink Diamond in a oval single halo engagement ring of rose gold, paired with rose gold curved gold wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-62.webp",
+    "bands": [
+      {
+        "design": "Oval single halo engagement ring",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Diamond",
+            "cut": "Oval"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.1,
+          "h": 8.3,
+          "width": 1.75,
+          "setting": "halo"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved gold wedding band",
+        "metal": "Rose Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "curve",
+          "relief": 1.85,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-63",
+    "name": "Champagne Allure",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Champagne Diamond in a round pavé solitaire engagement ring of yellow gold, paired with yellow gold curved gold wedding band and yellow gold chevron pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-63.webp",
+    "bands": [
+      {
+        "design": "Curved gold wedding band",
+        "metal": "Yellow Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "curve",
+          "relief": 1.85,
+          "width": 1.6
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Round pavé solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Champagne Diamond",
+            "cut": "Round"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.7,
+          "h": 6.7,
+          "width": 1.75,
+          "setting": "pave"
+        },
+        "position": "centre"
+      },
+      {
+        "design": "Chevron pavé wedding band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "chevron-pave",
+          "relief": 2.35,
+          "width": 1.68
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-64",
+    "name": "Azur Royale",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Blue Diamond in a radiant split pavé solitaire engagement ring of white gold, paired with white gold curved pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-64.webp",
+    "bands": [
+      {
+        "design": "Radiant split pavé solitaire engagement ring",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Blue Diamond",
+            "cut": "Radiant"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.2,
+          "h": 8.0,
+          "width": 1.75,
+          "setting": "split-pave"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved pavé wedding band",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "curve-pave",
+          "relief": 2.0,
+          "width": 1.68
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-65",
+    "name": "Ivory Crown",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Diamond in a cushion single halo engagement ring of platinum, paired with yellow gold channel baguette wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-65.webp",
+    "bands": [
+      {
+        "design": "Cushion single halo engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Cushion"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.8,
+          "h": 7.3,
+          "width": 1.75,
+          "setting": "halo"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Channel baguette wedding band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Baguette"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "baguette",
+          "relief": 0,
+          "width": 2.05
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-66",
+    "name": "Golden Flame",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Yellow Diamond in a pear plain solitaire engagement ring of yellow gold, paired with yellow gold chevron wedding band and yellow gold marquise leaf wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-66.webp",
+    "bands": [
+      {
+        "design": "Chevron wedding band",
+        "metal": "Yellow Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "chevron",
+          "relief": 2.35,
+          "width": 1.6,
+          "inward": true
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Pear plain solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Yellow Diamond",
+            "cut": "Pear"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 5.8,
+          "h": 8.5,
+          "width": 1.75,
+          "setting": "plain",
+          "flip": true
+        },
+        "position": "centre"
+      },
+      {
+        "design": "Marquise leaf wedding band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "leaf",
+          "relief": 1.5,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-67",
+    "name": "Rosé Marquise",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Diamond in a marquise marquise trilogy engagement ring of rose gold, paired with rose gold curved pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-67.webp",
+    "bands": [
+      {
+        "design": "Marquise marquise trilogy engagement ring",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 4.9,
+          "h": 9.0,
+          "width": 1.75,
+          "setting": "marquise-sides"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved pavé wedding band",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "curve-pave",
+          "relief": 2.0,
+          "width": 1.68
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-68",
+    "name": "Pink Dynasty",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Pink Diamond in a princess trillion trilogy engagement ring of rose gold, paired with rose gold curved gold wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-68.webp",
+    "bands": [
+      {
+        "design": "Princess trillion trilogy engagement ring",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Diamond",
+            "cut": "Princess"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Trillion"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.7,
+          "h": 6.7,
+          "width": 1.75,
+          "setting": "trillion-sides"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved gold wedding band",
+        "metal": "Rose Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "curve",
+          "relief": 1.85,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-69",
+    "name": "Palais Deco",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Diamond in a asscher baguette trilogy engagement ring of platinum, paired with yellow gold channel baguette wedding band and platinum soft curved wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-69.webp",
+    "bands": [
+      {
+        "design": "Channel baguette wedding band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Baguette"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "baguette",
+          "relief": 0,
+          "width": 2.05
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Asscher baguette trilogy engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Asscher"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Baguette"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.8,
+          "h": 6.8,
+          "width": 1.75,
+          "setting": "baguette"
+        },
+        "position": "centre"
+      },
+      {
+        "design": "Soft curved wedding band",
+        "metal": "Platinum",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "curve",
+          "relief": 0.65,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-70",
+    "name": "Canary Couronne",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Yellow Diamond in a cushion single halo engagement ring of yellow gold, paired with yellow gold curved pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-70.webp",
+    "bands": [
+      {
+        "design": "Cushion single halo engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Yellow Diamond",
+            "cut": "Cushion"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.8,
+          "h": 7.3,
+          "width": 1.75,
+          "setting": "halo"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved pavé wedding band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "curve-pave",
+          "relief": 2.0,
+          "width": 1.68
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-71",
+    "name": "Azure Trilogy",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Blue Diamond in a oval pear trilogy engagement ring of white gold, paired with white gold marquise leaf wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-71.webp",
+    "bands": [
+      {
+        "design": "Oval pear trilogy engagement ring",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Blue Diamond",
+            "cut": "Oval"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Pear"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.1,
+          "h": 8.3,
+          "width": 1.75,
+          "setting": "pear-sides"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Marquise leaf wedding band",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "leaf",
+          "relief": 1.5,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-72",
+    "name": "Aureate Embrace",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Diamond in a round bezel solitaire engagement ring of yellow gold, paired with yellow gold curved gold wedding band and yellow gold soft curved wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-72.webp",
+    "bands": [
+      {
+        "design": "Curved gold wedding band",
+        "metal": "Yellow Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "curve",
+          "relief": 1.85,
+          "width": 1.6
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Round bezel solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.7,
+          "h": 6.7,
+          "width": 1.75,
+          "setting": "bezel"
+        },
+        "position": "centre"
+      },
+      {
+        "design": "Soft curved wedding band",
+        "metal": "Yellow Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "curve",
+          "relief": 0.65,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-73",
+    "name": "Cœur de Rosée",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Pink Diamond in a heart single halo engagement ring of rose gold, paired with rose gold chevron pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-73.webp",
+    "bands": [
+      {
+        "design": "Heart single halo engagement ring",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Diamond",
+            "cut": "Heart"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 7.0,
+          "h": 6.7,
+          "width": 1.75,
+          "setting": "halo"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Chevron pavé wedding band",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "chevron-pave",
+          "relief": 2.35,
+          "width": 1.68
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-74",
+    "name": "Champagne Regent",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Champagne Diamond in a emerald baguette trilogy engagement ring of yellow gold, paired with yellow gold soft curved pavé wedding band and yellow gold soft curved wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-74.webp",
+    "bands": [
+      {
+        "design": "Soft curved pavé wedding band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "curve-pave",
+          "relief": 0.8,
+          "width": 1.68
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Emerald baguette trilogy engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Champagne Diamond",
+            "cut": "Emerald"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Baguette"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6,
+          "h": 8.3,
+          "width": 1.75,
+          "setting": "baguette"
+        },
+        "position": "centre"
+      },
+      {
+        "design": "Soft curved wedding band",
+        "metal": "Yellow Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "curve",
+          "relief": 0.65,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-75",
+    "name": "Ivory Tear",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Diamond in a pear single halo engagement ring of platinum, paired with platinum curved pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-75.webp",
+    "bands": [
+      {
+        "design": "Pear single halo engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Pear"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 5.8,
+          "h": 8.5,
+          "width": 1.75,
+          "setting": "halo"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved pavé wedding band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "curve-pave",
+          "relief": 2.0,
+          "width": 1.68
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-76",
+    "name": "Bleu Rosé",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Blue Diamond in a cushion split-shank solitaire engagement ring of rose gold, paired with rose gold curved gold wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-76.webp",
+    "bands": [
+      {
+        "design": "Cushion split-shank solitaire engagement ring",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Blue Diamond",
+            "cut": "Cushion"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.8,
+          "h": 7.3,
+          "width": 1.75,
+          "setting": "split"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved gold wedding band",
+        "metal": "Rose Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "curve",
+          "relief": 1.85,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-77",
+    "name": "Cinq Lumières",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Diamond in a emerald five-stone engagement ring of yellow gold, paired with yellow gold channel baguette wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-77.webp",
+    "bands": [
+      {
+        "design": "Emerald five-stone engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Emerald"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Emerald"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6,
+          "h": 8.3,
+          "width": 1.75,
+          "setting": "five-emerald"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Channel baguette wedding band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Baguette"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "baguette",
+          "relief": 0,
+          "width": 2.05
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-78",
+    "name": "Marquise Amour",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Pink Diamond in a marquise single halo engagement ring of rose gold, paired with rose gold curved gold wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-78.webp",
+    "bands": [
+      {
+        "design": "Marquise single halo engagement ring",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Diamond",
+            "cut": "Marquise"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 4.9,
+          "h": 9.0,
+          "width": 1.75,
+          "setting": "halo"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved gold wedding band",
+        "metal": "Rose Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "curve",
+          "relief": 1.85,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-79",
+    "name": "Soleil Triomphe",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Yellow Diamond in a radiant trillion trilogy engagement ring of yellow gold, paired with yellow gold curved pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-79.webp",
+    "bands": [
+      {
+        "design": "Radiant trillion trilogy engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Yellow Diamond",
+            "cut": "Radiant"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Trillion"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.2,
+          "h": 8.0,
+          "width": 1.75,
+          "setting": "trillion-sides"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved pavé wedding band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "curve-pave",
+          "relief": 2.0,
+          "width": 1.68
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-80",
+    "name": "Ivory Trio",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Diamond in a oval round trilogy engagement ring of platinum, paired with platinum marquise leaf wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-80.webp",
+    "bands": [
+      {
+        "design": "Oval round trilogy engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Oval"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.1,
+          "h": 8.3,
+          "width": 1.75,
+          "setting": "round-sides"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Marquise leaf wedding band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "leaf",
+          "relief": 1.5,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-81",
+    "name": "Fleur d’Or",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Diamond in a round floral halo engagement ring of yellow gold, paired with yellow gold curved gold wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-81.webp",
+    "bands": [
+      {
+        "design": "Round floral halo engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.7,
+          "h": 6.7,
+          "width": 1.75,
+          "setting": "floral"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved gold wedding band",
+        "metal": "Yellow Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "curve",
+          "relief": 1.85,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-82",
+    "name": "Champagne Étoile",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Champagne Diamond in a pear split pavé solitaire engagement ring of rose gold, paired with rose gold curved pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-82.webp",
+    "bands": [
+      {
+        "design": "Pear split pavé solitaire engagement ring",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Champagne Diamond",
+            "cut": "Pear"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 5.8,
+          "h": 8.5,
+          "width": 1.75,
+          "setting": "split-pave",
+          "flip": true
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved pavé wedding band",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "curve-pave",
+          "relief": 2.0,
+          "width": 1.68
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-83",
+    "name": "Bleu Impérial",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Blue Diamond in a princess single halo engagement ring of white gold, paired with white gold channel baguette wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-83.webp",
+    "bands": [
+      {
+        "design": "Princess single halo engagement ring",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Blue Diamond",
+            "cut": "Princess"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.7,
+          "h": 6.7,
+          "width": 1.75,
+          "setting": "halo"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Channel baguette wedding band",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Baguette"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "baguette",
+          "relief": 0,
+          "width": 2.05
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-84",
+    "name": "Rose Héritage",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Pink Diamond in a cushion vintage halo engagement ring of rose gold, paired with rose gold twisted rope wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-84.webp",
+    "bands": [
+      {
+        "design": "Cushion vintage halo engagement ring",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Diamond",
+            "cut": "Cushion"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.8,
+          "h": 7.3,
+          "width": 1.75,
+          "setting": "vintage"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Twisted rope wedding band",
+        "metal": "Rose Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "rope",
+          "relief": 0,
+          "width": 1.7
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-85",
+    "name": "Golden Laurels",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Diamond in a marquise trilogy engagement ring of yellow gold, paired with yellow gold chevron wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-85.webp",
+    "bands": [
+      {
+        "design": "Marquise trilogy engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 4.9,
+          "h": 9.0,
+          "width": 1.75,
+          "setting": "marquise-sides"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Chevron wedding band",
+        "metal": "Yellow Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "chevron",
+          "relief": 2.35,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-86",
+    "name": "Soleil de Paris",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Yellow Diamond in a oval pear trilogy engagement ring of yellow gold, paired with yellow gold curved pavé wedding band and yellow gold curved gold wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-86.webp",
+    "bands": [
+      {
+        "design": "Curved pavé wedding band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "curve-pave",
+          "relief": 2.0,
+          "width": 1.68
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Oval pear trilogy engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Yellow Diamond",
+            "cut": "Oval"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Pear"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.1,
+          "h": 8.3,
+          "width": 1.75,
+          "setting": "pear-sides"
+        },
+        "position": "centre"
+      },
+      {
+        "design": "Curved gold wedding band",
+        "metal": "Yellow Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "curve",
+          "relief": 1.85,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-87",
+    "name": "Glacier Atelier",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Blue Diamond in a emerald split-shank solitaire engagement ring of platinum, paired with platinum curved pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-87.webp",
+    "bands": [
+      {
+        "design": "Emerald split-shank solitaire engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Blue Diamond",
+            "cut": "Emerald"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6,
+          "h": 8.3,
+          "width": 1.75,
+          "setting": "split"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved pavé wedding band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "curve-pave",
+          "relief": 2.0,
+          "width": 1.68
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-88",
+    "name": "Cœur de Neige",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Diamond in a heart round trilogy engagement ring of white gold, paired with white gold chevron wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-88.webp",
+    "bands": [
+      {
+        "design": "Heart round trilogy engagement ring",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Heart"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 7.0,
+          "h": 6.7,
+          "width": 1.75,
+          "setting": "round-sides"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Chevron wedding band",
+        "metal": "White Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "chevron",
+          "relief": 2.35,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-89",
+    "name": "Champagne & Rose",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Champagne Diamond in a round plain solitaire engagement ring of yellow gold, paired with rose gold twisted rope wedding band and white gold pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-89.webp",
+    "bands": [
+      {
+        "design": "Twisted rope wedding band",
+        "metal": "Rose Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "rope",
+          "relief": 0,
+          "width": 1.7
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Round plain solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Champagne Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.7,
+          "h": 6.7,
+          "width": 1.75,
+          "setting": "plain"
+        },
+        "position": "centre"
+      },
+      {
+        "design": "Pavé wedding band",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "pave",
+          "relief": 0,
+          "width": 1.68
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-90",
+    "name": "Or Majesté",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Diamond in a asscher double halo engagement ring of yellow gold, paired with yellow gold curved gold wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-90.webp",
+    "bands": [
+      {
+        "design": "Asscher double halo engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Asscher"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.8,
+          "h": 6.8,
+          "width": 1.75,
+          "setting": "double-halo"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved gold wedding band",
+        "metal": "Yellow Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "curve",
+          "relief": 1.85,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-91",
+    "name": "Rose Sculptée Vow",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Pink Diamond in a oval bezel solitaire engagement ring of rose gold, paired with rose gold curved pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-91.webp",
+    "bands": [
+      {
+        "design": "Oval bezel solitaire engagement ring",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Diamond",
+            "cut": "Oval"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.1,
+          "h": 8.3,
+          "width": 1.75,
+          "setting": "bezel"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved pavé wedding band",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "curve-pave",
+          "relief": 2.0,
+          "width": 1.68
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-92",
+    "name": "Azure Marquise Vow",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Blue Diamond in a pear marquise trilogy engagement ring of platinum, paired with platinum chevron pavé wedding band and platinum curved gold wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-92.webp",
+    "bands": [
+      {
+        "design": "Chevron pavé wedding band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "chevron-pave",
+          "relief": 2.35,
+          "width": 1.68
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Pear marquise trilogy engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Blue Diamond",
+            "cut": "Pear"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 5.8,
+          "h": 8.5,
+          "width": 1.75,
+          "setting": "marquise-sides"
+        },
+        "position": "centre"
+      },
+      {
+        "design": "Curved gold wedding band",
+        "metal": "Platinum",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "curve",
+          "relief": 1.85,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-93",
+    "name": "Golden Princess Vow",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Yellow Diamond in a princess pavé solitaire engagement ring of yellow gold, paired with yellow gold square step-cut channel wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-93.webp",
+    "bands": [
+      {
+        "design": "Princess pavé solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Yellow Diamond",
+            "cut": "Princess"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.7,
+          "h": 6.7,
+          "width": 1.75,
+          "setting": "pave"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Square step-cut channel wedding band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Asscher"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "square-channel",
+          "relief": 0,
+          "width": 2.2
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-94",
+    "name": "Rose Camélia",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Diamond in a cushion floral halo engagement ring of rose gold, paired with rose gold curved gold wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-94.webp",
+    "bands": [
+      {
+        "design": "Cushion floral halo engagement ring",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Cushion"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.8,
+          "h": 7.3,
+          "width": 1.75,
+          "setting": "floral"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved gold wedding band",
+        "metal": "Rose Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "curve",
+          "relief": 1.85,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-95",
+    "name": "Marquise Soleil",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Champagne Diamond in a marquise bezel solitaire engagement ring of yellow gold, paired with yellow gold curved pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-95.webp",
+    "bands": [
+      {
+        "design": "Marquise bezel solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Champagne Diamond",
+            "cut": "Marquise"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 4.9,
+          "h": 9.0,
+          "width": 1.75,
+          "setting": "bezel"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved pavé wedding band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "curve-pave",
+          "relief": 2.0,
+          "width": 1.68
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-96",
+    "name": "Crystal Époque",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Diamond in a radiant baguette trilogy engagement ring of white gold, paired with white gold channel baguette wedding band and white gold pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-96.webp",
+    "bands": [
+      {
+        "design": "Channel baguette wedding band",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Baguette"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "baguette",
+          "relief": 0,
+          "width": 2.05
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Radiant baguette trilogy engagement ring",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Radiant"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Baguette"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.2,
+          "h": 8.0,
+          "width": 1.75,
+          "setting": "baguette"
+        },
+        "position": "centre"
+      },
+      {
+        "design": "Pavé wedding band",
+        "metal": "White Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "pave",
+          "relief": 0,
+          "width": 1.68
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-97",
+    "name": "Rose Jardin",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Pink Diamond in a round pavé solitaire engagement ring of rose gold, paired with rose gold marquise leaf wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-97.webp",
+    "bands": [
+      {
+        "design": "Round pavé solitaire engagement ring",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Pink Diamond",
+            "cut": "Round"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.7,
+          "h": 6.7,
+          "width": 1.75,
+          "setting": "pave"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Marquise leaf wedding band",
+        "metal": "Rose Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Marquise"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "leaf",
+          "relief": 1.5,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-98",
+    "name": "Soleil Vintage",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Yellow Diamond in a emerald bezel solitaire engagement ring of yellow gold, paired with yellow gold twisted rope wedding band and yellow gold curved gold wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-98.webp",
+    "bands": [
+      {
+        "design": "Twisted rope wedding band",
+        "metal": "Yellow Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "rope",
+          "relief": 0,
+          "width": 1.7
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Emerald bezel solitaire engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Yellow Diamond",
+            "cut": "Emerald"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6,
+          "h": 8.3,
+          "width": 1.75,
+          "setting": "bezel"
+        },
+        "position": "centre"
+      },
+      {
+        "design": "Curved gold wedding band",
+        "metal": "Yellow Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "curve",
+          "relief": 1.85,
+          "width": 1.6
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-99",
+    "name": "Bleu Couronne",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Blue Diamond in a oval single halo engagement ring of platinum, paired with platinum curved pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-99.webp",
+    "bands": [
+      {
+        "design": "Oval single halo engagement ring",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Blue Diamond",
+            "cut": "Oval"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.1,
+          "h": 8.3,
+          "width": 1.75,
+          "setting": "halo"
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Curved pavé wedding band",
+        "metal": "Platinum",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "curve-pave",
+          "relief": 2.0,
+          "width": 1.68
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
+  },
+  {
+    "id": "bridal-100",
+    "name": "Eternal Lumière",
+    "category": "rings",
+    "type": "stacks",
+    "style": "Bridal",
+    "description": "Diamond in a oval round trilogy engagement ring of yellow gold, paired with yellow gold chevron wedding band and yellow gold soft curved pavé wedding band.",
+    "image": "../assets/images/collections/rings/stacks/bridal-couture/bridal-100.webp",
+    "bands": [
+      {
+        "design": "Chevron wedding band",
+        "metal": "Yellow Gold",
+        "stones": [],
+        "coutureBridal": {
+          "kind": "chevron",
+          "relief": 2.35,
+          "width": 1.6,
+          "inward": true
+        },
+        "position": "upper"
+      },
+      {
+        "design": "Oval round trilogy engagement ring",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Oval"
+          },
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "solitaire",
+          "w": 6.1,
+          "h": 8.3,
+          "width": 1.75,
+          "setting": "round-sides"
+        },
+        "position": "centre"
+      },
+      {
+        "design": "Soft curved pavé wedding band",
+        "metal": "Yellow Gold",
+        "stones": [
+          {
+            "gemstone": "Diamond",
+            "cut": "Round"
+          }
+        ],
+        "coutureBridal": {
+          "kind": "curve-pave",
+          "relief": 0.7,
+          "width": 1.68
+        },
+        "position": "lower"
+      }
+    ],
+    "customization": [
+      "metal",
+      "gemstone",
+      "innerDiameterMm",
+      "engraving"
+    ]
   }
 ]

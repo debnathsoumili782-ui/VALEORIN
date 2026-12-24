@@ -1,0 +1,83 @@
+body.collections-page{background:radial-gradient(ellipse at top,#094333,transparent 680px),#001710;color:#fff1d6;overflow:auto}
+#neck{width:94%;max-width:1460px;margin:14px auto 64px;font:14px/1.5 Manrope,Arial,sans-serif}
+#neck h1,#neck h2,#neck b{font:500 29px/1.1 'Cormorant Garamond',Georgia,serif}
+#neck h1{text-align:center;color:#eeca86;font-size:clamp(43px,5vw,76px);margin:8px 0 18px}
+#neck em{color:ivory}
+#refine,#catalog{display:grid;gap:14px;grid-template-columns:repeat(4,minmax(0,1fr))}
+#refine{grid-template-columns:1.45fr 1.35fr repeat(5,1fr) .6fr;align-items:end;border:1px solid #cfad685e;padding:14px;border-radius:18px;gap:9px}
+#neck :is(input,button,select){background:#04271e;color:#fff0d3;min-width:0;border:1px solid #dabc765c;font:inherit;cursor:pointer;border-radius:24px;padding:10px;width:100%;box-sizing:border-box}
+#neck :is(label,small){font-size:13px;color:#e4c889;min-width:0}
+#neck label>*{display:block;margin-top:5px}
+#neck input::placeholder{color:#d6ded9}
+#neck button[type=reset]{background:linear-gradient(115deg,#d2a860,#fff0bd);color:#241801}
+#neck #catalog button{padding:0 0 16px;overflow:hidden;text-align:left;border-radius:16px;display:flex;flex-direction:column}
+#neck #catalog button:hover{border-color:#ffe096}
+#neck img{display:block;width:100%;aspect-ratio:1;object-fit:contain}
+#catalog :is(b,small,span){margin:5px 15px 0}
+#catalog small{padding-top:9px}
+#notice,#note,#catalog span{color:#bfd1c8;font-size:13px}
+#notice,#results{margin:10px 0}
+@media(max-width:1250px){#refine{grid-template-columns:repeat(4,minmax(0,1fr))}#catalog{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:740px){#refine,#catalog{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}#neck b{font-size:22px}#catalog :is(b,span,small){margin-inline:8px}}
+#neck #inspire{width:auto;color:#ffdda2;padding:6px 14px;margin:0 0 12px}
+#neck #inspire[hidden]{display:none}
+
+/* Necklace detail */
+html:has(#jewel[open]){overflow:hidden}
+#jewel{
+ position:fixed;inset:0;margin:auto;padding:0;width:min(94vw,940px);max-width:none;
+ max-height:92vh;max-height:92dvh;overflow:hidden;color:#fff3db;
+ border:1px solid #ad935a9c;border-radius:22px;background:#04241c;
+ box-shadow:0 26px 90px #0009;color-scheme:dark
+}
+#jewel::backdrop{background:#000e0bc2;backdrop-filter:blur(7px)}
+#jewel .detailScroll{
+ display:grid;grid-template-columns:minmax(0,1.06fr) minmax(360px,1fr);
+ max-height:calc(92vh - 2px);max-height:calc(92dvh - 2px);
+ overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#916f39 #03241a
+}
+#jewel figure{margin:0;display:grid;place-items:center;background:#001b13;padding:14px;min-width:0}
+#jewel figure img{width:100%;height:auto;object-fit:contain;border-radius:13px;box-shadow:0 0 0 1px #f0cd831f}
+#jewel .details{align-self:center;padding:34px clamp(23px,3vw,40px) 26px;min-width:0}
+#neck #close{
+ position:absolute;right:12px;top:12px;z-index:2;width:37px;height:37px;
+ padding:0;line-height:1;background:#002219ed;font-size:22px;border-color:#c6ae716b
+}
+#neck #close:hover{background:#204339}
+#neck #tag{display:flex;align-items:center;gap:10px;margin-right:35px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:#dfc185}
+#tag::before{content:"";width:24px;height:1px;background:#c7a76b}
+#neck #title{font-size:clamp(34px,3.6vw,45px);line-height:1.04;margin:10px 0 8px;overflow-wrap:anywhere}
+#spec{margin:0;color:#c7d8ce;line-height:1.6;font-size:14px}
+#neck .karatRow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:20px 0 16px;border-top:1px solid #dfc18330;padding-top:16px;font-size:14px;color:#f1e6d0}
+#neck #compare{width:58%;max-width:185px;margin:0;padding:9px 12px;font-size:14px;background:#001c16;border-radius:10px}
+#bill{display:grid;grid-template-columns:1fr auto;gap:8px 0;margin:0;font-size:14px;line-height:1.45}
+#bill dt,#bill dd{padding:0;margin:0}
+#bill dt{color:#bfd1c7}
+#bill dd{text-align:right;font-variant-numeric:tabular-nums}
+#bill :nth-last-child(-n+2){border-top:1px solid #d9bc755e;margin-top:5px;padding-top:13px;color:#f6d99c;align-content:center;font-size:15px;font-weight:600}
+#bill dd:last-child{font-size:clamp(21px,2vw,26px);letter-spacing:-.03em}
+#sourceLine,#neck #note{font-size:12px;line-height:1.5;color:#bbcec5;margin:5px 0 0}
+#neck #sample{margin:20px 0 0;min-height:46px;font-weight:700;background:linear-gradient(110deg,#d4ac60,#ffedb8 55%,#daba77);color:#201701;border-radius:12px}
+#neck #sample:hover{filter:brightness(1.06)}
+#neck #sample:disabled{cursor:default;background:#193d30;color:#f8dfa5}
+#status22:not(:empty){margin-top:10px;color:#d4e4db}
+#openAtelier{color:#ffe0a3;text-decoration:underline}
+#terms{margin-top:14px;color:#d5c7a5;font-size:12px}
+#terms summary{cursor:pointer;padding:4px 0}
+#jewel :focus-visible{outline:2px solid #ffd379;outline-offset:3px}
+@media(max-width:760px){
+ #jewel{width:min(94vw,470px);border-radius:17px}
+ #jewel .detailScroll{display:block}
+ #jewel figure{padding:10px}
+ #jewel figure img{width:min(100%,36vh);width:min(100%,36dvh)}
+ #jewel .details{padding:18px 20px 22px}
+ #neck #title{font-size:33px;margin:6px 0}
+ #neck .karatRow{margin:12px 0;padding-top:12px}
+ #neck #sample{margin-top:14px}
+}
+@media(min-width:761px) and (max-height:650px){
+ #jewel .details{padding:22px 25px}
+ #neck #title{font-size:32px}
+ #neck .karatRow{margin:12px 0;padding-top:10px}
+ #neck #sample{margin-top:10px}
+}
